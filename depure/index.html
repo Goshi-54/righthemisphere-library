@@ -845,7 +845,7 @@ dialog::backdrop{background:#000a}
     if (D["Claude Code_ステッカーのドライブ"]) bar.append(driveLink(D["Claude Code_ステッカーのドライブ"], "Claude Code_ステッカーのドライブを開く"));
     panel.append(bar);
     const items = D["Claude Code_ステッカー"] || [];
-    panel.append($("p", "hold-meta", `白フチダイカット仕様のステッカー素材（全${items.length}ポーズ：32-bit透過APNGループ＋静止画PNG＋SVG）です。2Dドット絵の「Claude Codeキャラ」とは別棚で管理しています。`));
+    panel.append($("p", "hold-meta", `白フチダイカットの全${items.length}ポーズを、透過APNG・静止画PNG・SVG・透過GIF・透過ProRes 4444 MOV（Premiere用）で保存できます。`));
     for (const grp of new Set(items.map(x => x["組"]))) {
       const sub = items.filter(x => x["組"] === grp);
       panel.append($("h2", "group-title", `${grp}（${sub.length}）`));

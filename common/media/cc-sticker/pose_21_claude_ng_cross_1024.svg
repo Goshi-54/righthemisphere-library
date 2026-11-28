@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- P21 Claude Code_ステッカー｜NG・論外・ストップ（1024×1024） -->
+  <defs>
+    <filter id="stickerShadow" filterUnits="userSpaceOnUse" x="-80" y="-80" width="1184" height="1184">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#000000" flood-opacity="0.30"/>
+    </filter>
+    <filter id="partShadow" filterUnits="userSpaceOnUse" x="-80" y="-80" width="1184" height="1184">
+      <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#475569" flood-opacity="0.30"/>
+    </filter>
+    <filter id="outerShadow" filterUnits="userSpaceOnUse" x="-80" y="-80" width="1184" height="1184">
+      <feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#000000" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+  <g filter="url(#stickerShadow)">
+    <g fill="#FFFFFF" stroke="#FFFFFF" stroke-width="68.00" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M 278.00,350.00 L 746.00,350.00 L 746.00,443.60 L 792.80,443.60 L 792.80,560.60 L 746.00,560.60 L 746.00,701.00 L 714.80,701.00 L 714.80,818.00 L 630.56,818.00 L 630.56,719.72 L 611.84,719.72 L 611.84,818.00 L 527.60,818.00 L 527.60,701.00 L 496.40,701.00 L 496.40,818.00 L 412.16,818.00 L 412.16,719.72 L 393.44,719.72 L 393.44,818.00 L 309.20,818.00 L 309.20,701.00 L 278.00,701.00 L 278.00,560.60 L 231.20,560.60 L 231.20,443.60 L 278.00,443.60 Z"/>
+      <path d="M 280.00,668.00 L 420.00,602.00 L 576.00,540.00" fill="none" stroke="#FFFFFF" stroke-width="120.00" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 744.00,668.00 L 604.00,602.00 L 448.00,540.00" fill="none" stroke="#FFFFFF" stroke-width="120.00" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 446.00,130.00 L 578.00,262.00" fill="none" stroke="#FFFFFF" stroke-width="112.00" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 578.00,130.00 L 446.00,262.00" fill="none" stroke="#FFFFFF" stroke-width="112.00" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g>
+      <path d="M 412.16,693.20 L 496.40,693.20 L 496.40,818.00 L 412.16,818.00 Z" fill="#B85238"/>
+      <path d="M 527.60,693.20 L 611.84,693.20 L 611.84,818.00 L 527.60,818.00 Z" fill="#B85238"/>
+      <path d="M 278.00,350.00 L 746.00,350.00 L 746.00,443.60 L 792.80,443.60 L 792.80,560.60 L 746.00,560.60 L 746.00,701.00 L 714.80,701.00 L 714.80,818.00 L 630.56,818.00 L 630.56,701.00 L 393.44,701.00 L 393.44,818.00 L 309.20,818.00 L 309.20,701.00 L 278.00,701.00 L 278.00,560.60 L 231.20,560.60 L 231.20,443.60 L 278.00,443.60 Z" fill="#DC6847"/>
+      <path d="M 379.40,452.96 L 437.12,452.96 L 437.12,510.68 L 379.40,510.68 Z" fill="#111111"/>
+      <path d="M 586.88,452.96 L 644.60,452.96 L 644.60,510.68 L 586.88,510.68 Z" fill="#111111"/>
+      <path d="M 280.00,668.00 L 420.00,602.00 L 576.00,540.00" fill="none" stroke="#A84730" stroke-width="52.00" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 280.00,668.00 L 420.00,602.00 L 576.00,540.00" fill="none" stroke="#DC6847" stroke-width="42.00" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 744.00,668.00 L 604.00,602.00 L 448.00,540.00" fill="none" stroke="#A84730" stroke-width="52.00" stroke-linecap="round" stroke-linejoin="round" filter="url(#partShadow)"/>
+      <path d="M 744.00,668.00 L 604.00,602.00 L 448.00,540.00" fill="none" stroke="#DC6847" stroke-width="42.00" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 446.00,130.00 L 578.00,262.00" fill="none" stroke="#B91C1C" stroke-width="44.00" stroke-linecap="round" stroke-linejoin="round" filter="url(#partShadow)"/>
+      <path d="M 578.00,130.00 L 446.00,262.00" fill="none" stroke="#B91C1C" stroke-width="44.00" stroke-linecap="round" stroke-linejoin="round" filter="url(#partShadow)"/>
+      <path d="M 446.00,130.00 L 578.00,262.00" fill="none" stroke="#EF4444" stroke-width="30.00" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 578.00,130.00 L 446.00,262.00" fill="none" stroke="#EF4444" stroke-width="30.00" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M 456.00,140.00 L 490.00,174.00" fill="none" stroke="#FCA5A5" stroke-width="7.00" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+      <path d="M 568.00,140.00 L 534.00,174.00" fill="none" stroke="#FCA5A5" stroke-width="7.00" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+    </g>
+  </g>
+</svg>
