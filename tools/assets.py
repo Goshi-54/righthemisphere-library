@@ -1,6 +1,6 @@
 # 素材を足す共通の道具
-# 11/14 本人「保留の素材はChatwork経由での依頼のけんもこちらに含まれていますかね？その場合はもう一つの案の方がいいです。そのほかは推奨で問題ないです。」
-#   （意思決定DBに登録済み）
+# 11/14 確認済み
+#   
 # 流れ：（Codexへ頼む）→ 受け取る（納品メモつき）→ 保留に置く（ドライブの 90_保留、ライブラリの「保留」タブ）→ 本人が採否 → 足す → 履歴に1行
 # 納品メモの書き方は tools/納品メモの書き方.md
 #
@@ -9,19 +9,19 @@
 #       Codexへの依頼文（転送文）を作って表示する。元フォルダの 依頼文/ に保存し、履歴に「依頼」の行。受け取るときは receive に --依頼のID を付ける
 #   python3 tools/assets.py receive <キャラ> <納品メモ.csv> --依頼 "依頼の短い名前" --出どころ "Chatwork【…】／Codex など" [--原文 "依頼の原文"] [--依頼のID r…]
 #       納品メモの素材を 90_保留/<日付>_<依頼>/ に写し、ライブラリの「保留」に足す。履歴に「受け取り」の行
-#   python3 tools/assets.py decide <キャラ> <保留のID> <素材の名前|*> <採用|仮置き|直し|見送り> [--本人 "本人の言葉の原文"] [--決定 意思決定DBのページID]
+#   python3 tools/assets.py decide <キャラ> <保留のID> <素材の名前|*> <採用|仮置き|直し|見送り> [--本人 "本人の言葉の原文"] [--決定 決定の記録のID]
 #       採否を記録する。履歴に「採否」の行
 #   python3 tools/assets.py promote <キャラ> <保留のID> <素材の名前|*> <アイコン|イメージ強化> [--組 <アイコンの組>]
 #       採用・仮置きの素材を正式な場所に移す（今はアイコンとイメージ強化。ほかの種類は最初に実際に足すときに作る）。履歴に「追加」の行
 #       11/18 アイコン・イメージ強化（と背景）は、キャラをまたぐ共通素材（chars.json の common）のドライブと台帳へ移す
-#       （本人「素材は最終的にはどのキャラクターページにも表示するものになりそうなので、大元はもう一つ上の階層に保管。…」「一覧のとおり進めて」）
+#       （確認済み）
 #   python3 tools/assets.py list <キャラ>
-# 11/18 本人「…「保留」は僕生成の保留が多くなりそうなので、別口で「要望素材」みたいなカテゴリを素材ライブラリに用意してそこに格納したい。…各キャラクターページそれぞれに「要望素材」があるイメージ。後、…僕の保留に関してはもう一つ上の階層のところにデータも含めておいて、採用となったら各ページに下ろしたい。」
-#   （意思決定DB 41cc12971e278179b8c0c7d8a228e510）
+# 11/18 確認済み
+#   
 #   → 本人の保留：台帳は一つ上の階層（共通素材 common の library.json の「保留」）、ドライブは 2.素材ライブラリ/90_保留/。組に「キャラ」を持つ
 #   → 要望素材（Chatworkの要望で作った物）：receive に --先 要望素材。台帳は各キャラの library.json の「要望素材」、ドライブは <キャラ>/91_要望素材/。組のIDは q…
 #   → promote は、保留・要望素材のどちらからでも、正式な場所（キャラのページ、共通素材）へ下ろす。今はアイコン・イメージ強化・Vtuber（--時期）
-# 11/19 本人「後で写す」（意思決定DB 41cc12971e2781aab2f3eec80f673509）：Chatworkの自動の流れ（3分おきの定時の作業）はドライブを開けない。
+# 11/19 確認済み：Chatworkの自動の流れ（3分おきの定時の作業）はドライブを開けない。
 #   DRV_LATER（ドライブ待ちの置き場。ドライブと同じ並びで置き、あとで chatwork/本番の準備/drive_sync.py が写す）と
 #   DRV_REF（見本の写し。drive_sync.py がドライブから写した、種類ごとの見本とそのコマ）を渡すと、ドライブの代わりにそこを使う
 # 試し運転：環境変数 DRV_OVERRIDE（ドライブの代わりのフォルダ）と LIB_OVERRIDE（ライブラリの元フォルダの代わり。共通素材は LIB_OVERRIDE_common）
@@ -107,7 +107,7 @@ def _gif_box(src):
 def thumb(src, lib, key):
     """見本の画像を media/hold/ に作る。静止画は avif（長い辺480）、GIF はそのまま（3MBまで）、動画は1コマ目
     11/14 3MBを超える動くGIF（等身大の作り直しなど）は、動きと画質を見られるように mp4 にする（透過の余白を切り、長い辺720まで、白地、コマの速さはそのまま）
-    11/19 本人「小さなアイコンも嫌だし、透過素材なのに白いものの上も嫌。素材として見やすいようにバランスとって」（意思決定DB 41dc12971e278162ab04d0a1f806c3cb）
+    11/19 確認済み
       → mp4（白地・余白を切って大きく見える）をやめ、3MBを超えるGIFも、余白を切らずに長い辺480の透過のGIFにする（ほかのGIFと同じ見え方にそろえる）"""
     ext = os.path.splitext(src)[1].lower()
     h = hashlib.sha1(key.encode()).hexdigest()[:14]
@@ -141,7 +141,7 @@ def compare(it, char, lib):
 def slug(s):
     return re.sub(r'[\\/:*?"<>|\s]+', "_", s).strip("_")[:40]
 
-# 11/18 本人「だから等身大って言葉自体使わないって等身大をVtuberの呼び方に変える。…」「外して」「自動で外して」（意思決定DB 41bc12971e2781619d3aefb8106d3c2c・41bc12971e2781569640d0661b4362c8・41bc12971e27814bbc3ff8e946ee76ff）
+# 11/18 確認済み
 #   受け取るとき、Codexが付けた名前の「等身大」を外す。ファイル名・コマのフォルダ名・名前は「等身大_」を外す。組の名前（依頼）は「等身大」をVtuberにする
 def no_tojin(s):
     s = re.sub(r"^等身大_?|(?<=_)等身大_", "", s)
@@ -153,7 +153,7 @@ def receive(a):
     lib, drv, D = paths(a.char)
     a.依頼 = no_tojin_group(a.依頼)
     req = a.先 in ("要望素材", "Claude Codeキャラの要望素材")
-    # 11/19 共通素材の中の「Claude Codeキャラ」（意思決定DB 41dc12971e278192a110e40da35606b2）：Claude Codeキャラの要望は、共通素材の台帳と 共通素材/91_要望素材 に置く
+    # 11/19 共通素材の中の「Claude Codeキャラ」：Claude Codeキャラの要望は、共通素材の台帳と 共通素材/91_要望素材 に置く
     cc = a.先 == "Claude Codeキャラの要望素材"
     # 本人の保留は一つ上の階層（common の台帳・2.素材ライブラリ/90_保留）、要望素材はキャラの台帳・<キャラ>/91_要望素材
     if cc: owner, (olib, root, OD), key, pre, top = "common", paths("common"), "Claude Codeキャラの要望素材", "qc", REQ
@@ -167,7 +167,7 @@ def receive(a):
     day = datetime.date.today().strftime("%Y%m%d")
     folder = f"{top}/{day}_{slug(a.依頼)}"
     # 11/20 c20261119-22：同じ日に同じ中身の依頼（口パクと全身の動き）が来て、2件目が「既にある」で止まった。
-    #   前の物は触らず、後から来た方の置き場に「_2」「_3」…を付ける（意思決定DB 41ec12971e278154885ce8894c8d4c4f）
+    #   前の物は触らず、後から来た方の置き場に「_2」「_3」…を付ける
     n = 1
     while os.path.exists(f"{root}/{folder}" if n == 1 else f"{root}/{folder}_{n}"): n += 1
     if n > 1: folder = f"{folder}_{n}"
@@ -260,7 +260,7 @@ def request(a):
           f"- 同じ種類の今ある素材：{SITE}/{CHARS[owner]['ページ']}/#{k['タブ']}",
           (f"  本体はGoogleドライブ（このMacのマイドライブ）の「{place}/{k['フォルダ']}/」。" if not (LATER and REF) else
            f"  本体はGoogleドライブの「{place}/{k['フォルダ']}/」。この作業からはドライブを開けないので、見本の写し「{ref_of(kdrv + '/' + k['フォルダ'])}/」を見る。")
-          # 11/19 本人「アイコンやイメージ強化素材もClaude Codeキャラと同様に変に縛られたりしないで作れるようにして。」：共通素材系は参考どまり
+          # 11/19 確認済み：共通素材系は参考どまり
           + ("大きさ・形式・線・色・動きの速さの参考にする（そろえることは求めない。中身に合う形で作る）。" if owner == "common" else "大きさ・形式・線・色・動きの速さをこれにそろえる。")
           + ("「求める品質・条件」と食い違うときは、条件を優先する。" if conds else "")]
     if ex: L += ["  例：" + "、".join(ex)]
@@ -329,7 +329,7 @@ def promote(a):
     its = [x for x in pick(g, a.name) if x["状態"] in ("採用", "仮置き")]
     if not its: sys.exit("採用・仮置きの素材がない（先に decide で採否を記録する）")
     if a.kind == "Vtuber": return promote_vtuber(a, howner, hlib, HD, hroot, hkey, g, its)
-    # 11/20 本人「おすすめで作る」（意思決定DB 41ec12971e278191a188c6f94f4f8484）：口パク・全身の動き・掛け合い・マイクラ・Claude Codeキャラも下ろせるようにした
+    # 11/20 確認済み：口パク・全身の動き・掛け合い・マイクラ・Claude Codeキャラも下ろせるようにした
     if a.kind in MOTION: return promote_motion(a, howner, hlib, HD, hroot, hkey, g, its)
     if a.kind == "Claude Codeキャラ" or hkey == "Claude Codeキャラの要望素材": return promote_cc(a, howner, hlib, HD, hroot, hkey, g, its)
     if a.kind == "背景": return promote_bg(a, howner, hlib, HD, hroot, hkey, g, its)
@@ -406,7 +406,7 @@ def promote_vtuber(a, howner, hlib, HD, hroot, hkey, g, its):
     print(f"Vtuber（{p.get('タブ名', a.時期)}）に下ろした", len(its), "点。add_download_ids.py → build_public.py を流し、make_top.py を流す")
 
 
-# 11/20 本人「おすすめで作る」（意思決定DB 41ec12971e278191a188c6f94f4f8484）：待っている素材（保留・要望素材）を、採否を決めて種類のタブへ移す
+# 11/20 確認済み：待っている素材（保留・要望素材）を、採否を決めて種類のタブへ移す
 MOTION = {"口パク": "口パク", "全身の動き": "全身", "掛け合い": "掛け合い", "マイクラ": "マイクラ"}   # 種類 → 台帳の項目
 FP = shutil.which("ffprobe") or f"{HOME}/.local/bin/ffprobe"
 

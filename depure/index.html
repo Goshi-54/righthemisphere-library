@@ -45,7 +45,7 @@ p{margin:0 0 10px}
 .req-kinds button:disabled{opacity:.35;cursor:not-allowed}
 .req-hint{margin:6px 0 0;color:var(--muted);font-size:13px}
 .req-hint:empty{display:none}
-/* 11/18 本人「トグル形式みたいな感じで必要な時に出す感じにしたい。非表示時のサイズ感は下のフォルダを開くボタンと合わせれれば。」（意思決定DB 41cc12971e278177925acc5c8e93f04d） */
+/* 11/18 確認済み */
 .req-maker:not([open]){background:none;border:0;padding:0;margin:0 0 10px}
 .req-maker>summary{list-style:none;cursor:pointer;width:max-content}
 .req-maker>summary::-webkit-details-marker{display:none}
@@ -130,8 +130,8 @@ p{margin:0 0 10px}
 .small-btn{min-height:30px;padding:3px 10px;font-size:12px}
 .bg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,280px));gap:14px}
 .bg-grid video{width:100%;aspect-ratio:9/16;object-fit:cover;background:#000;display:block}
-/* 11/19 本人「今の保留やアイコンに入っている素材含め表示に一貫性を持たせたいです。」「小さなアイコンも嫌だし、透過素材なのに白いものの上も嫌。素材として見やすいようにバランスとって」
-   （意思決定DB 41dc12971e2781e19431e1e3d9da663e・41dc12971e278162ab04d0a1f806c3cb）→ 札の絵の枠を、どの種類も同じ大きさ（4:3）にし、透過が分かる市松の地に置く */
+/* 11/19 確認済み
+   → 札の絵の枠を、どの種類も同じ大きさ（4:3）にし、透過が分かる市松の地に置く */
 .icon-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(176px,1fr));gap:12px}
 .hold-empty{color:var(--muted);padding:24px 0}
 .group-title.group-target{scroll-margin-top:72px;outline:2px solid var(--accent,#7aa7ff);outline-offset:6px;border-radius:6px}
@@ -266,7 +266,7 @@ dialog::backdrop{background:#000a}
   if (D["ページ名"]) { document.getElementById("page-name").textContent = D["ページ名"]; document.title = D["ページ名"]; }
   document.getElementById("drive-root").href = isChar ? D["キャラ"]["ドライブ"] : D["ドライブ"];
   const CM = D["共通素材"];   // キャラのページ：共通素材の情報
-  // 11/18 本人「リンクボタンをおく、ではなくて今までと同様に開けるようにリンクを埋め込んでください。」（意思決定DB 41bc12971e27812ab625ceaa50a1fb0a）
+  // 11/18 確認済み
   //   → 大元は共通素材（一つ上の階層）のまま、キャラのページでは共通素材の台帳を読み込んで、今までどおりのタブで見せる
   if (CM) {
     try {
@@ -274,7 +274,7 @@ dialog::backdrop{background:#000a}
       const fix = v => typeof v === "string" && v.startsWith("media/") ? CM["ページ"] + v : v;
       ["背景", "アイコン", "イメージ強化"].forEach(k => { D[k] = (C[k] || []).map(x => ({ ...x, src: fix(x.src), poster: fix(x.poster) })); });
       if (C["背景動画生成パック"]) D["背景動画生成パック"] = C["背景動画生成パック"].map(p => ({ ...p, 画像: (p["画像"] || []).map(x => ({ ...x, src: fix(x.src) })) }));
-      // 11/20 本人「でぷれさんの素材ライブラリの共通素材系もちゃんと合わせてください。」：Claude Codeキャラ（中の要望素材も）も共通素材のページと同じに出す
+      // 11/20 確認済み：Claude Codeキャラ（中の要望素材も）も共通素材のページと同じに出す
       if (C["Claude Codeキャラ"]) {
         D["Claude Codeキャラ"] = C["Claude Codeキャラ"].map(x => ({ ...x, src: fix(x.src) }));
         D["Claude Codeキャラの要望素材"] = (C["Claude Codeキャラの要望素材"] || []).map(g => ({ ...g, 素材: g["素材"].map(x => ({ ...x, src: fix(x.src), 比べる: fix(x["比べる"]) })) }));
@@ -284,7 +284,7 @@ dialog::backdrop{background:#000a}
         D["Claude Code_ステッカー"] = C["Claude Code_ステッカー"].map(x => ({ ...x, src: fix(x.src), 静止画: fix(x["静止画"]), ベクター: fix(x["ベクター"]) }));
         if (C["Claude Code_ステッカーのドライブ"]) D["Claude Code_ステッカーのドライブ"] = C["Claude Code_ステッカーのドライブ"];
       }
-      // 11/20 本人「おすすめで作る」（意思決定DB 41ec12971e278191a188c6f94f4f8484）：本人の保留（一つ上の階層）のうち、このキャラの物も種類のタブに「未採用」で出す
+      // 11/20 確認済み：本人の保留（一つ上の階層）のうち、このキャラの物も種類のタブに「未採用」で出す
       D["上の保留"] = (C["保留"] || []).filter(g => g["キャラ名"] === (D["キャラ"] || {})["名前"]).map(g => ({ ...g, 素材: g["素材"].map(x => ({ ...x, src: fix(x.src), 比べる: fix(x["比べる"]) })) }));
     } catch (e) { ["背景", "アイコン", "イメージ強化"].forEach(k => { D[k] = []; }); }
   }
@@ -316,13 +316,13 @@ dialog::backdrop{background:#000a}
   const io = new IntersectionObserver(es => es.forEach(e => { const p = e.target._p; if (!p) return; e.isIntersecting ? p.play() : p.stop(); }), { rootMargin: "80px" });
 
   const first = fr => fr && fr[0] && fr[0].src;
-  // 11/18 本人（意思決定DBに登録済み）：ミニキャラ（口パク・全身の動き・掛け合い）／Vtuber（等身大。一旦、生成時期別）／その他（マイクラ）。
+  // 11/18 本人：ミニキャラ（口パク・全身の動き・掛け合い）／Vtuber（等身大。一旦、生成時期別）／その他（マイクラ）。
   //   素材（背景・アイコン・イメージ強化）の大元は一つ上の階層（共通素材）に置き、キャラのページにはリンクだけを出す
   const has = k => Array.isArray(D[k]) ? true : !!D[k];
   const SG = isChar ? "素材（キャラ共通）" : "素材";
-  // 11/18 本人「Vtuber（等身大）も一括に並べるのではなく口パクや全身の動きのようにページを分けてください。」（意思決定DB 41bc12971e27812ab625ceaa50a1fb0a）
+  // 11/18 確認済み
   //   → 生成時期ごとにタブを分ける（今の版のタブは前と同じ #life）
-  // 11/18 本人「上の階層だけ」（意思決定DB 41cc12971e27816a96c1c9f93186d1b1）：保留を上の階層へ移した時期は、採用して下ろすまで隠す（"非表示"）
+  // 11/18 確認済み：保留を上の階層へ移した時期は、採用して下ろすまで隠す（"非表示"）
   const PERIODS = ((D["等身大"] && D["等身大"]["時期"]) || []).filter(p => !p["非表示"]);
   const holdOf = id => (D["保留"] || []).find(g => g.id === id);
   const periodItems = p => p["今の版"] ? D["等身大"]["動作"] : (p["保留のID"] || []).length ? p["保留のID"].map(holdOf).filter(Boolean).flatMap(g => g["素材"]) : (p["素材"] || []);
@@ -342,17 +342,17 @@ dialog::backdrop{background:#000a}
     has("背景") && { id: "bg", group: SG, label: "背景", n: D["背景"].length, thumb: D["背景"][0] && D["背景"][0].poster, cover: true, render: renderBg },
     has("アイコン") && { id: "icon", group: SG, label: "アイコン", n: D["アイコン"].length, icons: D["アイコン"].slice(0, 4).map(x => x.src), render: renderIcons },
     has("イメージ強化") && { id: "img", group: SG, label: "イメージ強化", n: D["イメージ強化"].length, icons: D["イメージ強化"].length ? D["イメージ強化"].slice(0, 4).map(x => x.src) : null, render: renderImage },
-    // 11/19 本人「Claude Codeキャラ用の素材ライブラリページ作りたいです。階層は共通素材のアイコンやイメージ素材と同じ階層にClaude Codeキャラです。」→「共通素材の中に並べる」
-    //   （意思決定DB 41dc12971e27812e9136de1797481e43・41dc12971e278192a110e40da35606b2）
-    // 11/19 本人「Claude Codeのキャラクターはそこから細分化する必要ない。」「Claude Codeキャラの中の要望素材フォルダを作ってその中に依頼の文章作成ツールも含めて格納して。」
-    //   （41dc12971e27817d9c6dc705a8293594・41dc12971e27817c86bac66ab40769e4）→ 中を分けない1つの一覧と、その中の「要望素材」
+    // 11/19 確認済み→「共通素材の中に並べる」
+    //   
+    // 11/19 確認済み
+    //   → 中を分けない1つの一覧と、その中の「要望素材」
     has("Claude Codeキャラ") && { id: "cc", group: SG, label: "Claude Codeキャラ", n: "正式 " + D["Claude Codeキャラ"].length,
       icons: D["Claude Codeキャラ"].slice(0, 4).map(x => x.src), render: renderCC },
     has("Claude Codeキャラ") && { id: "ccreq", group: SG, sub: true, label: "要望素材", n: (D["Claude Codeキャラの要望素材"] || []).reduce((a, g) => a + g["素材"].length, 0), render: renderCCReq },
     has("Claude Code_ステッカー") && { id: "ccsticker", group: SG, label: "Claude Code_ステッカー", n: D["Claude Code_ステッカー"].length, icons: D["Claude Code_ステッカー"].slice(0, 4).map(x => x.src), render: renderCCSticker },
     has("収録素材") && { id: "recordings", group: "台本・音声", label: "収録素材", n: D["収録素材"].length, thumb: D["収録素材"][0].src, render: renderRecordings },
     has("台本") && { id: "script", group: "台本・音声", label: "台本", n: D["台本"].length, render: renderScripts },
-    // 11/18 本人「別口で「要望素材」みたいなカテゴリを素材ライブラリに用意してそこに格納したい。…各キャラクターページそれぞれに「要望素材」があるイメージ。」（意思決定DB 41cc12971e278179b8c0c7d8a228e510）
+    // 11/18 確認済み
     has("要望素材") && { id: "req", group: "確かめの場", label: "要望素材", n: (D["要望素材"] || []).reduce((a, g) => a + g["素材"].length, 0), render: renderReq },
     has("保留") && { id: "hold", group: "確かめの場", label: "保留", n: (D["保留"] || []).reduce((a, g) => a + g["素材"].length, 0), render: renderHold },
   ].filter(Boolean);
@@ -548,7 +548,7 @@ dialog::backdrop{background:#000a}
     panel.append(g);
   }
 
-  // 11/20 本人「おすすめで作る」（意思決定DB 41ec12971e278191a188c6f94f4f8484）：採否を待つ間も、種類のタブの中に「未採用」の印で出す。
+  // 11/20 確認済み：採否を待つ間も、種類のタブの中に「未採用」の印で出す。
   //   採用されると、上の一覧に移り、ここからは消える。不採用は台帳の「前の版・非採用」に残し、ページには出さない
   const PEND_GROUPS = () => [
     ...(D["要望素材"] || []).map(g => ({ g, from: "Chatworkの要望" })),
@@ -706,7 +706,7 @@ dialog::backdrop{background:#000a}
     });
     panel.append(grid);
   }
-  // 11/18 本人「等身大って言葉自体使わない」：組の名前の頭の「等身大」は出さない（ドライブのフォルダ名・依頼の名前はそのまま）
+  // 11/18 確認済み：組の名前の頭の「等身大」は出さない（ドライブのフォルダ名・依頼の名前はそのまま）
   const groupName = g => g["依頼"].replace(/^(Vtuber|等身大)_?/, "");
 
   function renderRecordings() {
@@ -836,8 +836,8 @@ dialog::backdrop{background:#000a}
     pendingSection(["アイコン"]);
   }
 
-  // 11/19 本人「ドット絵キャラ_基本とかの名前も「基本」とかにしてダウンロードしたら素材名が「Claude Codeキャラ_基本」とかでいい。」
-  //   「案A（20枚のまま）」（41dc12971e278125a69ae427ee8638f9）：保留の20点も、止まった絵と動く絵を別の枚のまま並べる
+  // 11/19 確認済み
+  //   「案A（20枚のまま）」：保留の20点も、止まった絵と動く絵を別の枚のまま並べる
   const FOLDER_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M3 6.5A1.5 1.5 0 0 1 4.5 5h4.2l2 2.2h8.8A1.5 1.5 0 0 1 21 8.7v9.8a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 18.5z"/></svg>';
   const ccName = x => x["名前"] || base(x["ファイル"]).replace(/^(ドット絵キャラ|Claude Codeキャラ)_/, "");
   function renderCCSticker() {
@@ -899,7 +899,7 @@ dialog::backdrop{background:#000a}
   function renderCCReq() {
     const bc = $("nav", "crumb"), up = $("button", "crumb-link", "Claude Codeキャラ"); up.type = "button"; up.addEventListener("click", () => go("cc"));
     bc.append(up, " ▸ 要望素材"); panel.append(bc);
-    reqMaker({ chara: "Claude Code", kinds: false, example: "例：考え込んでから、ひらめいて喜ぶ" });   // 11/19 本人「…共通素材系は種類なしで受ける…」：種類を選ばせない
+    reqMaker({ chara: "Claude Code", kinds: false, example: "例：考え込んでから、ひらめいて喜ぶ" });   // 11/19 確認済み：種類を選ばせない
     const groups = D["Claude Codeキャラの要望素材"] || [];
     if (!groups.length) { panel.append($("p", "hold-empty", "今は要望素材はありません。")); return; }
     groups.slice().reverse().forEach(g => {
@@ -909,9 +909,9 @@ dialog::backdrop{background:#000a}
     });
   }
 
-  // 11/14 本人（意思決定DBに登録済み）：保留の素材（Chatwork経由の依頼で作ったものを含む）も公開ページに出す
+  // 11/14 本人：保留の素材（Chatwork経由の依頼で作ったものを含む）も公開ページに出す
   function renderHold() {
-    // 11/20 説明文は外した（11/18 の問い「保留のタブの説明文」。本人 11/20「おすすめ通りでいい」意思決定DB 41ec12971e27811a9adbe336c576b7b7）
+    // 11/20 説明文は外した（11/18 の問い「保留のタブの説明文」。11/20 確認済み）
     const groups = D["保留"] || [];
     if (!groups.length) { panel.append($("p", "hold-empty", "今は保留の素材はありません。")); return; }
     if (D["保留のドライブ"]) { const a = $("a", "link-btn", "保留のフォルダを開く"); a.href = D["保留のドライブ"]; a.target = "_blank"; a.rel = "noopener"; panel.append(a); }
@@ -923,12 +923,11 @@ dialog::backdrop{background:#000a}
     });
   }
   // 11/18 要望素材：Chatworkの要望で作った素材（本人が作った保留とは別に置く）
-  // 11/18 本人「Chatworkでの入力がしやすいようにカテゴリとかは選択式で選んで最後に希望を入力するようなツールを素材ライブラリに作りたいね。…
-  //   後、Chatworkの要望で作った素材です。新しく届いたものを上に出します。は削除で。要望素材は素材ライブラリ側からもダウンロードできるように。」（意思決定DB 41cc12971e2781b0adf2fce903e39c62）
+  // 11/18 確認済み
   // 作る文は ~/Code/systems/library/chatwork/intake.py が読む型（[info][title]素材の生成[/title] キャラ／種類／中身）にそろえる
   const REQ_KINDS = ["口パク", "全身の動き", "掛け合い", "Vtuber", "マイクラ", "アイコン", "イメージ強化", "背景", "そのほか"];
-  // 11/19 本人「足して公開して」（意思決定DB 41cc12971e2781029483d4804c865d63）：8種類とも受け付けるので、マイクラのボタンを足した
-  // 11/18 本人「いつまでにの項目はいらないかな。／動画の明るさ・質感の調整は、調整ツールの「設定をコピー」から頼めますの文もいらない」（同じ行）→ 外した
+  // 11/19 確認済み：8種類とも受け付けるので、マイクラのボタンを足した
+  // 11/18 確認済み（同じ行）→ 外した
   function reqMaker(opt) {
     opt = opt || {};
     const box = $("details", "req-maker"), chara = opt.chara || (D["キャラ"] || {})["名前"] || D["ページ名"] || "", kinds = opt.kinds === false ? [] : (opt.kinds || REQ_KINDS);   // kinds: false で種類を選ばせない
@@ -939,7 +938,7 @@ dialog::backdrop{background:#000a}
     const what = $("textarea"); what.id = "req-what"; what.rows = 2; what.placeholder = opt.example || "例：驚いて「えっ」と言う";
     const ref = $("input"); ref.id = "req-ref"; ref.type = "text"; ref.placeholder = "例：参考の動画のURL、似せたい素材の名前";
     const out = $("pre", "req-out"), copy = $("button", "", "文をコピー"), note = $("p", "req-note", "");
-    // 11/18 本人の見本で型を変えた：題「素材の生成」、項目に■を付けない（意思決定DB DEC-2129 41cc12971e2781efb043dabd9e410408）
+    // 11/18 本人の見本で型を変えた：題「素材の生成」、項目に■を付けない
     const text = () => ["[info][title]素材の生成[/title]", `キャラ：${chara}`, ...(kind ? [`種類：${kind}`] : []), `中身：${what.value.trim().replace(/\s*\n\s*/g, "　")}`]
       .concat(ref.value.trim() ? [`参考：${ref.value.trim()}`] : [], ["[/info]"]).join("\n");
     const update = () => { out.textContent = text(); copy.disabled = !what.value.trim(); note.textContent = what.value.trim() ? "" : "中身を書くと、コピーできます"; };
