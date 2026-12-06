@@ -6937,6 +6937,1093 @@
           "コマ"
         ]
       ]
+    },
+    {
+      "コマ": [
+        {
+          "src": "media/f/9282162c6e14.avif",
+          "ms": 290,
+          "label": "微笑んでしゃがむ"
+        },
+        {
+          "src": "media/f/b6cc76fd408a.avif",
+          "ms": 180,
+          "label": "こぶしを上げて跳び上がる"
+        },
+        {
+          "src": "media/f/4b29685535f1.avif",
+          "ms": 210,
+          "label": "最高点で満面の笑顔"
+        },
+        {
+          "src": "media/f/7c25391216e8.avif",
+          "ms": 180,
+          "label": "下降開始"
+        },
+        {
+          "src": "media/f/bf0485bdb460.avif",
+          "ms": 230,
+          "label": "膝を曲げて着地"
+        },
+        {
+          "src": "media/f/35fe0a79b999.avif",
+          "ms": 450,
+          "label": "笑顔で立ち戻る"
+        }
+      ],
+      "ファイル": [
+        "大きく喜んでジャンプする.gif",
+        "大きく喜んでジャンプする_ループ.gif"
+      ],
+      "コマのファイル": [
+        "大きく喜んでジャンプする_01_微笑んでしゃがむ.png",
+        "大きく喜んでジャンプする_02_こぶしを上げて跳び上がる.png",
+        "大きく喜んでジャンプする_03_最高点で満面の笑顔.png",
+        "大きく喜んでジャンプする_04_下降開始.png",
+        "大きく喜んでジャンプする_05_膝を曲げて着地.png",
+        "大きく喜んでジャンプする_06_笑顔で立ち戻る.png"
+      ],
+      "置き場": {
+        "url": "https://drive.google.com/drive/folders/1AndWZG50h0Jul5iC-2qVapxHrDN2zi92"
+      },
+      "コマの見本": [
+        "media/koma/a1ca4356d460bc.avif",
+        "media/koma/0ce7252fef06d4.avif",
+        "media/koma/b579d00aaf6923.avif",
+        "media/koma/68c92c28db50f8.avif",
+        "media/koma/c13a9154fb63e9.avif",
+        "media/koma/09fef7ee50509f.avif"
+      ],
+      "dl": [
+        [
+          "大きく喜んでジャンプする.gif",
+          "1T4Di0ezaSDUy_HhAVFg9F8mJATNyk771",
+          "本体"
+        ],
+        [
+          "大きく喜んでジャンプする_ループ.gif",
+          "1LwT8TRzaYBWTQ10f-PQ0hndk2rsGTmsy",
+          "本体"
+        ],
+        [
+          "大きく喜んでジャンプする_01_微笑んでしゃがむ.png",
+          "1dTLSAzFsOSuyjWnErjH7AUc2jkuyj6Qk",
+          "コマ"
+        ],
+        [
+          "大きく喜んでジャンプする_02_こぶしを上げて跳び上がる.png",
+          "1Q2Nyqw5rI0MCRb0kbDYAqrXLWVH8c2lO",
+          "コマ"
+        ],
+        [
+          "大きく喜んでジャンプする_03_最高点で満面の笑顔.png",
+          "1wbZY8o8N5wfxjTQErticN0SVkNkdjvQj",
+          "コマ"
+        ],
+        [
+          "大きく喜んでジャンプする_04_下降開始.png",
+          "12Lk5yU0jA6YLmkI8H-dNZojTd_fHdVUf",
+          "コマ"
+        ],
+        [
+          "大きく喜んでジャンプする_05_膝を曲げて着地.png",
+          "1zpEcgaWxEGkrFyTjxMVelYtA4_EhSGXo",
+          "コマ"
+        ],
+        [
+          "大きく喜んでジャンプする_06_笑顔で立ち戻る.png",
+          "1TWJuMHAmouh5X0vGvxtdUJSP0esDq79R",
+          "コマ"
+        ]
+      ]
+    },
+    {
+      "コマ": [
+        {
+          "src": "media/f/12aa51eb60df.avif",
+          "ms": 300,
+          "label": "通常微笑みで立つ"
+        },
+        {
+          "src": "media/f/a51935894295.avif",
+          "ms": 230,
+          "label": "両腕を上げ始める"
+        },
+        {
+          "src": "media/f/b6396c0dfffd.avif",
+          "ms": 300,
+          "label": "両手ピースで満面の笑顔"
+        },
+        {
+          "src": "media/f/45c58444f79b.avif",
+          "ms": 210,
+          "label": "ピースのまま小さく弾む"
+        },
+        {
+          "src": "media/f/e3336e496c54.avif",
+          "ms": 490,
+          "label": "笑顔ピース決め"
+        }
+      ],
+      "ファイル": [
+        "笑顔で両手でピース.gif",
+        "笑顔で両手でピース_ループ.gif"
+      ],
+      "コマのファイル": [
+        "笑顔で両手でピース_01_通常微笑みで立つ.png",
+        "笑顔で両手でピース_02_両腕を上げ始める.png",
+        "笑顔で両手でピース_03_両手ピースで満面の笑顔.png",
+        "笑顔で両手でピース_04_ピースのまま小さく弾む.png",
+        "笑顔で両手でピース_05_笑顔ピース決め.png"
+      ],
+      "置き場": {
+        "url": "https://drive.google.com/drive/folders/1AndWZG50h0Jul5iC-2qVapxHrDN2zi92"
+      },
+      "コマの見本": [
+        "media/koma/483ba8cd0235e3.avif",
+        "media/koma/1a8d0994ff05c5.avif",
+        "media/koma/e9a1e3945240c1.avif",
+        "media/koma/ac14c53aaaf822.avif",
+        "media/koma/b72f50f27943fc.avif"
+      ],
+      "dl": [
+        [
+          "笑顔で両手でピース.gif",
+          "1cnMwDG06sj_gtugqn6hSUW9psDxLn8iU",
+          "本体"
+        ],
+        [
+          "笑顔で両手でピース_ループ.gif",
+          "1RLclMJEl_LMOXp6wbq-LVvcragl25AxZ",
+          "本体"
+        ],
+        [
+          "笑顔で両手でピース_01_通常微笑みで立つ.png",
+          "128yZbTi12UbCDhGUOs-nP_tFuR05cwfB",
+          "コマ"
+        ],
+        [
+          "笑顔で両手でピース_02_両腕を上げ始める.png",
+          "1fMJO8PaCJ0utJPzuSMFxQKxU_oQehoC2",
+          "コマ"
+        ],
+        [
+          "笑顔で両手でピース_03_両手ピースで満面の笑顔.png",
+          "1wP6b-iFmlXOyA6sdl_s0fgh9BtEaaUhL",
+          "コマ"
+        ],
+        [
+          "笑顔で両手でピース_04_ピースのまま小さく弾む.png",
+          "1AzD4T3N-c0jRh6B38sd3kThpZ7oRlN7V",
+          "コマ"
+        ],
+        [
+          "笑顔で両手でピース_05_笑顔ピース決め.png",
+          "1t6QlXStKDV7XIfPsILCUgV1OltH5g2iM",
+          "コマ"
+        ]
+      ]
+    },
+    {
+      "コマ": [
+        {
+          "src": "media/f/d2771f20ec83.avif",
+          "ms": 320,
+          "label": "通常立ち"
+        },
+        {
+          "src": "media/f/ac059cc506ad.avif",
+          "ms": 150,
+          "label": "眉を寄せて腕組み開始"
+        },
+        {
+          "src": "media/f/4daa8ddcca3d.avif",
+          "ms": 130,
+          "label": "胸の前で腕を組み頬を軽く膨らませ始める"
+        },
+        {
+          "src": "media/f/e96587dd86d1.avif",
+          "ms": 370,
+          "label": "自然にぷくっと膨らませてジト目で拗ねる"
+        },
+        {
+          "src": "media/f/252cec1f027b.avif",
+          "ms": 140,
+          "label": "拗ね顔のままわずかに肩を揺らす"
+        },
+        {
+          "src": "media/f/d0e178cc4440.avif",
+          "ms": 620,
+          "label": "自然なぷくっと拗ね決め顔"
+        },
+        {
+          "src": "media/f/372697ca9a2b.avif",
+          "ms": 120,
+          "label": "コマ07"
+        },
+        {
+          "src": "media/f/718e4e20b8eb.avif",
+          "ms": 130,
+          "label": "コマ08"
+        }
+      ],
+      "ファイル": [
+        "腕を組んで頬を膨らませて拗ねる.gif",
+        "腕を組んで頬を膨らませて拗ねる_ループ.gif"
+      ],
+      "コマのファイル": [
+        "腕を組んで頬を膨らませて拗ねる_01_通常立ち.png",
+        "腕を組んで頬を膨らませて拗ねる_02_眉を寄せて腕組み開始.png",
+        "腕を組んで頬を膨らませて拗ねる_03_胸の前で腕を組み頬を軽く膨らませ始める.png",
+        "腕を組んで頬を膨らませて拗ねる_04_自然にぷくっと膨らませてジト目で拗ねる.png",
+        "腕を組んで頬を膨らませて拗ねる_05_拗ね顔のままわずかに肩を揺らす.png",
+        "腕を組んで頬を膨らませて拗ねる_06_自然なぷくっと拗ね決め顔.png"
+      ],
+      "置き場": {
+        "url": "https://drive.google.com/drive/folders/1AndWZG50h0Jul5iC-2qVapxHrDN2zi92"
+      },
+      "コマの見本": [
+        "media/koma/f2f54c967b6a69.avif",
+        "media/koma/7a3a6a7c635fb3.avif",
+        "media/koma/8c27b2bf6c570b.avif",
+        "media/koma/f446aef601b7fe.avif",
+        "media/koma/2d6d28657f6a37.avif",
+        "media/koma/7d23498d77e80d.avif"
+      ],
+      "dl": [
+        [
+          "腕を組んで頬を膨らませて拗ねる.gif",
+          "1WDEAEf8RRxacZPrV1Hn2BpZy71fQcnaT",
+          "本体"
+        ],
+        [
+          "腕を組んで頬を膨らませて拗ねる_ループ.gif",
+          "1nBoNwhMcTF8i6DWKAEOt0PDyeS1DQxwC",
+          "本体"
+        ],
+        [
+          "腕を組んで頬を膨らませて拗ねる_01_通常立ち.png",
+          "1I8s-SaiV6SD2meALodltHFKWKNrrqkDy",
+          "コマ"
+        ],
+        [
+          "腕を組んで頬を膨らませて拗ねる_02_眉を寄せて腕組み開始.png",
+          "10Sa-8-kAVQWNeZPw7-mnd0JNhMBIrTBL",
+          "コマ"
+        ],
+        [
+          "腕を組んで頬を膨らませて拗ねる_03_胸の前で腕を組み頬を軽く膨らませ始める.png",
+          "1WW1hxlAsmHL1gFke_oRbSYscYEmVyeNj",
+          "コマ"
+        ],
+        [
+          "腕を組んで頬を膨らませて拗ねる_04_自然にぷくっと膨らませてジト目で拗ねる.png",
+          "1Ar1aEMuDKHvEb14d8qY-AvFK0qZUdmV4",
+          "コマ"
+        ],
+        [
+          "腕を組んで頬を膨らませて拗ねる_05_拗ね顔のままわずかに肩を揺らす.png",
+          "1KlTkujJ8IfbHTiI5Vmus0B06DJzq3vXd",
+          "コマ"
+        ],
+        [
+          "腕を組んで頬を膨らませて拗ねる_06_自然なぷくっと拗ね決め顔.png",
+          "1Lmtk1hDsasjaMtqet0k3tGFGltPAqly5",
+          "コマ"
+        ]
+      ]
+    },
+    {
+      "コマ": [
+        {
+          "src": "media/f/a7ac8c79e5ef.avif",
+          "ms": 320,
+          "label": "通常立ち"
+        },
+        {
+          "src": "media/f/f1f65d59536f.avif",
+          "ms": 220,
+          "label": "右腕を上げ始める"
+        },
+        {
+          "src": "media/f/c546c12cc6eb.avif",
+          "ms": 240,
+          "label": "ブリッジに人差し指を添える"
+        },
+        {
+          "src": "media/f/08e912ef60b3.avif",
+          "ms": 270,
+          "label": "クイッと押し上げ目を細めて微笑む"
+        },
+        {
+          "src": "media/f/051a1c115b0c.avif",
+          "ms": 430,
+          "label": "押し上げ決め顔を維持"
+        },
+        {
+          "src": "media/f/ecf820f885c2.avif",
+          "ms": 230,
+          "label": "右腕を下ろして微笑み戻る"
+        }
+      ],
+      "ファイル": [
+        "片手でメガネのブリッジを押し上げる.gif",
+        "片手でメガネのブリッジを押し上げる_ループ.gif"
+      ],
+      "コマのファイル": [
+        "片手でメガネのブリッジを押し上げる_01_通常立ち.png",
+        "片手でメガネのブリッジを押し上げる_02_右腕を上げ始める.png",
+        "片手でメガネのブリッジを押し上げる_03_ブリッジに人差し指を添える.png",
+        "片手でメガネのブリッジを押し上げる_04_クイッと押し上げ目を細めて微笑む.png",
+        "片手でメガネのブリッジを押し上げる_05_押し上げ決め顔を維持.png",
+        "片手でメガネのブリッジを押し上げる_06_右腕を下ろして微笑み戻る.png"
+      ],
+      "置き場": {
+        "url": "https://drive.google.com/drive/folders/1AndWZG50h0Jul5iC-2qVapxHrDN2zi92"
+      },
+      "コマの見本": [
+        "media/koma/36a74fe98b29b1.avif",
+        "media/koma/a2b6ddb30d6333.avif",
+        "media/koma/cc11dc19bb174e.avif",
+        "media/koma/55198491ab22dd.avif",
+        "media/koma/eec4bdf495d371.avif",
+        "media/koma/767c4598a33922.avif"
+      ],
+      "dl": [
+        [
+          "片手でメガネのブリッジを押し上げる.gif",
+          "1T0FvPgpfGbXNohFSyLwCgH6AKc_u5HjF",
+          "本体"
+        ],
+        [
+          "片手でメガネのブリッジを押し上げる_ループ.gif",
+          "1bl93zIxHmUx-A4InawLAsS7kEVhiFaLP",
+          "本体"
+        ],
+        [
+          "片手でメガネのブリッジを押し上げる_01_通常立ち.png",
+          "1gnbELhDh0V2x5hHPn_CU7nQZhb1Z81wA",
+          "コマ"
+        ],
+        [
+          "片手でメガネのブリッジを押し上げる_02_右腕を上げ始める.png",
+          "17FCdixuxoWvORH1xDb36l6MrMfR4Kh9N",
+          "コマ"
+        ],
+        [
+          "片手でメガネのブリッジを押し上げる_03_ブリッジに人差し指を添える.png",
+          "1M0yvoWWTfG3oOOSuhAGU_Ck7btsdk8St",
+          "コマ"
+        ],
+        [
+          "片手でメガネのブリッジを押し上げる_04_クイッと押し上げ目を細めて微笑む.png",
+          "1mFzp2Yo8cNhm0xuKFINnPSSFIly_HPRA",
+          "コマ"
+        ],
+        [
+          "片手でメガネのブリッジを押し上げる_05_押し上げ決め顔を維持.png",
+          "1abfuBogJBEE-10MzKeLYpu_KWbFs5GLG",
+          "コマ"
+        ],
+        [
+          "片手でメガネのブリッジを押し上げる_06_右腕を下ろして微笑み戻る.png",
+          "1Ft4IcZYynD89aQ8iO699eZWv01xg5AcJ",
+          "コマ"
+        ]
+      ]
+    },
+    {
+      "コマ": [
+        {
+          "src": "media/f/89f6a4be2028.avif",
+          "ms": 310,
+          "label": "通常立ち"
+        },
+        {
+          "src": "media/f/b7920cec73f2.avif",
+          "ms": 240,
+          "label": "両腕を胸元へ上げ始める"
+        },
+        {
+          "src": "media/f/034674053daa.avif",
+          "ms": 270,
+          "label": "両手の指先を合わせてハートを作る"
+        },
+        {
+          "src": "media/f/5677b174229f.avif",
+          "ms": 330,
+          "label": "両手ハートで満面の笑顔"
+        },
+        {
+          "src": "media/f/de7980e219ec.avif",
+          "ms": 430,
+          "label": "両手ハートで目を開けてニコッと笑う"
+        },
+        {
+          "src": "media/f/027271b31a4f.avif",
+          "ms": 240,
+          "label": "両手を下ろし始めて微笑む"
+        }
+      ],
+      "ファイル": [
+        "笑顔で両手のハートを作る.gif",
+        "笑顔で両手のハートを作る_ループ.gif"
+      ],
+      "コマのファイル": [
+        "笑顔で両手のハートを作る_01_通常立ち.png",
+        "笑顔で両手のハートを作る_02_両腕を胸元へ上げ始める.png",
+        "笑顔で両手のハートを作る_03_両手の指先を合わせてハートを作る.png",
+        "笑顔で両手のハートを作る_04_両手ハートで満面の笑顔.png",
+        "笑顔で両手のハートを作る_05_両手ハートで目を開けてニコッと笑う.png",
+        "笑顔で両手のハートを作る_06_両手を下ろし始めて微笑む.png"
+      ],
+      "置き場": {
+        "url": "https://drive.google.com/drive/folders/1AndWZG50h0Jul5iC-2qVapxHrDN2zi92"
+      },
+      "コマの見本": [
+        "media/koma/b3f0b64d880ca7.avif",
+        "media/koma/6437cb806d701e.avif",
+        "media/koma/df7eb2cacc7ef1.avif",
+        "media/koma/2091f656a3dcd2.avif",
+        "media/koma/a47d32ce65256e.avif",
+        "media/koma/2f112e7fd82b54.avif"
+      ],
+      "dl": [
+        [
+          "笑顔で両手のハートを作る.gif",
+          "1QTS3tDYiNLyl6XPnE5K0CEJwGnwvJKnr",
+          "本体"
+        ],
+        [
+          "笑顔で両手のハートを作る_ループ.gif",
+          "14DjCV2PLXJ76zCvo0qChm3Ll5p9SLosm",
+          "本体"
+        ],
+        [
+          "笑顔で両手のハートを作る_01_通常立ち.png",
+          "1Vbz2F4uxu4VPyK-WJGf_ZRbEZydSDrfI",
+          "コマ"
+        ],
+        [
+          "笑顔で両手のハートを作る_02_両腕を胸元へ上げ始める.png",
+          "1CfkB35bJyaswyp0CzHY7kKAJVQHd2147",
+          "コマ"
+        ],
+        [
+          "笑顔で両手のハートを作る_03_両手の指先を合わせてハートを作る.png",
+          "1fj6fafTDvOUhx4N6A7N7ukiBxIoegGO6",
+          "コマ"
+        ],
+        [
+          "笑顔で両手のハートを作る_04_両手ハートで満面の笑顔.png",
+          "1UFdInBQRMAICk9TJvMUCFk5B-h-mdhT2",
+          "コマ"
+        ],
+        [
+          "笑顔で両手のハートを作る_05_両手ハートで目を開けてニコッと笑う.png",
+          "1oRWC111tBPqvInMsRXEj-RflmSfoNkv3",
+          "コマ"
+        ],
+        [
+          "笑顔で両手のハートを作る_06_両手を下ろし始めて微笑む.png",
+          "1-DZyym3htxFmaweBGSLG1vtBJtGQOo_X",
+          "コマ"
+        ]
+      ]
+    },
+    {
+      "コマ": [
+        {
+          "src": "media/f/e599ab1b9401.avif",
+          "ms": 320,
+          "label": "通常立ち"
+        },
+        {
+          "src": "media/f/f0b15c2b6875.avif",
+          "ms": 240,
+          "label": "右上を見上げ始める"
+        },
+        {
+          "src": "media/f/78b3f7ad7d06.avif",
+          "ms": 290,
+          "label": "手のひらを広げて要点を示す"
+        },
+        {
+          "src": "media/f/cc327ecdbb32.avif",
+          "ms": 300,
+          "label": "上を見上げて明るく説明する"
+        },
+        {
+          "src": "media/f/fa874ab159cd.avif",
+          "ms": 400,
+          "label": "上を見上げて微笑み一拍置く"
+        },
+        {
+          "src": "media/f/854a1caa0dee.avif",
+          "ms": 240,
+          "label": "腕を下ろして正面微笑みへ戻る"
+        }
+      ],
+      "ファイル": [
+        "上を見上げながら説明する.gif",
+        "上を見上げながら説明する_ループ.gif"
+      ],
+      "コマのファイル": [
+        "上を見上げながら説明する_01_通常立ち.png",
+        "上を見上げながら説明する_02_右上を見上げ始める.png",
+        "上を見上げながら説明する_03_手のひらを広げて要点を示す.png",
+        "上を見上げながら説明する_04_上を見上げて明るく説明する.png",
+        "上を見上げながら説明する_05_上を見上げて微笑み一拍置く.png",
+        "上を見上げながら説明する_06_腕を下ろして正面微笑みへ戻る.png"
+      ],
+      "置き場": {
+        "url": "https://drive.google.com/drive/folders/1AndWZG50h0Jul5iC-2qVapxHrDN2zi92"
+      },
+      "コマの見本": [
+        "media/koma/b409a5fc6ccdc4.avif",
+        "media/koma/027b05ddeb1042.avif",
+        "media/koma/70838316813d0c.avif",
+        "media/koma/e82e04de6a6006.avif",
+        "media/koma/a70b40e2f4855a.avif",
+        "media/koma/49aa7807065775.avif"
+      ],
+      "dl": [
+        [
+          "上を見上げながら説明する.gif",
+          "1qSpUOROHJvOKKLyTdiI73_z6zMg0mQz4",
+          "本体"
+        ],
+        [
+          "上を見上げながら説明する_ループ.gif",
+          "1qOQzwv2yPsFjajjzKsEMfU3NPdq4--yN",
+          "本体"
+        ],
+        [
+          "上を見上げながら説明する_01_通常立ち.png",
+          "1kl1I9zcpP4Rwogr-ul2hkPk0ArWnlnff",
+          "コマ"
+        ],
+        [
+          "上を見上げながら説明する_02_右上を見上げ始める.png",
+          "1_F3KdKT5akIo8kppEHR7jrv4_7ewvi45",
+          "コマ"
+        ],
+        [
+          "上を見上げながら説明する_03_手のひらを広げて要点を示す.png",
+          "1O1jdx5NAhJmvhSnue4c9VYrjLilZ7jw0",
+          "コマ"
+        ],
+        [
+          "上を見上げながら説明する_04_上を見上げて明るく説明する.png",
+          "1vZ_3AzR0u8XC5ePSRXSn-6vFoIQxpTQU",
+          "コマ"
+        ],
+        [
+          "上を見上げながら説明する_05_上を見上げて微笑み一拍置く.png",
+          "1EFdIvk8L-E96Fju4DfqukkQJRAJQN7p1",
+          "コマ"
+        ],
+        [
+          "上を見上げながら説明する_06_腕を下ろして正面微笑みへ戻る.png",
+          "1g_YkXiCqFZyusgddWqnaBVbQct5GZUEY",
+          "コマ"
+        ]
+      ]
+    },
+    {
+      "コマ": [
+        {
+          "src": "media/f/6bad75af6d17.avif",
+          "ms": 320,
+          "label": "通常立ち"
+        },
+        {
+          "src": "media/f/99f0460f10d3.avif",
+          "ms": 260,
+          "label": "左手を腰へ当て右腕を構える"
+        },
+        {
+          "src": "media/f/08a4ffc23b9c.avif",
+          "ms": 240,
+          "label": "右手人差し指を手前へ突き出す"
+        },
+        {
+          "src": "media/f/17d0d9b21df0.avif",
+          "ms": 300,
+          "label": "指差し決めポーズを維持_口開き"
+        },
+        {
+          "src": "media/f/890987844e1d.avif",
+          "ms": 420,
+          "label": "指差し決めポーズを維持_ニヤリ微笑み"
+        },
+        {
+          "src": "media/f/d304d1a718f8.avif",
+          "ms": 240,
+          "label": "両手を戻し始めて微笑む"
+        }
+      ],
+      "ファイル": [
+        "片手を腰に当てて犯人を指差す.gif",
+        "片手を腰に当てて犯人を指差す_ループ.gif"
+      ],
+      "コマのファイル": [
+        "片手を腰に当てて犯人を指差す_01_通常立ち.png",
+        "片手を腰に当てて犯人を指差す_02_左手を腰へ当て右腕を構える.png",
+        "片手を腰に当てて犯人を指差す_03_右手人差し指を手前へ突き出す.png",
+        "片手を腰に当てて犯人を指差す_04_指差し決めポーズを維持_口開き.png",
+        "片手を腰に当てて犯人を指差す_05_指差し決めポーズを維持_ニヤリ微笑み.png",
+        "片手を腰に当てて犯人を指差す_06_両手を戻し始めて微笑む.png"
+      ],
+      "置き場": {
+        "url": "https://drive.google.com/drive/folders/1AndWZG50h0Jul5iC-2qVapxHrDN2zi92"
+      },
+      "コマの見本": [
+        "media/koma/280b82d715dae9.avif",
+        "media/koma/7bacf534e76dae.avif",
+        "media/koma/9178b7218c950d.avif",
+        "media/koma/b1fce3d4b335b8.avif",
+        "media/koma/a5a24a1241401f.avif",
+        "media/koma/818f799195133a.avif"
+      ],
+      "dl": [
+        [
+          "片手を腰に当てて犯人を指差す.gif",
+          "16BbRYyRIHN8pj3n8CLVaPPGR5BZBgc2t",
+          "本体"
+        ],
+        [
+          "片手を腰に当てて犯人を指差す_ループ.gif",
+          "1KLcC-cNA8KzNNPsEcpTvY4CVqrvGYbft",
+          "本体"
+        ],
+        [
+          "片手を腰に当てて犯人を指差す_01_通常立ち.png",
+          "14lp3kqLStCe1zjC2ePd6TSTM0QuA2TPe",
+          "コマ"
+        ],
+        [
+          "片手を腰に当てて犯人を指差す_02_左手を腰へ当て右腕を構える.png",
+          "1zbwx9aOX9e2og9F2TJ3YSIPVNm6Uz_UR",
+          "コマ"
+        ],
+        [
+          "片手を腰に当てて犯人を指差す_03_右手人差し指を手前へ突き出す.png",
+          "1JH8z1vqzflXb-t1PLXVVyUO_pe_acL1_",
+          "コマ"
+        ],
+        [
+          "片手を腰に当てて犯人を指差す_04_指差し決めポーズを維持_口開き.png",
+          "13EHWGVOQH7X6OD2ZVb34gsj6UAhmdGcA",
+          "コマ"
+        ],
+        [
+          "片手を腰に当てて犯人を指差す_05_指差し決めポーズを維持_ニヤリ微笑み.png",
+          "1E76nHw5dvBKRLGFjZ6zjR4l7VpmtxuWl",
+          "コマ"
+        ],
+        [
+          "片手を腰に当てて犯人を指差す_06_両手を戻し始めて微笑む.png",
+          "1Sa13KAtySmpZO0f2juAPefU7PVqRUBEE",
+          "コマ"
+        ]
+      ]
+    },
+    {
+      "コマ": [
+        {
+          "src": "media/f/0c12007a6521.avif",
+          "ms": 320,
+          "label": "通常立ち"
+        },
+        {
+          "src": "media/f/eaf9490d643d.avif",
+          "ms": 240,
+          "label": "ハッと目を見開き両腕を上げ始める"
+        },
+        {
+          "src": "media/f/0a7c3e817a38.avif",
+          "ms": 270,
+          "label": "驚いて両手を肩の高さまで上げる"
+        },
+        {
+          "src": "media/f/85cf4e4b4e2c.avif",
+          "ms": 420,
+          "label": "驚きピーク_両手を開いてキープ"
+        },
+        {
+          "src": "media/f/dbc53066d0a1.avif",
+          "ms": 280,
+          "label": "驚きが落ち着き小さく微笑む"
+        },
+        {
+          "src": "media/f/72e2e0da2773.avif",
+          "ms": 240,
+          "label": "両手を戻し始めて通常立ちへ戻る"
+        }
+      ],
+      "ファイル": [
+        "驚いて両手を肩まで上げる.gif",
+        "驚いて両手を肩まで上げる_ループ.gif"
+      ],
+      "コマのファイル": [
+        "驚いて両手を肩まで上げる_01_通常立ち.png",
+        "驚いて両手を肩まで上げる_02_ハッと目を見開き両腕を上げ始める.png",
+        "驚いて両手を肩まで上げる_03_驚いて両手を肩の高さまで上げる.png",
+        "驚いて両手を肩まで上げる_04_驚きピーク_両手を開いてキープ.png",
+        "驚いて両手を肩まで上げる_05_驚きが落ち着き小さく微笑む.png",
+        "驚いて両手を肩まで上げる_06_両手を戻し始めて通常立ちへ戻る.png"
+      ],
+      "置き場": {
+        "url": "https://drive.google.com/drive/folders/1AndWZG50h0Jul5iC-2qVapxHrDN2zi92"
+      },
+      "コマの見本": [
+        "media/koma/410f1f0cc1651d.avif",
+        "media/koma/e6226ab5b4584c.avif",
+        "media/koma/8cca75bbb1b129.avif",
+        "media/koma/e495be07aea2e8.avif",
+        "media/koma/13b56581528c81.avif",
+        "media/koma/df695bd4d041e1.avif"
+      ],
+      "dl": [
+        [
+          "驚いて両手を肩まで上げる.gif",
+          "1nvTBeGJ3gbzbIO485-uDOw33Ui8ZSDDt",
+          "本体"
+        ],
+        [
+          "驚いて両手を肩まで上げる_ループ.gif",
+          "1XWM0w2LOHnMs4mKZwIdFyPxUAbwBzRPy",
+          "本体"
+        ],
+        [
+          "驚いて両手を肩まで上げる_01_通常立ち.png",
+          "1XKDT9BQUFXBWMgSpLDV41CKotz-wJCNo",
+          "コマ"
+        ],
+        [
+          "驚いて両手を肩まで上げる_02_ハッと目を見開き両腕を上げ始める.png",
+          "1p5D8K8c1sU65SUfM1l-jsyhTA-ozsDfQ",
+          "コマ"
+        ],
+        [
+          "驚いて両手を肩まで上げる_03_驚いて両手を肩の高さまで上げる.png",
+          "1r2hA_eWDdfxGhfck2gMxRAQoZT6qRmFF",
+          "コマ"
+        ],
+        [
+          "驚いて両手を肩まで上げる_04_驚きピーク_両手を開いてキープ.png",
+          "11lEQS38sRb2hmzZe3pD4P-HxYvJ4U_kS",
+          "コマ"
+        ],
+        [
+          "驚いて両手を肩まで上げる_05_驚きが落ち着き小さく微笑む.png",
+          "1mWl9XMpVTHKwtLBkcQPi9m9kTxWG7lDb",
+          "コマ"
+        ],
+        [
+          "驚いて両手を肩まで上げる_06_両手を戻し始めて通常立ちへ戻る.png",
+          "1HmFRYnhrJwRrS_umv72q5-cv2i1JwyD7",
+          "コマ"
+        ]
+      ]
+    },
+    {
+      "コマ": [
+        {
+          "src": "media/f/eaf2ce2bed63.avif",
+          "ms": 310,
+          "label": "通常立ち"
+        },
+        {
+          "src": "media/f/778c781be4af.avif",
+          "ms": 260,
+          "label": "嬉しそうに微笑み両手を胸元へ上げ始める"
+        },
+        {
+          "src": "media/f/0e534468756d.avif",
+          "ms": 290,
+          "label": "目をニコッと細めて両頬が赤らむ"
+        },
+        {
+          "src": "media/f/e48557225aee.avif",
+          "ms": 430,
+          "label": "ニコッと満面の笑顔_両頬赤らみピーク"
+        },
+        {
+          "src": "media/f/8f796f2f1be1.avif",
+          "ms": 280,
+          "label": "照れ笑いの余韻で目を開け始める"
+        },
+        {
+          "src": "media/f/5855c7b73b8c.avif",
+          "ms": 240,
+          "label": "両手を戻して通常立ちへ戻る"
+        }
+      ],
+      "ファイル": [
+        "ニコッと笑って両頬を赤らめる.gif",
+        "ニコッと笑って両頬を赤らめる_ループ.gif"
+      ],
+      "コマのファイル": [
+        "ニコッと笑って両頬を赤らめる_01_通常立ち.png",
+        "ニコッと笑って両頬を赤らめる_02_嬉しそうに微笑み両手を胸元へ上げ始める.png",
+        "ニコッと笑って両頬を赤らめる_03_目をニコッと細めて両頬が赤らむ.png",
+        "ニコッと笑って両頬を赤らめる_04_ニコッと満面の笑顔_両頬赤らみピーク.png",
+        "ニコッと笑って両頬を赤らめる_05_照れ笑いの余韻で目を開け始める.png",
+        "ニコッと笑って両頬を赤らめる_06_両手を戻して通常立ちへ戻る.png"
+      ],
+      "置き場": {
+        "url": "https://drive.google.com/drive/folders/1AndWZG50h0Jul5iC-2qVapxHrDN2zi92"
+      },
+      "コマの見本": [
+        "media/koma/060cbd6d71a2dd.avif",
+        "media/koma/bd3a5a21fce137.avif",
+        "media/koma/398734a03b4b12.avif",
+        "media/koma/a5ca63554b6dcb.avif",
+        "media/koma/558116751eb51a.avif",
+        "media/koma/151aba20079835.avif"
+      ],
+      "dl": [
+        [
+          "ニコッと笑って両頬を赤らめる.gif",
+          "1xaitdsEdIYtML0qHIpDbdQdu_X-yvF7C",
+          "本体"
+        ],
+        [
+          "ニコッと笑って両頬を赤らめる_ループ.gif",
+          "1mbcNP5wmrhWVZxzsE1orPJ5N6jdLFF1F",
+          "本体"
+        ],
+        [
+          "ニコッと笑って両頬を赤らめる_01_通常立ち.png",
+          "19pLwyqAWaRQcOgSpEaQrMztxZVTCZC3W",
+          "コマ"
+        ],
+        [
+          "ニコッと笑って両頬を赤らめる_02_嬉しそうに微笑み両手を胸元へ上げ始める.png",
+          "1YIno27MG0PYkHhTNorJWSRW7h8hsG-R8",
+          "コマ"
+        ],
+        [
+          "ニコッと笑って両頬を赤らめる_03_目をニコッと細めて両頬が赤らむ.png",
+          "1GoDGAim_mJ95Y8fVthJiNjyYjs3xwkca",
+          "コマ"
+        ],
+        [
+          "ニコッと笑って両頬を赤らめる_04_ニコッと満面の笑顔_両頬赤らみピーク.png",
+          "1_dATeFiS1Io-RppHecsmiZDaffDVhdfa",
+          "コマ"
+        ],
+        [
+          "ニコッと笑って両頬を赤らめる_05_照れ笑いの余韻で目を開け始める.png",
+          "1sdElLc0L_bZL7sYSVv2IyPwthvVQ7QMO",
+          "コマ"
+        ],
+        [
+          "ニコッと笑って両頬を赤らめる_06_両手を戻して通常立ちへ戻る.png",
+          "18BONtg0DynkU9hUmSnjen82PLs-XJMPe",
+          "コマ"
+        ]
+      ]
+    },
+    {
+      "コマ": [
+        {
+          "src": "media/f/7ba59b6bacff.avif",
+          "ms": 310,
+          "label": "通常立ち"
+        },
+        {
+          "src": "media/f/372fb725786a.avif",
+          "ms": 230,
+          "label": "笑顔で両腕を胸の高さへ上げ始める"
+        },
+        {
+          "src": "media/f/3ed1097d5215.avif",
+          "ms": 250,
+          "label": "両手を斜め上へ広げてバンザイし始める"
+        },
+        {
+          "src": "media/f/14716669f07d.avif",
+          "ms": 320,
+          "label": "満面の笑顔で両手を上げてバンザイする"
+        },
+        {
+          "src": "media/f/bbf7ac16b003.avif",
+          "ms": 430,
+          "label": "バンザイのまま嬉しそうに少し弾む笑顔"
+        },
+        {
+          "src": "media/f/74921f3b7384.avif",
+          "ms": 240,
+          "label": "両手を下ろして通常立ちへ戻る"
+        }
+      ],
+      "ファイル": [
+        "両手を上げてバンザイして喜ぶ.gif",
+        "両手を上げてバンザイして喜ぶ_ループ.gif"
+      ],
+      "コマのファイル": [
+        "両手を上げてバンザイして喜ぶ_01_通常立ち.png",
+        "両手を上げてバンザイして喜ぶ_02_笑顔で両腕を胸の高さへ上げ始める.png",
+        "両手を上げてバンザイして喜ぶ_03_両手を斜め上へ広げてバンザイし始める.png",
+        "両手を上げてバンザイして喜ぶ_04_満面の笑顔で両手を上げてバンザイする.png",
+        "両手を上げてバンザイして喜ぶ_05_バンザイのまま嬉しそうに少し弾む笑顔.png",
+        "両手を上げてバンザイして喜ぶ_06_両手を下ろして通常立ちへ戻る.png"
+      ],
+      "置き場": {
+        "url": "https://drive.google.com/drive/folders/1AndWZG50h0Jul5iC-2qVapxHrDN2zi92"
+      },
+      "コマの見本": [
+        "media/koma/87fe71acb77fb0.avif",
+        "media/koma/464125a4f06207.avif",
+        "media/koma/af6170e59bdfdb.avif",
+        "media/koma/e30bf00ce2166f.avif",
+        "media/koma/8aadb46f65b9f7.avif",
+        "media/koma/afae02b2e62142.avif"
+      ],
+      "dl": [
+        [
+          "両手を上げてバンザイして喜ぶ.gif",
+          "1DBON4LY68S6GYnhl82PqMd605T50czTy",
+          "本体"
+        ],
+        [
+          "両手を上げてバンザイして喜ぶ_ループ.gif",
+          "1HokTkdKDdm6dOGlcNQ6KvMBQSITChve7",
+          "本体"
+        ],
+        [
+          "両手を上げてバンザイして喜ぶ_01_通常立ち.png",
+          "1gM2BcZGrQ1WBtN7YgcfG7F__0jcaO8A4",
+          "コマ"
+        ],
+        [
+          "両手を上げてバンザイして喜ぶ_02_笑顔で両腕を胸の高さへ上げ始める.png",
+          "1xDOAiuBIriTPVcrG016mMhHTBeDcNbDt",
+          "コマ"
+        ],
+        [
+          "両手を上げてバンザイして喜ぶ_03_両手を斜め上へ広げてバンザイし始める.png",
+          "1fvdFCuD2Va_UKPih_IDtRcFVkLIlBFs9",
+          "コマ"
+        ],
+        [
+          "両手を上げてバンザイして喜ぶ_04_満面の笑顔で両手を上げてバンザイする.png",
+          "16ydbzcwdFjmBlhmo2TkK8DOa4iXnSZCz",
+          "コマ"
+        ],
+        [
+          "両手を上げてバンザイして喜ぶ_05_バンザイのまま嬉しそうに少し弾む笑顔.png",
+          "1u1Socv2WS-qAX-yihtGaT7J_XDblyskr",
+          "コマ"
+        ],
+        [
+          "両手を上げてバンザイして喜ぶ_06_両手を下ろして通常立ちへ戻る.png",
+          "1n2TChheNG-Qc_7L0KnNz2B_muwaExrGd",
+          "コマ"
+        ]
+      ]
+    },
+    {
+      "コマ": [
+        {
+          "src": "media/f/69fa5d6095bb.avif",
+          "ms": 310,
+          "label": "通常立ち"
+        },
+        {
+          "src": "media/f/3d2528ae80df.avif",
+          "ms": 240,
+          "label": "片手を胸の前へ持ち上げ始める"
+        },
+        {
+          "src": "media/f/4e568e276bf4.avif",
+          "ms": 270,
+          "label": "口元へ手を添え始める"
+        },
+        {
+          "src": "media/f/b7d419843fb1.avif",
+          "ms": 340,
+          "label": "口元に手を添えてこっそり内緒話をする"
+        },
+        {
+          "src": "media/f/dffca8de73e7.avif",
+          "ms": 420,
+          "label": "口元を動かしてささやく見せ場"
+        },
+        {
+          "src": "media/f/9ce800d248e8.avif",
+          "ms": 240,
+          "label": "手を下ろして通常立ちへ戻る"
+        }
+      ],
+      "ファイル": [
+        "片手を口元に添えて内緒話をする.gif",
+        "片手を口元に添えて内緒話をする_ループ.gif"
+      ],
+      "コマのファイル": [
+        "片手を口元に添えて内緒話をする_01_通常立ち.png",
+        "片手を口元に添えて内緒話をする_02_片手を胸の前へ持ち上げ始める.png",
+        "片手を口元に添えて内緒話をする_03_口元へ手を添え始める.png",
+        "片手を口元に添えて内緒話をする_04_口元に手を添えてこっそり内緒話をする.png",
+        "片手を口元に添えて内緒話をする_05_口元を動かしてささやく見せ場.png",
+        "片手を口元に添えて内緒話をする_06_手を下ろして通常立ちへ戻る.png"
+      ],
+      "置き場": {
+        "url": "https://drive.google.com/drive/folders/1AndWZG50h0Jul5iC-2qVapxHrDN2zi92"
+      },
+      "コマの見本": [
+        "media/koma/ce1c11b7a9dc36.avif",
+        "media/koma/41d792da0724c0.avif",
+        "media/koma/31a8ade62797cb.avif",
+        "media/koma/58c613e4a40892.avif",
+        "media/koma/d988a71e52ab78.avif",
+        "media/koma/38fe773e92ba0d.avif"
+      ],
+      "dl": [
+        [
+          "片手を口元に添えて内緒話をする.gif",
+          "1PIP5gp9dXjWNbJ2cGerf5TEcTjT4_2OZ",
+          "本体"
+        ],
+        [
+          "片手を口元に添えて内緒話をする_ループ.gif",
+          "10upOtNr0dXByohBHDvUFm3NUc09A7t2s",
+          "本体"
+        ],
+        [
+          "片手を口元に添えて内緒話をする_01_通常立ち.png",
+          "1ZUlnmqwe21ELARaCHgRfPuPVIyrS_i-L",
+          "コマ"
+        ],
+        [
+          "片手を口元に添えて内緒話をする_02_片手を胸の前へ持ち上げ始める.png",
+          "1iLHM-3rjpFarUOAwfIjC94mEY2-wmHxw",
+          "コマ"
+        ],
+        [
+          "片手を口元に添えて内緒話をする_03_口元へ手を添え始める.png",
+          "1-OsJNDVTtZPrd1oGroRA6Df9tuYFTW_y",
+          "コマ"
+        ],
+        [
+          "片手を口元に添えて内緒話をする_04_口元に手を添えてこっそり内緒話をする.png",
+          "1hs5KB8BWAM5Q3Iv320TQRYJoVgy3JmfX",
+          "コマ"
+        ],
+        [
+          "片手を口元に添えて内緒話をする_05_口元を動かしてささやく見せ場.png",
+          "1_vnod7-YpRi6ZzWAYy6w3inz_c7958EY",
+          "コマ"
+        ],
+        [
+          "片手を口元に添えて内緒話をする_06_手を下ろして通常立ちへ戻る.png",
+          "1bUJVlva_F8csXZjEMD38Rte5O8AYXyXq",
+          "コマ"
+        ]
+      ]
     }
   ],
   "ページ名": "でぷれさん素材ライブラリ",
