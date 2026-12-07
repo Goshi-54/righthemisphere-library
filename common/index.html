@@ -419,10 +419,8 @@ dialog::backdrop{background:#000a}
   // ファイルはドライブから直接受け取る（ドライブの共有の設定に従う）
   const DL = id => `https://drive.usercontent.google.com/download?id=${id}&export=download`;
   const sel = { on: false, koma: false, items: new Map(), busy: false, msg: "" };  // items: item → タブのid
-  const TAB_ITEMS = { script: () => D["台本"], lip: () => D["口パク"], body: () => D["全身"], duet: () => D["掛け合い"], bg: () => D["背景"],
-    icon: () => D["アイコン"], img: () => D["イメージ強化"], hold: () => (D["保留"] || []).flatMap(g => g["素材"]), req: () => (D["要望素材"] || []).flatMap(g => g["素材"]), cc: () => D["Claude Codeキャラ"] || [], ccsticker: () => D["Claude Code_ステッカー"] || [], ccreq: () => (D["Claude Codeキャラの要望素材"] || []).flatMap(g => g["素材"]), life: () => (D["Vtuber旧枠"] && D["Vtuber旧枠"]["動作"]) || [], mc: () => D["マイクラ"]["動作"] };
-  PERIODS.forEach(p => { TAB_ITEMS[periodId(p)] = () => periodItems(p); });
-  const hasKoma = id => TAB_ITEMS[id]().some(x => (x.dl || []).some(f => f[2] === "コマ"));
+  const TAB_ITEMS = { recordings: () => D["収録素材"] || [], script: () => D["台本"] || [], lip: () => D["口パク"] || [], body: () => D["全身"] || [], duet: () => D["掛け合い"] || [], vtlip: () => D["Vtuber口パク"] || [], vtpose: () => D["Vtuberポーズ"] || [], mc: () => (D["マイクラ"] && D["マイクラ"]["動作"]) || [], mcvideo: () => D["マイクラ映像"] || [], bg: () => D["背景"] || [], icon: () => D["アイコン"] || [], img: () => D["イメージ強化"] || [], cc: () => D["Claude Codeキャラ"] || [], ccsticker: () => D["Claude Code_ステッカー"] || [], hold: () => (D["保留"] || []).flatMap(g => g["素材"]), req: () => (D["要望素材"] || []).flatMap(g => g["素材"]), ccreq: () => (D["Claude Codeキャラの要望素材"] || []).flatMap(g => g["素材"]), life: () => (D["Vtuber旧枠"] && D["Vtuber旧枠"]["動作"]) || [] };
+const hasKoma = id => TAB_ITEMS[id]().some(x => (x.dl || []).some(f => f[2] === "コマ"));
   const filesOf = it => (it.dl || []).filter(f => f[2] !== "コマ" || sel.koma);
   function dlFab(f) {
     const a = $("a", "dl-fab"); a.href = DL(f[1]); a.rel = "noopener"; a.title = "ダウンロード：" + f[0]; a.setAttribute("aria-label", "ダウンロード：" + base(f[0]));
@@ -673,35 +671,6 @@ dialog::backdrop{background:#000a}
     pendingSection([key === "マイクラ" ? "マイクラ" : "Vtuber"]);
   }
 
-    function renderPeriod(p) {
-    renderPeriodBody(p);
-    if (p === PERIODS[0]) pendingSection(["Vtuber"]);
-  }
-  function renderPeriodBody(p) {
-    const r = $("div", "row"); r.style.margin = "0 0 12px";
-    if (p["ドライブ"]) r.append(driveLink(p["ドライブ"], "この時期のフォルダを開く"));
-    else if (D["保留のドライブ"] && (p["保留のID"] || []).length) r.append(driveLink(D["保留のドライブ"], "保留のフォルダを開く"));
-    if (D["Vtuberのドライブ"]) r.append(driveLink(D["Vtuberのドライブ"], "Vtuberのフォルダを開く"));
-    panel.append(r);
-    if (p["今の版"]) { motionGrid(D["Vtuber旧枠"]["動作"], "Vtuber"); return; }
-    if ((p["保留のID"] || []).length) {
-      p["保留のID"].map(holdOf).filter(Boolean).forEach(g => {
-        panel.append($("h2", "group-title", `${groupName(g)}（${g["素材"].length}）`));
-        panel.append($("p", "hold-meta", `${g["届いた日"]} 取り込み・${g["出どころ"]}`));
-        holdGrid(g);
-      });
-      return;
-    }
-    const grid = $("div", "icon-grid hold-native-grid");
-    (p["素材"] || []).forEach(x => {
-      const c = $("div", "icon-card hold-card hold-native-gif"), im = $("img"); im.src = x.src; im.alt = x["名前"]; im.loading = "lazy";
-      const icLabel = x["名前"] || base(x["ファイル"]).replace(/^(?:文字バッジ|Codexキャラ|ChatGPTペット|手足キャラ)_/, "").replace(/_/g, " ");
-        c.append(im, $("strong", "", icLabel));
-      if (x.dl && x.dl[0] && !sel.on) c.append(dlFab(x.dl[0]));
-      pickable(c, x); c.addEventListener("click", () => togglePick(c, x)); grid.append(c);
-    });
-    panel.append(grid);
-  }
     const groupName = g => g["依頼"].replace(/^Vtuber_?/, "");
 
   function renderImage() {
@@ -710,7 +679,7 @@ dialog::backdrop{background:#000a}
     if (D["イメージ強化のドライブ"]) bar.append(driveLink(D["イメージ強化のドライブ"], "イメージ強化のドライブを開く"));
     panel.append(bar);
     const items = D["イメージ強化"];
-    if (!items.length) { panel.append($("p", "hold-meta", "確定済みの動画ファイルはまだありません。上の「試作スタジオ（全21種）を開く」から U01〜U21 を確認できます。")); pendingSection(["イメージ強化"]); return; }
+    if (!items.length) { panel.append($("p", "hold-meta", "現在掲載中の素材はありません。")); pendingSection(["イメージ強化"]); return; }
     const g = $("div", "icon-grid hold-grid-wide");
     items.forEach(x => {
       const mv = /\.mp4$/i.test(x.src);
