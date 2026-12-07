@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>台本連動・素材生成ツール集｜素材ライブラリ</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg:#f5f6fb; --card:#ffffff; --ink:#151926; --muted:#5a6275; --line:#dfe4f0;
+      --accent:#2563c9; --accent-soft:#eaf1ff; --ok:#15803d; --ok-bg:#dcfce7;
+    }
+    @media (prefers-color-scheme:dark) {
+      :root {
+        --bg:#13161c; --card:#1b1f27; --ink:#e6e9ef; --muted:#9aa3b5; --line:#2c323e;
+        --accent:#7fa8ee; --accent-soft:#1e293d; --ok:#7fd1a4; --ok-bg:#1b3327;
+      }
+    }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; padding-bottom:90px; }
+    .hdr { background:#18213c; color:#fff; padding:18px 20px; }
+    .hdr-in { max-width:1180px; margin:0 auto; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; }
+    .hdr a { color:#bdd2ff; text-decoration:none; font-size:13px; font-weight:700; }
+    .hdr h1 { margin:4px 0 0; font-size:21px; }
+    .hdr-nav { display:flex; flex-wrap:wrap; gap:8px; }
+    .hdr-nav a { background:rgba(255,255,255,0.13); border:1px solid rgba(255,255,255,0.24); color:#fff; padding:6px 12px; border-radius:9px; font-size:12.5px; }
+    .wrap { max-width:1180px; margin:0 auto; padding:22px 20px; }
+    .jump-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:12px; margin-bottom:22px; }
+    .jcard { display:block; text-decoration:none; color:inherit; background:var(--card); border:1px solid var(--line); border-radius:14px; padding:15px 16px; }
+    .jcard:hover { border-color:var(--accent); }
+    .jcard strong { display:block; font-size:15px; margin-bottom:4px; color:var(--accent); }
+    .jcard span { font-size:12.5px; color:var(--muted); }
+    .tool-sec { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:22px; margin-bottom:22px; }
+    .tool-head { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin-bottom:10px; }
+    .tool-head h2 { margin:0; font-size:19px; }
+    .pill { font-size:11.5px; font-weight:700; padding:3px 10px; border-radius:999px; background:var(--ok-bg); color:var(--ok); }
+    .two-col { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:16px; margin-top:14px; }
+    label { display:block; font-size:13px; font-weight:700; margin-bottom:6px; }
+    textarea, input, select { width:100%; font:inherit; font-size:13.5px; padding:9px 11px; border-radius:10px; border:1px solid var(--line); background:var(--bg); color:var(--ink); margin-bottom:10px; }
+    pre { margin:0; background:var(--bg); border:1px solid var(--line); border-radius:10px; padding:12px; font-size:12px; overflow:auto; max-height:280px; white-space:pre-wrap; word-break:break-all; }
+    .btn-row { display:flex; flex-wrap:wrap; gap:8px; margin:8px 0; }
+    .btn { display:inline-flex; align-items:center; gap:6px; border:1px solid var(--line); background:var(--card); color:var(--ink); font:inherit; font-size:13px; font-weight:700; padding:8px 14px; border-radius:9px; cursor:pointer; text-decoration:none; }
+    .btn.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+    @media (prefers-color-scheme:dark) { .btn.primary { color:#13161c; } }
+    .rule-list { margin:8px 0 0; padding-left:18px; font-size:13px; color:var(--muted); }
+    .end-mark { font-size:11.5px; color:var(--muted); text-align:center; padding:5px; background:var(--bg); border-radius:6px; margin-top:6px; font-weight:700; }
+  </style>
+</head>
+<body>
+  <header class="hdr">
+    <div class="hdr-in">
+      <div>
+        <a href="../">← 素材ライブラリ一番上のTOPへ戻る</a>
+        <h1>台本連動・素材生成ツール集（口パク・イメージ強化UI・ステッカー照合）</h1>
+      </div>
+      <nav class="hdr-nav">
+        <a href="../meta/">メタ環境（全11系統リファレンス＆作成フロー）</a>
+        <a href="../studio/">イメージ強化UI ブラウザスタジオ</a>
+        <a href="../matcher/">4系統 台本照合＆不足発注ボード</a>
+        <a href="../timeline/">世代時系列カタログ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="jump-grid">
+      <a class="jcard" href="#minichara-lipsync">
+        <strong>① ミニキャラ口パク素材ツール</strong>
+        <span>YouTube版 ／ デフォルト版（正面v6）両対応。台本＋音声から透過MOVを一括出力</span>
+      </a>
+      <a class="jcard" href="#vtuber-lipsync">
+        <strong>② Vtuber口パク・丸枠小窓ツール</strong>
+        <span>正面純正10感情の透過MOV ＋ 右下丸枠小窓（252px）を台本音声から同時出力</span>
+      </a>
+      <a class="jcard" href="#ig-ui-studio">
+        <strong>③ イメージ強化UI 台本連動ツール</strong>
+        <span>ブラウザUIスタジオ（21種即時編集）＋ 60fps動画テンプレート＆全83本カタログ</span>
+      </a>
+      <a class="jcard" href="#sticker-matcher">
+        <strong>④ ステッカー＆4系統 台本照合ツール</strong>
+        <span>台本を貼って既存43ポーズ・ミニキャラ・Vtuberを自動割当＆新規ポーズ指示生成</span>
+      </a>
+    </div>
+
+    <section class="tool-sec" id="minichara-lipsync">
+      <div class="tool-head">
+        <h2>① ミニキャラ 台本連動口パク素材ツール（YouTube版 ／ デフォルト版 統合済）</h2>
+        <span class="pill">ローカル0円・透過MOV（通し＋行別）出力</span>
+      </div>
+      <p style="margin:0;font-size:13.5px;color:var(--muted);">台本を1行ずつ貼り付けると、感情付きのタイムラインJSONと統合スクリプト（YouTube版／デフォルト版 切替対応）の実行コマンドを自動作成します。</p>
+      <div class="two-col">
+        <div>
+          <label for="mc-variant">出力する向き・バージョン</label>
+          <select id="mc-variant">
+            <option value="youtube" selected>YouTube版（メイン・上フチなし眼鏡）</option>
+            <option value="default">デフォルト版（正面v6・眼鏡全周0px完全固定）</option>
+          </select>
+          <label for="mc-audio">音声ファイルのパス（.m4a / .wav / .mp3）</label>
+          <input id="mc-audio" type="text" value="narration.m4a" />
+          <label for="mc-script">台本テキスト（1行＝1セリフ。行末に [happy] [surprise] [sulk] [smug] [serious] 指定可）</label>
+          <textarea id="mc-script" rows="6">noteをAIで自動化したら、毎月これだけ入ってきた [smug]
+でも毎日自分で記事を書くのって大変ですよね [sulk]
+実はClaude Codeを使えば5人のAI社員が自動で書いてくれます [serious]
+詳しい手順はプロフィールのリンクにまとめました [happy]</textarea>
+          <button class="btn primary" type="button" onclick="buildMcJson()">タイムラインJSONと実行コマンドを生成</button>
+        </div>
+        <div>
+          <label>① 生成された timeline.json</label>
+          <div class="btn-row"><button class="btn" type="button" onclick="copyPre('mc-json-out', this)">JSONをコピー</button></div>
+          <pre id="mc-json-out"></pre>
+          <div class="end-mark">ここまで全文（隠れ文字なし）</div>
+          <label style="margin-top:12px;">② 統合CLI 実行コマンド（03_口パク稼働スクリプト正本）</label>
+          <div class="btn-row"><button class="btn primary" type="button" onclick="copyPre('mc-cmd-out', this)">コマンドをコピー</button></div>
+          <pre id="mc-cmd-out"></pre>
+          <div class="end-mark">ここまで全文（隠れ文字なし）</div>
+        </div>
+      </div>
+      <ul class="rule-list">
+        <li><strong>単独手元パーツは標準OFF</strong>：単体手元イラストの後乗せは腕とつながらないため付けず、表情・口パク・頷きに特化します。</li>
+        <li><strong>AI依頼時の言い方</strong>：「ミニキャラ統合口パクツール（YouTube版 または デフォルト版）でこの台本と音声の透過MOVを出して」で迷わず実行できます。</li>
+      </ul>
+    </section>
+
+    <section class="tool-sec" id="vtuber-lipsync">
+      <div class="tool-head">
+        <h2>② Vtuber 台本連動口パク ＆ 右下丸枠小窓ワイプ生成ツール</h2>
+        <span class="pill">正面純正10感情 ＋ 丸枠小窓252px 同時出力</span>
+      </div>
+      <p style="margin:0;font-size:13.5px;color:var(--muted);">台本から純正10感情（neutral / smile / worried / serious / serious_intense / skeptical / smug / downcast / neutral_gaze / surprise）の割当JSON下書きを作成し、正面透過MOVと右下丸枠小窓を同時出力します。</p>
+      <div class="two-col">
+        <div>
+          <label for="vt-audio">ナレーション音声ファイル名（.m4a / .wav）</label>
+          <input id="vt-audio" type="text" value="script_voice.m4a" />
+          <label for="vt-script">台本テキスト（1行＝1ブロック）</label>
+          <textarea id="vt-script" rows="6">これ、誰にも言ってないんですけど
+実は私、AI社員に作業を任せてます
+Claude Codeで5人のAI社員を雇っていて
+ネタ探しから執筆まで全部つないでくれます</textarea>
+          <button class="btn primary" type="button" onclick="buildVtJson()">Vtuber感情タイムライン下書きを生成</button>
+        </div>
+        <div>
+          <label>生成された Vtuber 10感情タイムラインJSON（下書き）</label>
+          <div class="btn-row"><button class="btn" type="button" onclick="copyPre('vt-json-out', this)">JSONをコピー</button></div>
+          <pre id="vt-json-out"></pre>
+          <div class="end-mark">ここまで全文（隠れ文字なし）</div>
+          <ul class="rule-list">
+            <li><strong>稼働スクリプト格納先</strong>：でぷれさん_Vtuber ＞ 02_正面A層稼働スクリプト正本（render_s02_prod.py）</li>
+            <li><strong>切替ルール</strong>：補完UIがない通常時は「正面バストアップ」、イメージ強化UI等を大きく出す区間は「右下丸枠小窓」へ切り替えます（上半身ポーズ3枚とのクロスフェード合成は禁止）。</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="tool-sec" id="ig-ui-studio">
+      <div class="tool-head">
+        <h2>③ イメージ強化UI 台本連動カスタム作成ツール ＆ 全83本カタログ</h2>
+        <span class="pill">ブラウザUIスタジオ ＋ Python 60fps描画テンプレート</span>
+      </div>
+      <p style="margin:0 0 12px;font-size:13.5px;color:var(--muted);">台本に合わせて見出し・金額・ステップ名・グラフ数値を差し替えたイメージ強化UIを作るための2つのツールです。</p>
+      <div class="btn-row">
+        <a class="btn primary" href="../studio/">① ブラウザ試作UIスタジオ（全21種の文字・数値をその場で編集）を開く →</a>
+        <a class="btn" href="../meta/#img_boost">② 全83本（透過GIF 22＋60fps本体動画61）の実物再生カタログを開く →</a>
+        <a class="btn" href="../common/#img">③ 編集者共有の汎用透過GIF 22本を見る →</a>
+      </div>
+      <ul class="rule-list">
+        <li><strong>60fps編集用透過動画の新規台本出力</strong>：IGイメージ強化UI ＞ 06_再現スクリプト一式 内の <strong>template_new_script_overlay.py</strong> を使い、汎用コア10エンジンの空ベース動画に新しい台本の文字・アイコンを60fpsで焼き込みます（全103ファイル完全バックアップ済）。</li>
+      </ul>
+    </section>
+
+    <section class="tool-sec" id="sticker-matcher">
+      <div class="tool-head">
+        <h2>④ Claude Codeステッカー ＆ 4系統 台本連動比較・不足素材ボード</h2>
+        <span class="pill">全43ポーズ自動照合 ＋ 新規ポーズ制作ガイド（P45〜）</span>
+      </div>
+      <p style="margin:0 0 12px;font-size:13.5px;color:var(--muted);">台本を貼り付けるだけで、既存のClaude Codeステッカー（全43ポーズ）・ミニキャラ・Vtuberの中から各セリフに合う素材を横並び提案し、足りないポーズの追加制作リストを作れます。</p>
+      <div class="btn-row">
+        <a class="btn primary" href="../matcher/">台本連動・4系統比較＆不足素材ボードを開く →</a>
+        <a class="btn" href="../meta/#sticker_claude">ステッカー全43ポーズ基準＆新規制作フローを開く →</a>
+        <a class="btn" href="../timeline/">全系統の世代時系列カタログを開く →</a>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    function autoDetectMcEmo(line) {
+      const m = line.match(/\[(smile|happy|surprise|sulk|smug|serious|wink)\]\s*$/i);
+      if (m) return { text: line.replace(m[0], '').trim(), emo: m[1].toLowerCase() };
+      if (/大変|疲れ|無理|失敗|困/.test(line)) return { text: line, emo: 'sulk' };
+      if (/えっ|まさか|やばい|驚|衝撃/.test(line)) return { text: line, emo: 'surprise' };
+      if (/自動|入ってきた|これだけ|秘密|実は/.test(line)) return { text: line, emo: 'smug' };
+      if (/プロフィール|リンク|まとめ|プレゼント|フォロー/.test(line)) return { text: line, emo: 'happy' };
+      if (/ステップ|手順|社員|設定|仕組み/.test(line)) return { text: line, emo: 'serious' };
+      return { text: line, emo: 'smile' };
+    }
+
+    function buildMcJson() {
+      const variant = document.getElementById('mc-variant').value;
+      const audio = document.getElementById('mc-audio').value.trim() || 'narration.m4a';
+      const lines = document.getElementById('mc-script').value.split(/\n+/).map(s => s.trim()).filter(Boolean);
+      let t = 0.0;
+      const segs = lines.map((raw, idx) => {
+        const { text, emo } = autoDetectMcEmo(raw);
+        const dur = Math.max(1.8, +(text.length * 0.145).toFixed(2));
+        const st = +t.toFixed(2);
+        const ed = +(t + dur).toFixed(2);
+        t = ed;
+        return {
+          id: 'L' + String(idx + 1).padStart(2, '0'),
+          start: st,
+          end: ed,
+          text,
+          emotion: emo,
+          lipsync: 'auto_rms',
+          nod: true,
+          blink: emo !== 'happy' && emo !== 'sulk'
+        };
+      });
+      const obj = { fps: 16, variant, duration_sec: +t.toFixed(2), segments: segs };
+      document.getElementById('mc-json-out').textContent = JSON.stringify(obj, null, 2);
+      document.getElementById('mc-cmd-out').textContent =
+        `python3 render_lipsync_unified.py --variant ${variant} --timeline timeline.json --audio "${audio}" --outdir ./out_lipsync --no-gif`;
+    }
+
+    function buildVtJson() {
+      const audio = document.getElementById('vt-audio').value.trim() || 'script_voice.m4a';
+      const lines = document.getElementById('vt-script').value.split(/\n+/).map(s => s.trim()).filter(Boolean);
+      let t = 0.0;
+      const segs = lines.map((text, idx) => {
+        const dur = Math.max(2.0, +(text.length * 0.15).toFixed(2));
+        const st = +t.toFixed(2);
+        const ed = +(t + dur).toFixed(2);
+        t = ed;
+        let emo = 'neutral';
+        if (/内緒|誰にも|実は/.test(text)) emo = 'smug';
+        else if (/大変|違法|ブラック|困/.test(text)) emo = 'skeptical';
+        else if (/5人|社員|自動|手順|全部/.test(text)) emo = 'serious';
+        else if (/まとめ|リンク|フォロー/.test(text)) emo = 'smile';
+        return {
+          block: 'B' + String(idx + 1).padStart(2, '0'),
+          start_sec: st,
+          end_sec: ed,
+          emotion: emo,
+          layout: idx >= 2 ? 'wipe_circle_252px' : 'front_bustup',
+          text
+        };
+      });
+      document.getElementById('vt-json-out').textContent = JSON.stringify({ audio, total_sec: +t.toFixed(2), blocks: segs }, null, 2);
+    }
+
+    function copyPre(id, btn) {
+      const txt = document.getElementById(id).textContent;
+      const done = () => { const o = btn.textContent; btn.textContent = 'コピーしました ✓'; setTimeout(() => btn.textContent = o, 1600); };
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(txt).then(done).catch(() => fb(txt, done));
+      } else fb(txt, done);
+    }
+    function fb(txt, done) {
+      const ta = document.createElement('textarea');
+      ta.value = txt; ta.style.position = 'fixed'; ta.style.left = '-9999px';
+      document.body.appendChild(ta); ta.focus(); ta.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta); done();
+    }
+
+    buildMcJson();
+    buildVtJson();
+  </script>
+</body>
+</html>

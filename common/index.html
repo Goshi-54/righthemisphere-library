@@ -28,9 +28,9 @@ p{margin:0 0 10px}
 .menu-btn svg{width:20px;height:20px}
 .brand{display:flex;align-items:center;gap:12px}
 .layout{display:flex;align-items:flex-start;min-height:calc(100vh - 71px)}
-.side{position:sticky;top:0;flex:0 0 220px;max-height:100vh;overflow:auto;background:var(--surface);border-right:1px solid var(--line);padding:14px 10px 24px;align-self:stretch}
+.side{position:sticky;top:0;flex:0 0 256px;max-height:100vh;overflow:auto;background:var(--surface);border-right:1px solid var(--line);padding:14px 10px 24px;align-self:stretch}
 .side h2{font-size:11px;font-weight:700;color:var(--muted);letter-spacing:.06em;margin:16px 10px 6px}
-.side button{display:flex;width:100%;justify-content:space-between;align-items:center;gap:8px;background:transparent;border:0;border-radius:8px;min-height:38px;padding:7px 10px;font-size:14px;font-weight:600;color:var(--ink);text-align:left}
+.side button{display:flex;width:100%;justify-content:space-between;align-items:center;gap:8px;background:transparent;border:0;border-radius:8px;min-height:38px;padding:7px 10px;font-size:13.5px;font-weight:600;color:var(--ink);text-align:left;white-space:nowrap}
 .side button:hover{background:var(--accent-soft)}
 .side button[aria-current="page"]{background:var(--accent-soft);color:var(--accent)}
 .side button span{font-size:11px;background:var(--line);color:var(--ink);padding:1px 8px;border-radius:20px;font-weight:600}
@@ -82,7 +82,7 @@ p{margin:0 0 10px}
 .howto ul{margin:0;padding-left:1.2em}
 .howto li{margin:3px 0}
 @media (max-width:820px){
-  .side{position:fixed;top:0;left:0;bottom:0;z-index:20;width:250px;max-height:none;box-shadow:4px 0 24px #0003;transform:translateX(-100%);transition:transform .2s;display:block}
+  .side{position:fixed;top:0;left:0;bottom:0;z-index:20;width:264px;max-height:none;box-shadow:4px 0 24px #0003;transform:translateX(-100%);transition:transform .2s;display:block}
   .side-open .side{transform:none}
   .side-closed .side{display:block}
   .side-open .scrim{display:block;position:fixed;inset:0;z-index:15;background:#0005}
@@ -112,6 +112,14 @@ p{margin:0 0 10px}
 .badge.warn{background:var(--warnbg);color:var(--warn)}
 .badge.ok{background:var(--okbg);color:var(--ok)}
 .badge.plain{background:transparent;border:1px solid var(--line);color:var(--muted);font-weight:400}
+
+.script-top-links{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.script-boxes{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}
+.script-box{display:flex;flex-direction:column;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;text-decoration:none;color:var(--ink);transition:border-color .15s,transform .15s}
+.script-box:hover{border-color:var(--accent);transform:translateY(-1px)}
+.script-box h3{font-size:15.5px;margin:0}
+.script-box p{font-size:12.5px;color:var(--muted);margin:0;flex:1;line-height:1.55}
+.script-box .sfoot{font-size:12.5px;font-weight:700;color:var(--accent);padding-top:8px;border-top:1px dashed var(--line);display:flex;justify-content:space-between;align-items:center}
 .scripts{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
 .script{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px}
 .script header{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap;margin-bottom:10px}
@@ -318,41 +326,24 @@ dialog::backdrop{background:#000a}
   const first = fr => fr && fr[0] && fr[0].src;
     //   素材（背景・アイコン・イメージ強化）の大元は一つ上の階層（共通素材）に置き、キャラのページにはリンクだけを出す
   const has = k => Array.isArray(D[k]) ? true : !!D[k];
-  const SG = isChar ? "素材（キャラ共通）" : "素材";
-  // 11/18 確認済み
-  //   → 生成時期ごとにタブを分ける（今の版のタブは前と同じ #life）
-  // 11/18 確認済み：保留を上の階層へ移した時期は、採用して下ろすまで隠す（"非表示"）
-  const PERIODS = ((D["Vtuber旧枠"] && D["Vtuber旧枠"]["時期"]) || []).filter(p => !p["非表示"]);
-  const holdOf = id => (D["保留"] || []).find(g => g.id === id);
-  const periodItems = p => p["今の版"] ? D["Vtuber旧枠"]["動作"] : (p["保留のID"] || []).length ? p["保留のID"].map(holdOf).filter(Boolean).flatMap(g => g["素材"]) : (p["素材"] || []);
-  const periodId = p => p["今の版"] ? "life" : "life" + p.id.slice(1);
-  const periodTabs = PERIODS.map(p => {
-    const items = periodItems(p), firstImg = items.map(x => x.src).find(x => x && !/\.mp4$/.test(x));
-    return { id: periodId(p), group: "Vtuber", label: p["タブ名"] || p["名前"], n: items.length, period: p,
-      frames: p["今の版"] ? D["Vtuber旧枠"]["動作"][0]["コマ"] : null, thumb: p["今の版"] ? null : firstImg, render: () => renderPeriod(p) };
-  });
+  const SG_SUP = isChar ? "イメージ補完（共通）" : "イメージ補完";
+  const SG_BG = "背景";
   const TABS = [
     { id: "home", label: "TOP", render: renderHome },
-    has("口パク") && { id: "lip", group: "ミニキャラ", label: "口パク", n: D["口パク"].length, thumb: first(D["口パク"][0]["向き"]["正面"]), frames: D["口パク"][0]["向き"]["正面"], render: () => renderMotions("lip") },
-    has("全身") && { id: "body", group: "ミニキャラ", label: "全身の動き", n: D["全身"].length, frames: D["全身"][0]["コマ"], render: () => renderMotions("body") },
+    has("口パク") && { id: "lip", group: "ミニキャラ", label: "口パク", n: D["口パク"].length, thumb: first(D["口パク"][0]["向き"]["YouTube版"]), frames: D["口パク"][0]["向き"]["YouTube版"], render: () => renderMotions("lip") },
+    has("全身") && { id: "body", group: "ミニキャラ", label: "全身アクション", n: D["全身"].length, frames: D["全身"][0]["コマ"], render: () => renderMotions("body") },
     has("掛け合い") && { id: "duet", group: "ミニキャラ", label: "掛け合い", n: D["掛け合い"].length, frames: D["掛け合い"][0]["コマ"], render: () => renderMotions("duet") },
-    ...(PERIODS.length ? periodTabs : [has("Vtuber") && { id: "life", group: "Vtuber", label: "Vtuber（仮置き）", n: D["Vtuber旧枠"]["動作"].length, frames: D["Vtuber旧枠"]["動作"][0]["コマ"], render: () => renderProv("Vtuber") }]),
-    has("マイクラ") && { id: "mc", group: "その他", label: "マイクラ", n: D["マイクラ"]["動作"].length, frames: D["マイクラ"]["動作"][0]["コマ"], render: () => renderProv("マイクラ") },
-    has("背景") && { id: "bg", group: SG, label: "背景", n: D["背景"].length, thumb: D["背景"][0] && D["背景"][0].poster, cover: true, render: renderBg },
-    has("アイコン") && { id: "icon", group: SG, label: "アイコン", n: D["アイコン"].length, icons: D["アイコン"].slice(0, 4).map(x => x.src), render: renderIcons },
-    has("イメージ強化") && { id: "img", group: SG, label: "イメージ強化", n: D["イメージ強化"].length, icons: D["イメージ強化"].filter(x => !/\.mp4$/i.test(x.src)).length ? D["イメージ強化"].filter(x => !/\.mp4$/i.test(x.src)).slice(0, 4).map(x => x.src) : null, render: renderImage },
-    // 11/19 確認済み→「共通素材の中に並べる」
-    //   
-    // 11/19 確認済み
-    //   → 中を分けない1つの一覧と、その中の「要望素材」
-    has("Claude Codeキャラ") && { id: "cc", group: SG, label: "Claude Codeキャラ", n: D["Claude Codeキャラ"].length,
-      icons: D["Claude Codeキャラ"].slice(0, 4).map(x => x.src), render: renderCC },
-    has("Claude Codeキャラ") && { id: "ccreq", group: SG, sub: true, label: "要望素材", n: (D["Claude Codeキャラの要望素材"] || []).reduce((a, g) => a + g["素材"].length, 0), render: renderCCReq },
-    has("Claude Code_ステッカー") && { id: "ccsticker", group: SG, label: "Claude Codeステッカー", n: D["Claude Code_ステッカー"].length, icons: D["Claude Code_ステッカー"].slice(0, 4).map(x => x.src), render: renderCCSticker },
-    has("台本") && { id: "script", group: "台本・音声", label: "台本", n: D["台本"].length, render: renderScripts },
-    // 11/18 確認済み
-    has("要望素材") && { id: "req", group: "素材の依頼", label: "要望素材", n: (D["要望素材"] || []).reduce((a, g) => a + g["素材"].length, 0), render: renderReq },
-    has("保留") && { id: "hold", group: "確かめの場", label: "保留", n: (D["保留"] || []).reduce((a, g) => a + g["素材"].length, 0), render: renderHold },
+    has("Vtuber口パク") && { id: "vtlip", group: "Vtuber", label: "口パク", n: D["Vtuber口パク"].length, thumb: (D["Vtuber口パク"].find(x => /\.png$/i.test(x.src)) || D["Vtuber口パク"][0]).src, render: renderVtuberLip },
+    has("Vtuberポーズ") && { id: "vtpose", group: "Vtuber", label: "ポーズ・立ち絵", n: D["Vtuberポーズ"].length, thumb: D["Vtuberポーズ"][0].src, render: renderVtuberPose },
+    has("マイクラ") && { id: "mc", group: "3D・マイクラ系", label: "マイクラキャラ", n: D["マイクラ"]["動作"].length, frames: D["マイクラ"]["動作"][0]["コマ"], render: () => renderProv("マイクラ") },
+    has("マイクラ映像") && { id: "mcvideo", group: "3D・マイクラ系", label: "マイクラ映像", n: D["マイクラ映像"].filter(x => /\.mp4$/i.test(x.src)).length, thumb: (D["マイクラ映像"][0].poster || D["マイクラ映像"][0].src), cover: true, render: renderMcVideo },
+    has("イメージ強化") && { id: "img", group: SG_SUP, label: "イメージ強化", n: D["イメージ強化"].length, icons: D["イメージ強化"].filter(x => !/\.mp4$/i.test(x.src)).length ? D["イメージ強化"].filter(x => !/\.mp4$/i.test(x.src)).slice(0, 4).map(x => x.src) : null, render: renderImage },
+    has("アイコン") && { id: "icon", group: SG_SUP, label: "アイコン", n: D["アイコン"].length, icons: D["アイコン"].slice(0, 4).map(x => x.src), render: renderIcons },
+    has("Claude Codeキャラ") && { id: "cc", group: SG_SUP, label: "Claude Codeキャラ", n: D["Claude Codeキャラ"].length, icons: D["Claude Codeキャラ"].slice(0, 4).map(x => x.src), render: renderCC },
+    has("Claude Code_ステッカー") && { id: "ccsticker", group: SG_SUP, label: "Claude Codeステッカー", n: D["Claude Code_ステッカー"].length, icons: D["Claude Code_ステッカー"].slice(0, 4).map(x => x.src), render: renderCCSticker },
+    has("背景") && { id: "bg", group: SG_BG, label: "背景", n: D["背景"].length, thumb: D["背景"][0] && D["背景"][0].poster, cover: true, render: renderBg },
+    has("収録素材") && { id: "recordings", group: "YouTube抽出・台本", label: "YouTube抽出素材", n: D["収録素材"].length, thumb: D["収録素材"][0].src, render: renderRecordings },
+    has("台本") && { id: "script", group: "YouTube抽出・台本", label: "台本", n: D["台本"].length, render: renderScripts },
   ].filter(Boolean);
   const side = document.getElementById("side"), root = document.documentElement;
   let panel = document.getElementById("panel");   // 11/20 「未採用」の節で、組ごとの開け閉めの枠の中へ描くために一時的に差し替える
@@ -362,7 +353,7 @@ dialog::backdrop{background:#000a}
   const fromHash = () => { const h = decodeURIComponent(location.hash.slice(1)); return TABS.some(t => t.id === h) ? h : (groupTab(h) && TABS.some(t => t.id === groupTab(h))) ? groupTab(h) : "home"; };
   const toGroup = () => { const h = decodeURIComponent(location.hash.slice(1)); const el = h && groupTab(h) && document.getElementById(h); if (el) { el.classList.add("group-target"); setTimeout(() => el.scrollIntoView({ block: "start" }), 50); } };
   let current = fromHash();
-  const state = { angle: "正面" };
+  const state = { angle: "YouTube版", vtMode: "すべて" };
   let group = null;
   TABS.forEach(t => {
     if (t.group && t.group !== group) { group = t.group; side.append($("h2", "", group)); }
@@ -413,7 +404,7 @@ dialog::backdrop{background:#000a}
       else if (t.id === "img") { const first = (D["イメージ強化"] || [])[0]; if (first) { const mv = /\.mp4$/i.test(first.src), el = mv ? $("video") : $("img"); if (mv) { el.muted = true; el.preload = "metadata"; el.src = first.src + "#t=0.5"; } else { el.alt = ""; el.loading = "lazy"; el.src = first.src; } th.append(el); } else { th.append($("div", "script-mark", "今はなし")); } }
       else if (t.link) { const m = $("div", "script-mark", "共通素材のページへ"); th.append(m); }
       else if (t.id === "hold" || t.id === "req") { const first = (D[t.id === "hold" ? "保留" : "要望素材"] || []).flatMap(g => g["素材"]).slice(-1)[0]; if (first) { const img = /\.mp4$/.test(first.src) ? $("video") : $("img"); if (img.tagName === "VIDEO") { img.muted = true; img.preload = "metadata"; img.src = first.src + "#t=0.5"; } else { img.alt = ""; img.loading = "lazy"; img.src = first.src; } th.append(img); } else { const m = $("div", "script-mark", "今はなし"); th.append(m); } }
-      else { const m = $("div", "script-mark"); m.textContent = D["台本"].map(x => x["名前"]).join("\n"); m.style.whiteSpace = "pre-line"; th.append(m); }
+      else { const m = $("div", "script-mark"); m.textContent = (D["台本"] || []).slice(0, 4).map(x => x["名前"]).join("\n") + ((D["台本"] || []).length > 4 ? "\nほか" : ""); m.style.whiteSpace = "pre-line"; th.append(m); }
       const cap = $("div", "cap", t.label); cap.append($("span", "", t.n));
       b.append(th, cap); b.addEventListener("click", () => go(t.id)); tiles.append(b);
     });
@@ -444,7 +435,7 @@ dialog::backdrop{background:#000a}
     const pick = $("button", "", sel.on ? "選ぶのをやめる" : "選んでダウンロード"); pick.setAttribute("aria-pressed", String(sel.on));
     pick.addEventListener("click", () => { sel.on = !sel.on; if (!sel.on) sel.items.clear(); draw(); });
     const items = TAB_ITEMS[current](), n = items.reduce((a, x) => a + filesOf(x).length, 0);
-    if (current === "ccsticker" && !n) return;
+    if ((current === "ccsticker" || current === "script" || current === "mcvideo" || current === "vtlip") && !n) return;
     const all = $("button", "", `まとめてダウンロード（${n}）`); all.title = `このタブの${n}ファイルをまとめてダウンロード`;
     all.addEventListener("click", () => bulkDownload(items.map(x => [x, current]), TABS.find(t => t.id === current).label));
     if (current !== "script") w.append(pick); w.append(all);
@@ -516,33 +507,37 @@ dialog::backdrop{background:#000a}
   }
 
   function renderScripts() {
-    const g = $("div", "scripts");
-    D["台本"].forEach(s => {
-      const c = $("article", "script"), h = $("header");
-      const l = $("div"); l.append($("p", "kicker", s.id.toUpperCase() + "・" + s["秒"] + "秒"), $("h3", "", s["名前"]));
-      const bd = $("div", "badges"); bd.append($("span", "badge ok", "決定版"), $("span", "badge plain", s["根拠"]));
-      h.append(l, bd);
-      const au = $("audio"); au.controls = true; au.preload = "none"; au.src = s["音声"];
-      const tx = $("div", "text"); s["本文"].forEach(p => { const e = $("p"); p.forEach((line, i) => { if (i) e.append($("br")); e.append(line); }); tx.append(e); });
-      const r = $("div", "row"); r.append(copyBtn(s["本文"].map(p => p.join("\n")).join("\n\n"), "本文を写す"));
-      (s.dl || []).filter(f => f[2] === "本体").forEach(f => r.append(dlLink(f, /\.txt$/.test(f[0]) ? "台本のテキスト" : "ナレーション音声")));
-      const pl = $("div"); pl.append(placeRow({ 場所: s["場所"], url: D["音声のドライブ"] }));
-      c.append(h, au, r, tx, pl);
-      const snd = s["BGM・SE"] || [];
-      if (snd.length) {
-        const sw = $("details", "snd"); sw.open = true;
-        sw.append($("summary", "", `BGM・効果音（${snd.length}件）`));
-        snd.forEach(x => {
-          const row = $("div", "snd-row"), top = $("div", "row");
-          top.append($("strong", "", x["名前"]), $("span", "badge " + (x["状態"] === "決定" ? "ok" : "warn"), x["状態"] === "決定" ? "本人が決定" : "仮"));
-          const a = $("audio"); a.controls = true; a.preload = "none"; a.src = x["音"];
-          const f = (s.dl || []).find(d => d[2] === "音" && x["場所"].endsWith("/" + d[0]));
-          row.append(top, a, $("p", "snd-note", x["注"]), $("div", "loc", x["場所"])); if (f) { const rr = $("div", "row"); rr.style.marginTop = "4px"; rr.append(dlLink(f)); row.append(rr); }
-          sw.append(row);
-        });
-        c.append(sw);
-      }
-      g.append(c);
+    const topBar = $("div", "script-top-links");
+    if (D["台本ドキュメント"]) {
+      const aDoc = $("a", "dl-link", "台本ドキュメント『でぷれさん_インスタ』を開く ↗");
+      aDoc.href = D["台本ドキュメント"]; aDoc.target = "_blank"; aDoc.rel = "noopener";
+      topBar.append(aDoc);
+    }
+    if (D["収録音声のドライブ"]) {
+      const aRec = $("a", "dl-link", "11/25実収録MOVフォルダ（10本）を開く ↗");
+      aRec.href = D["収録音声のドライブ"]; aRec.target = "_blank"; aRec.rel = "noopener";
+      topBar.append(aRec);
+    }
+    if (D["音声のドライブ"]) {
+      const aVo = $("a", "dl-link", "04_台本・音声ドライブを開く ↗");
+      aVo.href = D["音声のドライブ"]; aVo.target = "_blank"; aVo.rel = "noopener";
+      topBar.append(aVo);
+    }
+    panel.append(topBar);
+    const g = $("div", "script-boxes");
+    (D["台本"] || []).forEach(s => {
+      const a = $("a", "script-box");
+      a.href = s["個別ページ"] || ("scripts/" + s.id + ".html");
+      const bd = $("div", "badges");
+      if (s["収録MOV"]) bd.append($("span", "badge ok", "11/25実収録MOV"));
+      if (s["音声"]) bd.append($("span", "badge", "AI音声あり"));
+      if ((s["参考URL"] || []).length) bd.append($("span", "badge plain", `参考URL ${s["参考URL"].length}件`));
+      const title = $("h3", "", s["名前"]);
+      const desc = $("p", "", s["概要"] || "");
+      const foot = $("div", "sfoot");
+      foot.append($("span", "", "台本・音声・参考ページを開く"), $("span", "", "→"));
+      a.append(bd, title, desc, foot);
+      g.append(a);
     });
     panel.append(g);
   }
@@ -562,7 +557,7 @@ dialog::backdrop{background:#000a}
       let items = g["素材"].filter(x => opt.cc ? cc : (!cc && kinds.includes(x["種類"])));
       if (kinds.includes("口パク") && !opt.cc) {   // 口パクは、正面・斜め角度の切り替えに合わせて片方だけ出す
         const names = new Set(items.map(x => x["名前"]));
-        items = items.filter(x => state.angle === "斜め角度" ? (x["名前"].endsWith("_斜め") || !names.has(x["名前"] + "_斜め")) : !x["名前"].endsWith("_斜め"));
+        items = items.filter(x => state.angle === "YouTube版" ? (x["名前"].endsWith("_斜め") || !names.has(x["名前"] + "_斜め")) : !x["名前"].endsWith("_斜め"));
       }
       return { g, from, items };
     }).filter(h => h.items.length).sort((a, b) => b.g["届いた日"].localeCompare(a.g["届いた日"]));
@@ -586,12 +581,12 @@ dialog::backdrop{background:#000a}
   function renderMotions(kind) {
     const list = kind === "lip" ? D["口パク"] : kind === "duet" ? D["掛け合い"] : D["全身"];
     motionGrid(list, kind);
-    pendingSection([{ lip: "口パク", duet: "掛け合い", body: "全身の動き" }[kind]]);
+    pendingSection([{ lip: "口パク", duet: "掛け合い", body: "全身アクション" }[kind]]);
   }
   function motionGrid(list, kind) {
     if (kind === "lip") {
       const f = $("div", "filters"), sg = $("div", "seg");
-      ["正面", "斜め角度"].forEach(a => { const b = $("button", "", a); b.setAttribute("aria-pressed", String(state.angle === a)); b.addEventListener("click", () => { state.angle = a; draw(); }); sg.append(b); });
+      ["YouTube版", "デフォルト版"].forEach(a => { const b = $("button", "", a); b.setAttribute("aria-pressed", String(state.angle === a)); b.addEventListener("click", () => { state.angle = a; draw(); }); sg.append(b); });
       f.append(sg); panel.append(f);
     }
     const g = $("div", kind === "duet" ? "grid wide" : "grid");
@@ -622,12 +617,12 @@ dialog::backdrop{background:#000a}
     return ul;
   }
   function openMotion(item, kind) {
-    const main = base(kind === "lip" ? item["ファイル"]["正面"][0] : item["ファイル"][0]);
+    const main = base(kind === "lip" ? (item["ファイル"]["YouTube版"] || item["ファイル"]["デフォルト版"])[0] : item["ファイル"][0]);
     const dlgLabel = item["名前"] || main.replace(/^D\d+_/, "").replace(/^マイクラ_(?:でぷれ寄せ版|マイクラ寄せ版)_/, "");
     const head = $("div", "dlg-head"), t = $("h2", "", dlgLabel); t.id = "dlg-title";
     const x = $("button", "", "閉じる"); x.addEventListener("click", () => dlg.close()); head.append(t, x);
     const body = $("div", "dlg-body"), ps = $("div", kind === "duet" ? "players wide-stage" : "players");
-    const sets = kind === "lip" ? ["正面", "斜め角度"].map(a => [base(item["ファイル"][a][0]), item["向き"][a]]) : [[null, item["コマ"]]];
+    const sets = kind === "lip" ? ["YouTube版", "デフォルト版"].map(a => [base(item["ファイル"][a][0]), item["向き"][a]]) : [[null, item["コマ"]]];
     const ctl = sets.map(([name, fr]) => {
       const fg = $("figure"), st = $("div", "stage"), im = $("img"); st.append(im); fg.append(st);
       if (name) { const cap = $("figcaption", "row"); cap.append($("span", "", name), copyBtn(name)); fg.append(cap); }
@@ -841,10 +836,6 @@ dialog::backdrop{background:#000a}
   }
 
   function renderCC() {
-    const reqs = D["Claude Codeキャラの要望素材"] || [], nReq = reqs.reduce((a, g) => a + g["素材"].length, 0);
-    const fd = $("button", "folder-card"); fd.type = "button"; fd.innerHTML = FOLDER_SVG;
-    const t = $("span", "folder-txt"); t.append($("strong", "", nReq ? `要望素材（${nReq}）` : "要望素材（依頼の文を作る）"), $("span", "", "新しい動きを頼むときの依頼文作成ツールと、届いた要望素材"));
-    fd.append(t); fd.addEventListener("click", () => go("ccreq")); panel.append(fd);
     for (const grp of new Set(D["Claude Codeキャラ"].map(x => x["組"] || "一覧"))) {
       const sub = D["Claude Codeキャラ"].filter(x => (x["組"] || "一覧") === grp);
       panel.append($("h2", "group-title", `${grp}（${sub.length}）`));
@@ -955,6 +946,98 @@ dialog::backdrop{background:#000a}
         pickable(c, x); c.addEventListener("click", () => togglePick(c, x)); grid.append(c);
       });
       panel.append(grid);
+    }
+  }
+
+
+  function renderVtuberLip() {
+    const bar = $("div", "row"); bar.style.margin = "0 0 12px";
+    if (D["Vtuberのドライブ"]) bar.append(driveLink(D["Vtuberのドライブ"], "Vtuberのドライブフォルダを開く"));
+    panel.append(bar);
+    const items = D["Vtuber口パク"] || [];
+    const f = $("div", "filters"), sg = $("div", "seg");
+    ["すべて", "正面", "丸枠小窓", "正面表情PNG"].forEach(m => {
+      const b = $("button", "", m);
+      b.setAttribute("aria-pressed", String(state.vtMode === m));
+      b.addEventListener("click", () => { state.vtMode = m; draw(); });
+      sg.append(b);
+    });
+    f.append(sg); panel.append(f);
+    const filtered = state.vtMode === "すべて" ? items : items.filter(x => x["向き区分"] === state.vtMode);
+    for (const grp of new Set(filtered.map(x => x["組"]))) {
+      const sub = filtered.filter(x => x["組"] === grp);
+      panel.append($("h2", "group-title", `${grp}（${sub.length}）`));
+      const g = $("div", "icon-grid hold-grid-wide");
+      sub.forEach(x => {
+        const mv = /\.mp4$/i.test(x.src);
+        const c = $("article", "icon-card" + (mv ? " hold-movie" : ""));
+        const el = $(mv ? "video" : "img");
+        el.src = x.src;
+        if (mv) { el.controls = true; el.playsInline = true; el.preload = "metadata"; el.style.width = "100%"; }
+        else { el.alt = x["名前"]; el.loading = "lazy"; }
+        c.append(el, $("strong", "", x["名前"]));
+        if (!sel.on) {
+          const r = $("div", "row"); r.style.justifyContent = "center"; r.style.marginTop = "6px";
+          if (x.dl && x.dl.length) x.dl.forEach(d => r.append(dlLink(d, d[2] || "原寸DL")));
+          else { const a = $("a", "dl-link", mv ? "見本MP4を保存" : "PNGを保存"); a.href = x.src; a.download = x["ファイル"]; a.addEventListener("click", e => e.stopPropagation()); r.append(a); }
+          c.append(r);
+        }
+        pickable(c, x); c.addEventListener("click", () => togglePick(c, x));
+        g.append(c);
+      });
+      panel.append(g);
+    }
+  }
+
+  function renderVtuberPose() {
+    const bar = $("div", "row"); bar.style.margin = "0 0 12px";
+    if (D["Vtuberのドライブ"]) bar.append(driveLink(D["Vtuberのドライブ"], "Vtuberのドライブフォルダを開く"));
+    panel.append(bar);
+    const items = D["Vtuberポーズ"] || [];
+    for (const grp of new Set(items.map(x => x["組"]))) {
+      const sub = items.filter(x => x["組"] === grp);
+      panel.append($("h2", "group-title", `${grp}（${sub.length}）`));
+      const g = $("div", "icon-grid hold-grid-wide");
+      sub.forEach(x => {
+        const c = $("article", "icon-card"), im = $("img");
+        im.src = x.src; im.alt = x["名前"]; im.loading = "lazy";
+        c.append(im, $("strong", "", x["名前"]));
+        if (!sel.on && x.dl && x.dl[0]) c.append(dlFab(x.dl[0]));
+        pickable(c, x); c.addEventListener("click", () => togglePick(c, x));
+        g.append(c);
+      });
+      panel.append(g);
+    }
+  }
+
+  function renderMcVideo() {
+    const items = D["マイクラ映像"] || [];
+    for (const grp of new Set(items.map(x => x["組"]))) {
+      const sub = items.filter(x => x["組"] === grp);
+      panel.append($("h2", "group-title", `${grp}（${sub.length}）`));
+      const g = $("div", "icon-grid hold-grid-wide");
+      sub.forEach(x => {
+        const mv = /\.mp4$/i.test(x.src);
+        const c = $("article", "icon-card" + (mv ? " hold-movie" : ""));
+        const el = $(mv ? "video" : "img");
+        el.src = x.src;
+        if (mv) {
+          if (x.poster) el.poster = x.poster;
+          el.controls = true; el.muted = true; el.playsInline = true; el.preload = "metadata"; el.style.width = "100%";
+        } else {
+          el.alt = x["名前"]; el.loading = "lazy";
+        }
+        c.append(el, $("strong", "", x["名前"]));
+        if (!sel.on) {
+          const r = $("div", "row"); r.style.justifyContent = "center"; r.style.marginTop = "6px";
+          const a = $("a", "dl-link", mv ? "動画(無音)を保存" : "基準PNGを保存");
+          a.href = x.src; a.download = x["ファイル"]; a.addEventListener("click", e => e.stopPropagation());
+          r.append(a); c.append(r);
+        }
+        pickable(c, x); c.addEventListener("click", () => togglePick(c, x));
+        g.append(c);
+      });
+      panel.append(g);
     }
   }
 

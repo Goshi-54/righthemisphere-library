@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>05 台本 売れすぎ｜台本・音声詳細｜でぷれさん素材ライブラリ</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg:#f5f6fa; --card:#ffffff; --ink:#181d2a; --muted:#5c6475; --line:#e1e5ef;
+      --accent:#2563c9; --accent-soft:#eaf1fe; --ok:#15803d; --ok-bg:#dcfce7; --amber:#9a5b00; --amber-bg:#fef3c7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg:#14171c; --card:#1c2027; --ink:#e6e9ee; --muted:#9aa3b2; --line:#2c323c;
+        --accent:#7fa8ee; --accent-soft:#1f2a3d; --ok:#7fd1a4; --ok-bg:#1b3327; --amber:#f0c07a; --amber-bg:#3a2e17;
+      }
+    }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif; background:var(--bg); color:var(--ink); line-height:1.7; padding-bottom:72px; }
+    /* スマホ上部固定ゼロ（0px） */
+    .top { background:var(--card); border-bottom:1px solid var(--line); padding:16px 20px; }
+    .top-in { max-width:940px; margin:0 auto; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; }
+    .back { text-decoration:none; font-size:13.5px; font-weight:700; color:var(--accent); }
+    .back:hover { text-decoration:underline; }
+    .wrap { max-width:940px; margin:0 auto; padding:22px 20px; }
+    .hero { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:22px; margin-bottom:18px; }
+    .hero-badges { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:8px; }
+    .pill { font-size:11.5px; font-weight:700; padding:3px 10px; border-radius:999px; background:var(--accent-soft); color:var(--accent); }
+    .pill.green { background:var(--ok-bg); color:var(--ok); }
+    .pill.blue { background:var(--accent-soft); color:var(--accent); }
+    .pill.amber { background:var(--amber-bg); color:var(--amber); }
+    h1 { margin:0 0 6px; font-size:22px; line-height:1.35; }
+    .sub { margin:0; font-size:13px; color:var(--muted); }
+    .abox { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 18px; margin-bottom:14px; }
+    .abox.ok { border-left:4px solid var(--ok); }
+    .ahead { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; margin-bottom:10px; font-size:14.5px; }
+    audio { width:100%; margin:4px 0 10px; }
+    .btn-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .btn { display:inline-flex; align-items:center; gap:5px; text-decoration:none; font-size:13px; font-weight:700; padding:8px 14px; border-radius:9px; border:1px solid var(--line); background:var(--card); color:var(--ink); cursor:pointer; }
+    .btn:hover { border-color:var(--accent); color:var(--accent); }
+    .btn.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+    @media (prefers-color-scheme: dark) { .btn.primary { color:#14171c; } }
+    .ref-box { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 18px; margin-bottom:18px; }
+    .ref-box h3 { margin:0 0 8px; font-size:15px; }
+    .ref-box ul { margin:0; padding-left:18px; font-size:13.5px; }
+    .ref-box li { margin-bottom:5px; word-break:break-all; }
+    .ref-box a { color:var(--accent); }
+    .script-card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px 22px; margin-bottom:18px; }
+    .script-head { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; padding-bottom:12px; border-bottom:1px solid var(--line); margin-bottom:16px; }
+    .script-head h2 { margin:0; font-size:17px; }
+    .script-body { font-size:15.5px; line-height:1.95; }
+    .script-body p { margin:0 0 16px; }
+    .end-bar { margin-top:16px; padding:8px 12px; border-radius:8px; background:var(--bg); color:var(--muted); font-size:12px; text-align:center; font-weight:700; }
+    .sec-details { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 18px; margin-bottom:18px; }
+    .sec-details summary { cursor:pointer; font-weight:700; font-size:14px; color:var(--accent); }
+    .snd-grid { display:grid; gap:12px; margin-top:12px; }
+    .snd-item { padding-top:10px; border-top:1px solid var(--line); }
+    .note { font-size:12px; color:var(--muted); }
+    .pager { display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; margin-top:24px; }
+    .nav-btn { text-decoration:none; font-size:13px; font-weight:700; color:var(--accent); background:var(--card); border:1px solid var(--line); padding:9px 14px; border-radius:10px; }
+    .nav-btn:hover { border-color:var(--accent); }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="top-in">
+      <a class="back" href="../#script">← でぷれさん素材ライブラリ（台本一覧）へ戻る</a>
+      <a class="back" href="./">台本一覧ページ</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-badges">
+        <span class="pill green">11/25実収録MOV ＋ ドキュメント台本</span>
+        <span class="pill">でぷれさん_インスタ ＆ 11/25収録</span>
+      </div>
+      <h1>05 台本 売れすぎ</h1>
+      <p class="sub">台本本文・収録音声・参考情報をこのページに集約しています。</p>
+    </section>
+
+    
+        <div class="abox ok">
+          <div class="ahead">
+            <strong>11/25 ご本人実収録データ（05_台本_売れすぎ.mov ／ 58.8 MB）</strong>
+            <span class="pill green">実収録MOV</span>
+          </div>
+          <div class="btn-row">
+            <a class="btn primary" href="https://drive.google.com/file/d/1qqKL_AhRAC6lx3VPZ0cbNLMqCfHeJuL2/view" target="_blank" rel="noopener">ドライブで再生・確認する ↗</a>
+            <a class="btn" href="https://drive.usercontent.google.com/download?id=1qqKL_AhRAC6lx3VPZ0cbNLMqCfHeJuL2&amp;export=download" rel="noopener">収録MOVをダウンロード ↓</a>
+            <a class="btn" href="https://drive.google.com/drive/folders/1OV3FsXf21KFvw-I_TjDVeweEvJ4QgxWu" target="_blank" rel="noopener">収録10本フォルダを開く ↗</a>
+          </div>
+        </div>
+    
+    
+    
+      <div class="ref-box">
+        <h3>参考情報・元ドキュメント・連動素材</h3>
+        <ul>
+          <li><strong>台本ドキュメント原本</strong>：<a href="https://docs.google.com/document/d/1kCm96kbHPKpOUqwKG14uBrQPAyEVE_o-ZODxmzzc8fg/edit" target="_blank" rel="noopener">Googleドキュメント『でぷれさん_インスタ』を開く ↗</a></li>
+          <li><strong>収録音声フォルダ</strong>：<a href="https://drive.google.com/drive/folders/1OV3FsXf21KFvw-I_TjDVeweEvJ4QgxWu" target="_blank" rel="noopener">Googleドライブ『2611_1〜10_でぷれさんインスタ素材』を開く ↗</a></li>
+          <li><strong>連動素材メモ</strong>：note 30日間売れすぎ推移構成／もしもシリーズ3D（39秒検証版）実証台本</li>
+          <li><a href="https://www.instagram.com/reels/DfVlo2MvUCa/?hl=ja" target="_blank" rel="noopener">https://www.instagram.com/reels/DfVlo2MvUCa/?hl=ja ↗</a></li>
+        </ul>
+      </div>
+
+    <section class="script-card">
+      <div class="script-head">
+        <h2>台本全文</h2>
+        <button class="btn primary" id="copy-top" type="button">台本全文をコピー</button>
+      </div>
+      <div class="script-body" id="script-body"><p>noteをはじめて30日間</p><p>1日目</p><p>売れない</p><p>2日目</p><p>売れない</p><p>3日目</p><p>売れない</p><p>4日目</p><p>あれ、売れた</p><p>5日目</p><p>売れた</p><p>6日目</p><p>やっぱ、売れない</p><p>7日目</p><p>やっぱ、売れない</p><p>8日目</p><p>やっぱ、売れない</p><p>9日目</p><p>もうやめたい</p><p>10日目</p><p>もうやめたい</p><p>11日目</p><p>もうやめたい</p><p>12日目</p><p>売れた</p><p>13日目</p><p>売れた</p><p>14日目</p><p>売れた</p><p>15日目</p><p>売れすぎ</p><p>20日目</p><p>売れすぎ</p><p>30日目</p><p>売れすぎ</p><p>12日目から急に変わった理由は、</p><p>自分で書くのをやめて、「5人のAI社員」を雇ったから。</p><p>無料のClaudeアプリに専用ファイルをポンと入れて、「note作成」と送るだけで、</p><p>1人目のリサーチ社員が、今noteで売れてる記事と値段を全部調べて企画書を出してくれる。</p><p>2人目のライター社員が、1万字の記事を一気に執筆。</p><p>3人目の鬼上司社員が、AIがサボってたら「やり直し！」って突き返して、売れるレベルになるまで勝手に書き直してくれます。</p><p>さらにデザイン社員が表紙を作って、SNS社員が集客の投稿まで1週間分まとめて作ってくれるので、</p><p>社長の私は、アニメ見ながら公開ボタンを押すだけ。</p><p>この「5人のAI社員ファイル」を受け取りたい方は、でぷれをフォローしたあと、この投稿に「うれすぎ」ってコメントしてください。</p><p>DMでお届けします。</p></div>
+      <textarea id="raw-script" hidden>noteをはじめて30日間
+
+1日目
+
+売れない
+
+2日目
+
+売れない
+
+3日目
+
+売れない
+
+4日目
+
+あれ、売れた
+
+5日目
+
+売れた
+
+6日目
+
+やっぱ、売れない
+
+7日目
+
+やっぱ、売れない
+
+8日目
+
+やっぱ、売れない
+
+9日目
+
+もうやめたい
+
+10日目
+
+もうやめたい
+
+11日目
+
+もうやめたい
+
+12日目
+
+売れた
+
+13日目
+
+売れた
+
+14日目
+
+売れた
+
+15日目
+
+売れすぎ
+
+20日目
+
+売れすぎ
+
+30日目
+
+売れすぎ
+
+12日目から急に変わった理由は、
+
+自分で書くのをやめて、「5人のAI社員」を雇ったから。
+
+無料のClaudeアプリに専用ファイルをポンと入れて、「note作成」と送るだけで、
+
+1人目のリサーチ社員が、今noteで売れてる記事と値段を全部調べて企画書を出してくれる。
+
+2人目のライター社員が、1万字の記事を一気に執筆。
+
+3人目の鬼上司社員が、AIがサボってたら「やり直し！」って突き返して、売れるレベルになるまで勝手に書き直してくれます。
+
+さらにデザイン社員が表紙を作って、SNS社員が集客の投稿まで1週間分まとめて作ってくれるので、
+
+社長の私は、アニメ見ながら公開ボタンを押すだけ。
+
+この「5人のAI社員ファイル」を受け取りたい方は、でぷれをフォローしたあと、この投稿に「うれすぎ」ってコメントしてください。
+
+DMでお届けします。</textarea>
+      <div style="margin-top:14px;display:flex;justify-content:flex-end;">
+        <button class="btn primary" id="copy-bot" type="button">台本全文をコピー</button>
+      </div>
+      <div class="end-bar">ここまで全文（隠れ文字なし）</div>
+    </section>
+
+    <nav class="pager"><a class="nav-btn" href="./s04.html">← 04 台本 AI副業</a><a class="nav-btn" href="./s06.html">06 台本 ネコ3ステップ →</a></nav>
+  </main>
+
+  <script>
+    function copyFullScript(btn) {
+      const txt = document.getElementById('raw-script').value;
+      const done = (ok) => {
+        const orig = btn.textContent;
+        btn.textContent = ok ? 'コピーしました ✓' : '選択しました（⌘Cでコピー）';
+        setTimeout(() => btn.textContent = orig, 1800);
+      };
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(txt).then(() => done(true)).catch(() => fallback(txt, done));
+      } else {
+        fallback(txt, done);
+      }
+    }
+    function fallback(txt, done) {
+      const ta = document.createElement('textarea');
+      ta.value = txt;
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      let ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+      done(ok);
+    }
+    document.getElementById('copy-top').addEventListener('click', function() { copyFullScript(this); });
+    document.getElementById('copy-bot').addEventListener('click', function() { copyFullScript(this); });
+  </script>
+</body>
+</html>

@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>02 台本 AI社員 社員ver｜台本・音声詳細｜でぷれさん素材ライブラリ</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg:#f5f6fa; --card:#ffffff; --ink:#181d2a; --muted:#5c6475; --line:#e1e5ef;
+      --accent:#2563c9; --accent-soft:#eaf1fe; --ok:#15803d; --ok-bg:#dcfce7; --amber:#9a5b00; --amber-bg:#fef3c7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg:#14171c; --card:#1c2027; --ink:#e6e9ee; --muted:#9aa3b2; --line:#2c323c;
+        --accent:#7fa8ee; --accent-soft:#1f2a3d; --ok:#7fd1a4; --ok-bg:#1b3327; --amber:#f0c07a; --amber-bg:#3a2e17;
+      }
+    }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif; background:var(--bg); color:var(--ink); line-height:1.7; padding-bottom:72px; }
+    /* スマホ上部固定ゼロ（0px） */
+    .top { background:var(--card); border-bottom:1px solid var(--line); padding:16px 20px; }
+    .top-in { max-width:940px; margin:0 auto; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; }
+    .back { text-decoration:none; font-size:13.5px; font-weight:700; color:var(--accent); }
+    .back:hover { text-decoration:underline; }
+    .wrap { max-width:940px; margin:0 auto; padding:22px 20px; }
+    .hero { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:22px; margin-bottom:18px; }
+    .hero-badges { display:flex; flex-wrap:wrap; gap:6px; margin-bottom:8px; }
+    .pill { font-size:11.5px; font-weight:700; padding:3px 10px; border-radius:999px; background:var(--accent-soft); color:var(--accent); }
+    .pill.green { background:var(--ok-bg); color:var(--ok); }
+    .pill.blue { background:var(--accent-soft); color:var(--accent); }
+    .pill.amber { background:var(--amber-bg); color:var(--amber); }
+    h1 { margin:0 0 6px; font-size:22px; line-height:1.35; }
+    .sub { margin:0; font-size:13px; color:var(--muted); }
+    .abox { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 18px; margin-bottom:14px; }
+    .abox.ok { border-left:4px solid var(--ok); }
+    .ahead { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; margin-bottom:10px; font-size:14.5px; }
+    audio { width:100%; margin:4px 0 10px; }
+    .btn-row { display:flex; flex-wrap:wrap; gap:8px; }
+    .btn { display:inline-flex; align-items:center; gap:5px; text-decoration:none; font-size:13px; font-weight:700; padding:8px 14px; border-radius:9px; border:1px solid var(--line); background:var(--card); color:var(--ink); cursor:pointer; }
+    .btn:hover { border-color:var(--accent); color:var(--accent); }
+    .btn.primary { background:var(--accent); border-color:var(--accent); color:#fff; }
+    @media (prefers-color-scheme: dark) { .btn.primary { color:#14171c; } }
+    .ref-box { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 18px; margin-bottom:18px; }
+    .ref-box h3 { margin:0 0 8px; font-size:15px; }
+    .ref-box ul { margin:0; padding-left:18px; font-size:13.5px; }
+    .ref-box li { margin-bottom:5px; word-break:break-all; }
+    .ref-box a { color:var(--accent); }
+    .script-card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px 22px; margin-bottom:18px; }
+    .script-head { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; padding-bottom:12px; border-bottom:1px solid var(--line); margin-bottom:16px; }
+    .script-head h2 { margin:0; font-size:17px; }
+    .script-body { font-size:15.5px; line-height:1.95; }
+    .script-body p { margin:0 0 16px; }
+    .end-bar { margin-top:16px; padding:8px 12px; border-radius:8px; background:var(--bg); color:var(--muted); font-size:12px; text-align:center; font-weight:700; }
+    .sec-details { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 18px; margin-bottom:18px; }
+    .sec-details summary { cursor:pointer; font-weight:700; font-size:14px; color:var(--accent); }
+    .snd-grid { display:grid; gap:12px; margin-top:12px; }
+    .snd-item { padding-top:10px; border-top:1px solid var(--line); }
+    .note { font-size:12px; color:var(--muted); }
+    .pager { display:flex; flex-wrap:wrap; justify-content:space-between; gap:10px; margin-top:24px; }
+    .nav-btn { text-decoration:none; font-size:13px; font-weight:700; color:var(--accent); background:var(--card); border:1px solid var(--line); padding:9px 14px; border-radius:10px; }
+    .nav-btn:hover { border-color:var(--accent); }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="top-in">
+      <a class="back" href="../#script">← でぷれさん素材ライブラリ（台本一覧）へ戻る</a>
+      <a class="back" href="./">台本一覧ページ</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="hero-badges">
+        <span class="pill green">11/25実収録MOV ＋ AI音声あり</span>
+        <span class="pill">でぷれさん_インスタ ＆ 11/25収録</span>
+      </div>
+      <h1>02 台本 AI社員 社員ver</h1>
+      <p class="sub">台本本文・収録音声・参考情報をこのページに集約しています。</p>
+    </section>
+
+    
+        <div class="abox ok">
+          <div class="ahead">
+            <strong>11/25 ご本人実収録データ（02_台本_AI社員 _社員ver.mov ／ 74.2 MB）</strong>
+            <span class="pill green">実収録MOV</span>
+          </div>
+          <div class="btn-row">
+            <a class="btn primary" href="https://drive.google.com/file/d/1PFzHlJhaZ2X22337DHOYbZWoV7PykxLE/view" target="_blank" rel="noopener">ドライブで再生・確認する ↗</a>
+            <a class="btn" href="https://drive.usercontent.google.com/download?id=1PFzHlJhaZ2X22337DHOYbZWoV7PykxLE&amp;export=download" rel="noopener">収録MOVをダウンロード ↓</a>
+            <a class="btn" href="https://drive.google.com/drive/folders/1OV3FsXf21KFvw-I_TjDVeweEvJ4QgxWu" target="_blank" rel="noopener">収録10本フォルダを開く ↗</a>
+          </div>
+        </div>
+    
+        <div class="abox">
+          <div class="ahead">
+            <strong>AIナレーション音声（82秒）</strong>
+            <span class="pill blue">AI音声</span>
+          </div>
+          <audio controls preload="none" src="../media/voice/s02.mp4"></audio>
+          <div class="btn-row">
+            <a class="btn" href="../media/voice/s02.mp4" download>音声ファイルを保存 ↓</a>
+            <a class="btn" href="https://drive.google.com/drive/folders/1JEqJoNKxaIAullT_jQegXUnqLtLgHPPF" target="_blank" rel="noopener">04_台本・音声ドライブを開く ↗</a>
+          </div>
+        </div>
+    
+        <details class="sec-details">
+          <summary>BGM・効果音（14件）を試聴する</summary>
+          <div class="snd-grid">
+            <div class="snd-item">
+              <div class="ahead"><strong>BGM04 明るいポップ（ギターと手拍子）90秒</strong><span class="pill amber">候補</span></div>
+              <audio controls preload="none" src="../media/snd/02_BGM0.mp4"></audio>
+              <div class="note">台本02（82秒）用に、BGM02と同じ指示文で90秒の長さで作った（11/12・ElevenLabs）。本人はまだ聞いていない</div>
+            </div>
+            <div class="snd-item">
+              <div class="ahead"><strong>SE01 ポン 出てくる</strong><span class="pill amber">候補</span></div>
+              <audio controls preload="none" src="../media/snd/02_SE01.mp4"></audio>
+              <div class="note">台本02はまだ編集していないので、効果音13種すべてを候補として入れた。仮</div>
+            </div>
+            <div class="snd-item">
+              <div class="ahead"><strong>SE02 ポッ 小さく出てくる</strong><span class="pill amber">候補</span></div>
+              <audio controls preload="none" src="../media/snd/02_SE02.mp4"></audio>
+              <div class="note">台本02はまだ編集していないので、効果音13種すべてを候補として入れた。仮</div>
+            </div>
+            <div class="snd-item">
+              <div class="ahead"><strong>SE03 ピューン 切り替え</strong><span class="pill amber">候補</span></div>
+              <audio controls preload="none" src="../media/snd/02_SE03.mp4"></audio>
+              <div class="note">台本02はまだ編集していないので、効果音13種すべてを候補として入れた。仮</div>
+            </div>
+            <div class="snd-item">
+              <div class="ahead"><strong>SE04 ピンポン 正解キラッ</strong><span class="pill amber">候補</span></div>
+              <audio controls preload="none" src="../media/snd/02_SE04.mp4"></audio>
+              <div class="note">台本02はまだ編集していないので、効果音13種すべてを候補として入れた。仮</div>
+            </div>
+            <div class="snd-item">
+              <div class="ahead"><strong>SE05 シャラン キラッ</strong><span class="pill amber">候補</span></div>
+              <audio controls preload="none" src="../media/snd/02_SE05.mp4"></audio>
+              <div class="note">台本02はまだ編集していないので、効果音13種すべてを候補として入れた。仮</div>
+            </div>
+            <div class="snd-item">
+              <div class="ahead"><strong>SE06 ジャーン 完成実績</strong><span class="pill amber">候補</span></div>
+              <audio controls preload="none" src="../media/snd/02_SE06.mp4"></audio>
+              <div class="note">台本02はまだ編集していないので、効果音13種すべてを候補として入れた。仮</div>
+            </div>
+            <div class="snd-item">
+              <div class="ahead"><strong>SE07 チャリン お金売上</strong><span class="pill amber">候補</span></div>
+              <audio controls preload="none" src="../media/snd/02_SE07.mp4"></audio>
+              <div class="note">台本02はまだ編集していないので、効果音13種すべてを候補として入れた。仮</div>
+            </div>
+            <div class="snd-item">
+              <div class="ahead"><strong>SE08 チリン お金小さめ</strong><span class="pill amber">候補</span></div>
+              <audio controls preload="none" src="../media/snd/02_SE08.mp4"></audio>
+              <div class="note">台本02はまだ編集していないので、効果音13種すべてを候補として入れた。仮</div>
+            </div>
+            <div class="snd-item">
+              <div class="ahead"><strong>SE09 ドドン 驚き</strong><span class="pill amber">候補</span></div>
+              <audio controls preload="none" src="../media/snd/02_SE09.mp4"></audio>
+              <div class="note">台本02はまだ編集していないので、効果音13種すべてを候補として入れた。仮</div>
+            </div>
+            <div class="snd-item">
+              <div class="ahead"><strong>SE10 バーン 強い驚き</strong><span class="pill amber">候補</span></div>
+              <audio controls preload="none" src="../media/snd/02_SE10.mp4"></audio>
+              <div class="note">台本02はまだ編集していないので、効果音13種すべてを候補として入れた。仮</div>
+            </div>
+            <div class="snd-item">
+              <div class="ahead"><strong>SE11 シュッ 切り替え AI生成</strong><span class="pill amber">候補</span></div>
+              <audio controls preload="none" src="../media/snd/02_SE11.mp4"></audio>
+              <div class="note">台本02はまだ編集していないので、効果音13種すべてを候補として入れた。仮</div>
+            </div>
+            <div class="snd-item">
+              <div class="ahead"><strong>SE12 キラッ 光る強調 AI生成</strong><span class="pill amber">候補</span></div>
+              <audio controls preload="none" src="../media/snd/02_SE12.mp4"></audio>
+              <div class="note">台本02はまだ編集していないので、効果音13種すべてを候補として入れた。仮</div>
+            </div>
+            <div class="snd-item">
+              <div class="ahead"><strong>SE13 ポップ テロップ出 AI生成</strong><span class="pill amber">候補</span></div>
+              <audio controls preload="none" src="../media/snd/02_SE13.mp4"></audio>
+              <div class="note">台本02はまだ編集していないので、効果音13種すべてを候補として入れた。仮</div>
+            </div></div>
+        </details>
+    
+      <div class="ref-box">
+        <h3>参考情報・元ドキュメント・連動素材</h3>
+        <ul>
+          <li><strong>台本ドキュメント原本</strong>：<a href="https://docs.google.com/document/d/1kCm96kbHPKpOUqwKG14uBrQPAyEVE_o-ZODxmzzc8fg/edit" target="_blank" rel="noopener">Googleドキュメント『でぷれさん_インスタ』を開く ↗</a></li>
+          <li><strong>収録音声フォルダ</strong>：<a href="https://drive.google.com/drive/folders/1OV3FsXf21KFvw-I_TjDVeweEvJ4QgxWu" target="_blank" rel="noopener">Googleドライブ『2611_1〜10_でぷれさんインスタ素材』を開く ↗</a></li>
+          <li><strong>連動素材メモ</strong>：AI社員5人紹介（82秒AIナレーション音声＆Vtuber純正10感情口パク・丸枠小窓動画あり）</li>
+          
+        </ul>
+      </div>
+
+    <section class="script-card">
+      <div class="script-head">
+        <h2>台本全文</h2>
+        <button class="btn primary" id="copy-top" type="button">台本全文をコピー</button>
+      </div>
+      <div class="script-body" id="script-body"><p>これ、誰にも言ってないんですけど、<br>実は私、AI社員に違法労働させてます</p><p>ClaudeCodeで、<br>noteを作るAI社員を5人雇ってるんですけど、<br>ネタ探しから執筆まで全部やってくれます。</p><p>このClaudeってアプリに「note作成」って入力するだけで<br>毎月これくらい入ってくるようになったので、<br>保存して試してください。</p><p>1人目、リサーチ社員。</p><p>「note作成」って送るだけで、<br>今noteで売れてる記事と値段を全部調べて、<br>売れる企画書を3つ出してくれます。</p><p>2人目、ライター社員。</p><p>リサーチ社員が出した企画の番号を1つ選ぶだけで、<br>ライター社員が1万字の記事を数分で一気に書き上げる。</p><p>3人目、鬼上司社員。</p><p>AIが手抜きしたら 「サボるな！」って突き返して、<br>売れるレベルの記事になるまでサビ残させます。</p><p>4人目、デザイン社員。</p><p>記事にぴったりの表紙画像を3秒で作って、<br>noteの下書きに自動でセットしてくれます。</p><p>社長の私は、アニメ見ながら公開ボタンを押すだけ。</p><p>5人目、SNS集客社員。</p><p>公開したnoteにアクセスを集めるための、SNS投稿を1週間分まとめて作る。</p><p>アプリにこのファイルをポンと入れれば、 note専用のブラック企業が完成します。</p><p>今回紹介した「5人のAI社員ファイル」を受け取りたい方はでぷれをフォローしたあと、この投稿にいいねして、「社員」ってコメントしてください。</p><p>DMでお届けします。</p></div>
+      <textarea id="raw-script" hidden>これ、誰にも言ってないんですけど、
+実は私、AI社員に違法労働させてます
+
+ClaudeCodeで、
+noteを作るAI社員を5人雇ってるんですけど、
+ネタ探しから執筆まで全部やってくれます。
+
+このClaudeってアプリに「note作成」って入力するだけで
+毎月これくらい入ってくるようになったので、
+保存して試してください。
+
+1人目、リサーチ社員。
+
+「note作成」って送るだけで、
+今noteで売れてる記事と値段を全部調べて、
+売れる企画書を3つ出してくれます。
+
+2人目、ライター社員。
+
+リサーチ社員が出した企画の番号を1つ選ぶだけで、
+ライター社員が1万字の記事を数分で一気に書き上げる。
+
+3人目、鬼上司社員。
+
+AIが手抜きしたら 「サボるな！」って突き返して、
+売れるレベルの記事になるまでサビ残させます。
+
+4人目、デザイン社員。
+
+記事にぴったりの表紙画像を3秒で作って、
+noteの下書きに自動でセットしてくれます。
+
+社長の私は、アニメ見ながら公開ボタンを押すだけ。
+
+5人目、SNS集客社員。
+
+公開したnoteにアクセスを集めるための、SNS投稿を1週間分まとめて作る。
+
+アプリにこのファイルをポンと入れれば、 note専用のブラック企業が完成します。
+
+今回紹介した「5人のAI社員ファイル」を受け取りたい方はでぷれをフォローしたあと、この投稿にいいねして、「社員」ってコメントしてください。
+
+DMでお届けします。</textarea>
+      <div style="margin-top:14px;display:flex;justify-content:flex-end;">
+        <button class="btn primary" id="copy-bot" type="button">台本全文をコピー</button>
+      </div>
+      <div class="end-bar">ここまで全文（隠れ文字なし）</div>
+    </section>
+
+    <nav class="pager"><a class="nav-btn" href="./s01.html">← 01 台本 AI社員 ステップver</a><a class="nav-btn" href="./s03.html">03 台本 AI社員 ナイトルーティンver →</a></nav>
+  </main>
+
+  <script>
+    function copyFullScript(btn) {
+      const txt = document.getElementById('raw-script').value;
+      const done = (ok) => {
+        const orig = btn.textContent;
+        btn.textContent = ok ? 'コピーしました ✓' : '選択しました（⌘Cでコピー）';
+        setTimeout(() => btn.textContent = orig, 1800);
+      };
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(txt).then(() => done(true)).catch(() => fallback(txt, done));
+      } else {
+        fallback(txt, done);
+      }
+    }
+    function fallback(txt, done) {
+      const ta = document.createElement('textarea');
+      ta.value = txt;
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      let ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+      done(ok);
+    }
+    document.getElementById('copy-top').addEventListener('click', function() { copyFullScript(this); });
+    document.getElementById('copy-bot').addEventListener('click', function() { copyFullScript(this); });
+  </script>
+</body>
+</html>
