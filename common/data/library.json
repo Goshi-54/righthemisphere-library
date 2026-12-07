@@ -1021,11 +1021,23 @@
           "本体"
         ]
       ]
+    },
+    {
+      "src": "media/icons/Canva.avif",
+      "ファイル": "Canva.png",
+      "組": "アプリ",
+      "dl": [
+        [
+          "Canva.png",
+          "1U0BBKtitNngfnULARjyqUigT88BC2keo",
+          "本体"
+        ]
+      ]
     }
   ],
   "イメージ強化": [
     {
-      "名前": "U01｜一発自動生成ウィンドウ（透過GIF）",
+      "名前": "一発自動生成ウィンドウ",
       "ファイル": "U01_auto_window.gif",
       "src": "media/img-boost/U01_auto_window.gif",
       "dl": [
@@ -1037,7 +1049,7 @@
       ]
     },
     {
-      "名前": "U02｜上限ゲージ→赤✕→別ルート切替（透過GIF）",
+      "名前": "上限ゲージ→赤✕→別ルート切替",
       "ファイル": "U02_limit_switch.gif",
       "src": "media/img-boost/U02_limit_switch.gif",
       "dl": [
@@ -1049,7 +1061,7 @@
       ]
     },
     {
-      "名前": "U03｜コマンド＆3段階チェック（透過GIF）",
+      "名前": "コマンド＆3段階チェック",
       "ファイル": "U03_triple_check.gif",
       "src": "media/img-boost/U03_triple_check.gif",
       "dl": [
@@ -1061,7 +1073,7 @@
       ]
     },
     {
-      "名前": "U04｜AI連携スイッチ→Connected（透過GIF）",
+      "名前": "AI連携スイッチ→Connected",
       "ファイル": "U04_connected.gif",
       "src": "media/img-boost/U04_connected.gif",
       "dl": [
@@ -1073,7 +1085,7 @@
       ]
     },
     {
-      "名前": "U05｜2画面同時並列稼働（透過GIF）",
+      "名前": "2画面同時並列稼働",
       "ファイル": "U05_dual_parallel.gif",
       "src": "media/img-boost/U05_dual_parallel.gif",
       "dl": [
@@ -1085,7 +1097,7 @@
       ]
     },
     {
-      "名前": "U06｜拡張機能アイコン一覧フォーカス（透過GIF）",
+      "名前": "拡張機能アイコン一覧フォーカス",
       "ファイル": "U06_plugin_grid.gif",
       "src": "media/img-boost/U06_plugin_grid.gif",
       "dl": [
@@ -1097,7 +1109,7 @@
       ]
     },
     {
-      "名前": "U07｜仮説A/B/C比較スコアバー（透過GIF）",
+      "名前": "仮説A・B・C比較スコアバー",
       "ファイル": "U07_compare_bars.gif",
       "src": "media/img-boost/U07_compare_bars.gif",
       "dl": [
@@ -1109,7 +1121,7 @@
       ]
     },
     {
-      "名前": "U08｜Before/After並列カード（透過GIF）",
+      "名前": "Before／After並列カード",
       "ファイル": "U08_before_after.gif",
       "src": "media/img-boost/U08_before_after.gif",
       "dl": [
@@ -1121,7 +1133,7 @@
       ]
     },
     {
-      "名前": "U09｜レベル1→レベル100 ミニ王冠密着（透過GIF）",
+      "名前": "レベル1→レベル100 ミニ王冠",
       "ファイル": "U09_lv1_to_lv100.gif",
       "src": "media/img-boost/U09_lv1_to_lv100.gif",
       "dl": [
@@ -1133,7 +1145,7 @@
       ]
     },
     {
-      "名前": "U10｜赤枠フォーカス＆1タップボタン（透過GIF）",
+      "名前": "赤枠フォーカス＆1タップボタン",
       "ファイル": "U10_red_guide_btn.gif",
       "src": "media/img-boost/U10_red_guide_btn.gif",
       "dl": [
@@ -1145,7 +1157,7 @@
       ]
     },
     {
-      "名前": "U11｜黒電卓 実績インパクト単体（透過GIF）",
+      "名前": "黒電卓 実績インパクト",
       "ファイル": "U11_black_calc.gif",
       "src": "media/img-boost/U11_black_calc.gif",
       "dl": [
@@ -1157,7 +1169,7 @@
       ]
     },
     {
-      "名前": "U12｜すりガラス保存CTA（透過GIF）",
+      "名前": "すりガラス保存ボタン演出",
       "ファイル": "U12_save_cta.gif",
       "src": "media/img-boost/U12_save_cta.gif",
       "dl": [
@@ -1169,7 +1181,7 @@
       ]
     },
     {
-      "名前": "U13｜右肩上がり折れ線＋面・ライト版（透過GIF）",
+      "名前": "右肩上がり折れ線グラフ（ライト版）",
       "ファイル": "U13_graph_light_line.gif",
       "src": "media/img-boost/U13_graph_light_line.gif",
       "dl": [
@@ -1181,7 +1193,7 @@
       ]
     },
     {
-      "名前": "U14｜右肩上がり棒グラフ・ダーク版（透過GIF）",
+      "名前": "右肩上がり棒グラフ（ダーク版）",
       "ファイル": "U14_graph_dark_bar.gif",
       "src": "media/img-boost/U14_graph_dark_bar.gif",
       "dl": [
@@ -1193,7 +1205,7 @@
       ]
     },
     {
-      "名前": "U15｜右肩上がり急成長カーブ・ダーク版（透過GIF）",
+      "名前": "右肩上がり急成長カーブ（ダーク版）",
       "ファイル": "U15_graph_dark_curve.gif",
       "src": "media/img-boost/U15_graph_dark_curve.gif",
       "dl": [
@@ -1205,7 +1217,7 @@
       ]
     },
     {
-      "名前": "U16｜Claude×100 爆速スケール（透過GIF）",
+      "名前": "Claude×100 爆速スケール",
       "ファイル": "U16_claude_x100.gif",
       "src": "media/img-boost/U16_claude_x100.gif",
       "dl": [
@@ -1217,7 +1229,7 @@
       ]
     },
     {
-      "名前": "U17｜AI社員20体同時稼働・cc-v4 20種（透過GIF）",
+      "名前": "AI社員20体 同時稼働",
       "ファイル": "U17_ai_team_20.gif",
       "src": "media/img-boost/U17_ai_team_20.gif",
       "dl": [
@@ -1229,7 +1241,7 @@
       ]
     },
     {
-      "名前": "U18｜AI社員3役横並び・cc-v4（透過GIF）",
+      "名前": "AI社員3役 横並び",
       "ファイル": "U18_ai_team_3role.gif",
       "src": "media/img-boost/U18_ai_team_3role.gif",
       "dl": [
@@ -1241,7 +1253,7 @@
       ]
     },
     {
-      "名前": "U19｜AI社員2役バトンパス・cc-v4（透過GIF）",
+      "名前": "AI社員2役 バトンパス",
       "ファイル": "U19_ai_team_2baton.gif",
       "src": "media/img-boost/U19_ai_team_2baton.gif",
       "dl": [
@@ -1253,7 +1265,7 @@
       ]
     },
     {
-      "名前": "U20｜Mac風4部署2×2ボード・cc-v4（透過GIF）",
+      "名前": "Mac風4部署 2×2ボード",
       "ファイル": "U20_ai_team_4dept.gif",
       "src": "media/img-boost/U20_ai_team_4dept.gif",
       "dl": [
@@ -1265,7 +1277,7 @@
       ]
     },
     {
-      "名前": "U20パーツ分解｜Mac風4部署 枠＋ライト点滅のみ（透過GIF）",
+      "名前": "Mac風4部署ボード（枠＋ライト点滅のみ）",
       "ファイル": "U20_ai_team_4dept_base.gif",
       "src": "media/img-boost/U20_ai_team_4dept_base.gif",
       "dl": [
@@ -1277,7 +1289,7 @@
       ]
     },
     {
-      "名前": "U21｜右下枠なしLoading・Claude歩行（透過GIF）",
+      "名前": "右下枠なしLoading・Claude歩行",
       "ファイル": "U21_loading.gif",
       "src": "media/img-boost/U21_loading.gif",
       "dl": [
@@ -1289,7 +1301,7 @@
         [
           "イメージ強化_右下Loading_透過.mov",
           "1j4FnULqV-0bqN327hAb45Pi3fRboxNnN",
-          "透過MOV"
+          "透過動画(MOV)"
         ]
       ]
     }
@@ -1301,8 +1313,8 @@
   "Claude Code_ステッカー": [
     {
       "id": "sticker_claude_p12",
-      "名前": "P12｜パニック汗／上限エラーClaude",
-      "組": "疑問・衝撃・悩み（冒頭・Before）",
+      "名前": "パニック汗／上限エラー",
+      "組": "疑問・衝撃・悩み（冒頭）",
       "ファイル": "pose_12_loop_animated.png",
       "src": "media/cc-sticker/pose_12_loop_animated.png",
       "静止画": "media/cc-sticker/pose_12_claude_panic_sweat_1024.png",
@@ -1333,14 +1345,14 @@
         [
           "pose_12_loop_prores4444.mov",
           "13EQ-T7OKdTlXDBnPToS36lpZoJXcMGOd",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p17",
-      "名前": "P17｜ひらめき電球Claude",
-      "組": "疑問・衝撃・悩み（冒頭・Before）",
+      "名前": "ひらめき電球",
+      "組": "疑問・衝撃・悩み（冒頭）",
       "ファイル": "pose_17_loop_animated.png",
       "src": "media/cc-sticker/pose_17_loop_animated.png",
       "静止画": "media/cc-sticker/pose_17_claude_lightbulb_idea_1024.png",
@@ -1371,14 +1383,14 @@
         [
           "pose_17_loop_prores4444.mov",
           "12rVwXMvSgJ6VA-X3EMLVzVl3Nvc5sCjJ",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p18",
-      "名前": "P18｜衝撃・びっくり「！」Claude",
-      "組": "疑問・衝撃・悩み（冒頭・Before）",
+      "名前": "衝撃・びっくり「！」",
+      "組": "疑問・衝撃・悩み（冒頭）",
       "ファイル": "pose_18_loop_animated.png",
       "src": "media/cc-sticker/pose_18_loop_animated.png",
       "静止画": "media/cc-sticker/pose_18_claude_shock_excl_1024.png",
@@ -1409,14 +1421,14 @@
         [
           "pose_18_loop_prores4444.mov",
           "1mg0n8RxjiePQGZAMzzXesP2rHXmy0akU",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p21",
-      "名前": "P21｜NG・論外・ストップ（腕クロス＋赤✕）Claude",
-      "組": "疑問・衝撃・悩み（冒頭・Before）",
+      "名前": "NG・論外・ストップ（腕クロス＋赤✕）",
+      "組": "疑問・衝撃・悩み（冒頭）",
       "ファイル": "pose_21_loop_animated.png",
       "src": "media/cc-sticker/pose_21_loop_animated.png",
       "静止画": "media/cc-sticker/pose_21_claude_ng_cross_1024.png",
@@ -1447,14 +1459,14 @@
         [
           "pose_21_loop_prores4444.mov",
           "1PoYyWxrlGI6tMaMe1ve8jZt1OsZC_ugG",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p27",
-      "名前": "P27｜どよーん・撃沈（雨雲＋しょんぼり目＋しおれ腕）Claude",
-      "組": "疑問・衝撃・悩み（冒頭・Before）",
+      "名前": "どよーん・撃沈（雨雲＋しょんぼり目＋しおれ腕）",
+      "組": "疑問・衝撃・悩み（冒頭）",
       "ファイル": "pose_27_loop_animated.png",
       "src": "media/cc-sticker/pose_27_loop_animated.png",
       "静止画": "media/cc-sticker/pose_27_claude_gloom_1024.png",
@@ -1485,14 +1497,14 @@
         [
           "pose_27_loop_prores4444.mov",
           "1Jm-t0DNj1lOtHiloXv8GtUwqppgJIOLb",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p29",
-      "名前": "P29｜深夜労働・サビ残社員（鉢巻き＋コーヒーマグ＋三日月）Claude",
-      "組": "疑問・衝撃・悩み（冒頭・Before）",
+      "名前": "深夜労働・サビ残社員（鉢巻き＋コーヒーマグ＋三日月）",
+      "組": "疑問・衝撃・悩み（冒頭）",
       "ファイル": "pose_29_loop_animated.png",
       "src": "media/cc-sticker/pose_29_loop_animated.png",
       "静止画": "media/cc-sticker/pose_29_claude_night_work_1024.png",
@@ -1523,14 +1535,14 @@
         [
           "pose_29_loop_prores4444.mov",
           "18MJ3PRhLF6QQwMe43ccYUhFhM0qpW7XX",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p33",
-      "名前": "P33｜「？」首かしげ・疑問 Claude",
-      "組": "疑問・衝撃・悩み（冒頭・Before）",
+      "名前": "「？」首かしげ・疑問",
+      "組": "疑問・衝撃・悩み（冒頭）",
       "ファイル": "pose_33_loop_animated.png",
       "src": "media/cc-sticker/pose_33_loop_animated.png",
       "静止画": "media/cc-sticker/pose_33_claude_question_1024.png",
@@ -1561,14 +1573,14 @@
         [
           "pose_33_loop_prores4444.mov",
           "1eiJSRyQFUUaclPoAnrwCiqqSYsvTf4rn",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p01",
-      "名前": "P01｜机でメモ＋スマホ通話",
-      "組": "AI社員・日常ワーク・作業自動化",
+      "名前": "机でメモ＋スマホ通話",
+      "組": "AI社員・日常ワーク・自動化",
       "ファイル": "pose_01_loop_animated.png",
       "src": "media/cc-sticker/pose_01_loop_animated.png",
       "静止画": "media/cc-sticker/pose_01_claude_desk_phone_1024.png",
@@ -1599,14 +1611,14 @@
         [
           "pose_01_loop_prores4444.mov",
           "1lepQXmC6As58uVBvfF3jVu7_x0nXtZ8v",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p03",
-      "名前": "P03｜虫眼鏡＋チェック表検品",
-      "組": "AI社員・日常ワーク・作業自動化",
+      "名前": "虫眼鏡＋チェック表検品",
+      "組": "AI社員・日常ワーク・自動化",
       "ファイル": "pose_03_loop_animated.png",
       "src": "media/cc-sticker/pose_03_loop_animated.png",
       "静止画": "media/cc-sticker/pose_03_claude_inspect_1024.png",
@@ -1637,14 +1649,14 @@
         [
           "pose_03_loop_prores4444.mov",
           "1YzW1bLPpuoVvFPG0h23P0fULF-6ZPant",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p04",
-      "名前": "P04｜ゲームパッド両手持ち＋集中線",
-      "組": "AI社員・日常ワーク・作業自動化",
+      "名前": "ゲームパッド両手持ち＋集中線",
+      "組": "AI社員・日常ワーク・自動化",
       "ファイル": "pose_04_loop_animated.png",
       "src": "media/cc-sticker/pose_04_loop_animated.png",
       "静止画": "media/cc-sticker/pose_04_claude_gamepad_1024.png",
@@ -1675,14 +1687,14 @@
         [
           "pose_04_loop_prores4444.mov",
           "1ntWp3BWfn6UCQQoOl3CCUgTOl5CYYaZV",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p06",
-      "名前": "P06｜監督（ベレー帽＋カチンコ＋メガホン）",
-      "組": "AI社員・日常ワーク・作業自動化",
+      "名前": "監督（ベレー帽＋カチンコ＋メガホン）",
+      "組": "AI社員・日常ワーク・自動化",
       "ファイル": "pose_06_loop_animated.png",
       "src": "media/cc-sticker/pose_06_loop_animated.png",
       "静止画": "media/cc-sticker/pose_06_claude_director_1024.png",
@@ -1713,14 +1725,14 @@
         [
           "pose_06_loop_prores4444.mov",
           "1Y8DxDWNwGeRX5yzyuySyPhMW-jiCbEHh",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p13",
-      "名前": "P13｜PCタイピング自動稼働Claude",
-      "組": "AI社員・日常ワーク・作業自動化",
+      "名前": "PCタイピング自動稼働",
+      "組": "AI社員・日常ワーク・自動化",
       "ファイル": "pose_13_loop_animated.png",
       "src": "media/cc-sticker/pose_13_loop_animated.png",
       "静止画": "media/cc-sticker/pose_13_claude_pc_typing_1024.png",
@@ -1751,14 +1763,14 @@
         [
           "pose_13_loop_prores4444.mov",
           "1r8KRLDRqnKCbiNk1u0HAyPsog_qVRJ0U",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p14",
-      "名前": "P14｜解説・指し棒プレゼンClaude",
-      "組": "AI社員・日常ワーク・作業自動化",
+      "名前": "解説・指し棒プレゼン",
+      "組": "AI社員・日常ワーク・自動化",
       "ファイル": "pose_14_loop_animated.png",
       "src": "media/cc-sticker/pose_14_loop_animated.png",
       "静止画": "media/cc-sticker/pose_14_claude_presenter_1024.png",
@@ -1789,14 +1801,14 @@
         [
           "pose_14_loop_prores4444.mov",
           "1zP_-cP7ZxIfx2ICFbF36Vd-j9l6tJDjk",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p22",
-      "名前": "P22｜公開ボタンポチッ・1タップ完了Claude",
-      "組": "AI社員・日常ワーク・作業自動化",
+      "名前": "公開ボタンポチッ・1タップ完了",
+      "組": "AI社員・日常ワーク・自動化",
       "ファイル": "pose_22_loop_animated.png",
       "src": "media/cc-sticker/pose_22_loop_animated.png",
       "静止画": "media/cc-sticker/pose_22_claude_push_button_1024.png",
@@ -1827,14 +1839,14 @@
         [
           "pose_22_loop_prores4444.mov",
           "1rAjzCu90TFokmovecsdFsYYzY0LN-w0R",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p25",
-      "名前": "P25｜鬼上司社員（怒り眉＋鬼ツノ＋赤ネクタイ＋赤ペン＋怒りマーク）Claude",
-      "組": "AI社員・日常ワーク・作業自動化",
+      "名前": "鬼上司社員（怒り眉＋鬼ツノ＋赤ネクタイ＋赤ペン＋怒りマーク）",
+      "組": "AI社員・日常ワーク・自動化",
       "ファイル": "pose_25_loop_animated.png",
       "src": "media/cc-sticker/pose_25_loop_animated.png",
       "静止画": "media/cc-sticker/pose_25_claude_oni_boss_1024.png",
@@ -1865,14 +1877,14 @@
         [
           "pose_25_loop_prores4444.mov",
           "1qOA1m0dRu2JsDpAJAwd0N72Rj1AyuK8_",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p26",
-      "名前": "P26｜デザイン・表紙作成社員（ベレー帽＋パレット＋絵筆）Claude",
-      "組": "AI社員・日常ワーク・作業自動化",
+      "名前": "デザイン・表紙作成社員（ベレー帽＋パレット＋絵筆）",
+      "組": "AI社員・日常ワーク・自動化",
       "ファイル": "pose_26_loop_animated.png",
       "src": "media/cc-sticker/pose_26_loop_animated.png",
       "静止画": "media/cc-sticker/pose_26_claude_designer_1024.png",
@@ -1903,14 +1915,14 @@
         [
           "pose_26_loop_prores4444.mov",
           "15GTRE7eAtjc7EBaVaPsaP0GNgC7hrkW-",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p31",
-      "名前": "P31｜おしゃべり・吹き出し（チャット吹き出し＋3点ドット）Claude",
-      "組": "AI社員・日常ワーク・作業自動化",
+      "名前": "おしゃべり・吹き出し（チャット吹き出し＋3点ドット）",
+      "組": "AI社員・日常ワーク・自動化",
       "ファイル": "pose_31_loop_animated.png",
       "src": "media/cc-sticker/pose_31_loop_animated.png",
       "静止画": "media/cc-sticker/pose_31_claude_chat_bubble_1024.png",
@@ -1941,14 +1953,14 @@
         [
           "pose_31_loop_prores4444.mov",
           "1zAoFG5DsFb-eYkxS_PfxHvYBpmpdvQwr",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p35",
-      "名前": "P35｜「ヒソヒソ・内緒／黄金の鍵」秘密の裏ワザ Claude",
-      "組": "AI社員・日常ワーク・作業自動化",
+      "名前": "「ヒソヒソ・内緒／黄金の鍵」秘密の裏ワザ",
+      "組": "AI社員・日常ワーク・自動化",
       "ファイル": "pose_35_loop_animated.png",
       "src": "media/cc-sticker/pose_35_loop_animated.png",
       "静止画": "media/cc-sticker/pose_35_claude_secret_key_1024.png",
@@ -1979,14 +1991,14 @@
         [
           "pose_35_loop_prores4444.mov",
           "19WyqSrx5fkS384NOUlkkml_igQ1HLJch",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p36",
-      "名前": "P36｜「手作業ポイッ」ゴミ箱へ断捨離 Claude",
-      "組": "AI社員・日常ワーク・作業自動化",
+      "名前": "「手作業ポイッ」ゴミ箱へ断捨離",
+      "組": "AI社員・日常ワーク・自動化",
       "ファイル": "pose_36_loop_animated.png",
       "src": "media/cc-sticker/pose_36_loop_animated.png",
       "静止画": "media/cc-sticker/pose_36_claude_trash_toss_1024.png",
@@ -2017,14 +2029,14 @@
         [
           "pose_36_loop_prores4444.mov",
           "13-Z9dIFUOOM87qMc8j1MDN7elwuAJi4H",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p37",
-      "名前": "P37｜プロンプト／指示書をスッと渡す Claude",
-      "組": "AI社員・日常ワーク・作業自動化",
+      "名前": "プロンプト／指示書をスッと渡す",
+      "組": "AI社員・日常ワーク・自動化",
       "ファイル": "pose_37_loop_animated.png",
       "src": "media/cc-sticker/pose_37_loop_animated.png",
       "静止画": "media/cc-sticker/pose_37_claude_prompt_handoff_1024.png",
@@ -2055,14 +2067,14 @@
         [
           "pose_37_loop_prores4444.mov",
           "1-j5etIHnFXMb6Adoof6mVtiBT8GLadbR",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p02",
-      "名前": "P02｜布団＋ナイトキャップ睡眠（zZ）",
-      "組": "時短・収益・理想の成果（After）",
+      "名前": "布団＋ナイトキャップ睡眠（zZ）",
+      "組": "時短・収益・成果",
       "ファイル": "pose_02_loop_animated.png",
       "src": "media/cc-sticker/pose_02_loop_animated.png",
       "静止画": "media/cc-sticker/pose_02_claude_futon_sleep_1024.png",
@@ -2093,14 +2105,14 @@
         [
           "pose_02_loop_prores4444.mov",
           "1AraOJy_U34LNOMvts32TTpNIh8mZ1fKR",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p05",
-      "名前": "P05｜動画カード扇持ち（7色量産訴求）",
-      "組": "時短・収益・理想の成果（After）",
+      "名前": "動画カード扇持ち（7色カード）",
+      "組": "時短・収益・成果",
       "ファイル": "pose_05_loop_animated.png",
       "src": "media/cc-sticker/pose_05_loop_animated.png",
       "静止画": "media/cc-sticker/pose_05_claude_video_cards_1024.png",
@@ -2131,14 +2143,14 @@
         [
           "pose_05_loop_prores4444.mov",
           "1Y2NrfPB9mbTotMXmQNO1TuRcXb6GWfsB",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p09",
-      "名前": "P09｜神様／天使Claude",
-      "組": "時短・収益・理想の成果（After）",
+      "名前": "神様／天使",
+      "組": "時短・収益・成果",
       "ファイル": "pose_09_loop_animated.png",
       "src": "media/cc-sticker/pose_09_loop_animated.png",
       "静止画": "media/cc-sticker/pose_09_claude_god_angel_1024.png",
@@ -2169,14 +2181,14 @@
         [
           "pose_09_loop_prores4444.mov",
           "12YQk637iGDcHfYe-kI3Kpf_HJfO3PqIh",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p15",
-      "名前": "P15｜お金／0円コスパ訴求Claude",
-      "組": "時短・収益・理想の成果（After）",
+      "名前": "お金／0円コスパ訴求",
+      "組": "時短・収益・成果",
       "ファイル": "pose_15_loop_animated.png",
       "src": "media/cc-sticker/pose_15_loop_animated.png",
       "静止画": "media/cc-sticker/pose_15_claude_money_coins_1024.png",
@@ -2207,14 +2219,14 @@
         [
           "pose_15_loop_prores4444.mov",
           "1ITmEB3NxCPXyHBxCC19VMDVJSNOCePmj",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p16",
-      "名前": "P16｜万歳・ガッツポーズClaude",
-      "組": "時短・収益・理想の成果（After）",
+      "名前": "万歳・ガッツポーズ",
+      "組": "時短・収益・成果",
       "ファイル": "pose_16_loop_animated.png",
       "src": "media/cc-sticker/pose_16_loop_animated.png",
       "静止画": "media/cc-sticker/pose_16_claude_banzai_cheers_1024.png",
@@ -2245,14 +2257,14 @@
         [
           "pose_16_loop_prores4444.mov",
           "1Q3QSjrcEyKsVYC1erAK9oqgJsxU0X-8L",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p19",
-      "名前": "P19｜ストップウォッチ時短Claude",
-      "組": "時短・収益・理想の成果（After）",
+      "名前": "ストップウォッチ時短",
+      "組": "時短・収益・成果",
       "ファイル": "pose_19_loop_animated.png",
       "src": "media/cc-sticker/pose_19_loop_animated.png",
       "静止画": "media/cc-sticker/pose_19_claude_stopwatch_1024.png",
@@ -2283,14 +2295,14 @@
         [
           "pose_19_loop_prores4444.mov",
           "1jjn_oGpPd-J8pcOjIqRxeA2pRTgI3DCk",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p24",
-      "名前": "P24｜通知爆鳴りスマホClaude",
-      "組": "時短・収益・理想の成果（After）",
+      "名前": "通知爆鳴りスマホ",
+      "組": "時短・収益・成果",
       "ファイル": "pose_24_loop_animated.png",
       "src": "media/cc-sticker/pose_24_loop_animated.png",
       "静止画": "media/cc-sticker/pose_24_claude_notif_phone_1024.png",
@@ -2321,14 +2333,14 @@
         [
           "pose_24_loop_prores4444.mov",
           "1iiIwKTYcUlJcr1cBPyU5zWJv9_VUbEuf",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p28",
-      "名前": "P28｜圧倒的1位（王冠＋1位トロフィー）Claude",
-      "組": "時短・収益・理想の成果（After）",
+      "名前": "圧倒的1位（王冠＋1位トロフィー）",
+      "組": "時短・収益・成果",
       "ファイル": "pose_28_loop_animated.png",
       "src": "media/cc-sticker/pose_28_loop_animated.png",
       "静止画": "media/cc-sticker/pose_28_claude_no1_crown_1024.png",
@@ -2359,14 +2371,14 @@
         [
           "pose_28_loop_prores4444.mov",
           "1qnxuD98KaCBVdmzvqL2y1qCemMVBKNeV",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p32",
-      "名前": "P32｜右肩上がりグラフ・自動改善（上昇チャート＋回転歯車）Claude",
-      "組": "時短・収益・理想の成果（After）",
+      "名前": "右肩上がりグラフ・自動改善（上昇チャート＋回転歯車）",
+      "組": "時短・収益・成果",
       "ファイル": "pose_32_loop_animated.png",
       "src": "media/cc-sticker/pose_32_loop_animated.png",
       "静止画": "media/cc-sticker/pose_32_claude_growth_chart_1024.png",
@@ -2397,14 +2409,14 @@
         [
           "pose_32_loop_prores4444.mov",
           "1a05YZ1rjaq1Fff2zAyQeY_x1agGCydLt",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p38",
-      "名前": "P38｜カフェで優雅にコーヒー（自由時間After・音符♪）Claude",
-      "組": "時短・収益・理想の成果（After）",
+      "名前": "カフェで優雅にコーヒー（自由時間・音符♪）",
+      "組": "時短・収益・成果",
       "ファイル": "pose_38_loop_animated.png",
       "src": "media/cc-sticker/pose_38_loop_animated.png",
       "静止画": "media/cc-sticker/pose_38_claude_cafe_chill_1024.png",
@@ -2435,14 +2447,14 @@
         [
           "pose_38_loop_prores4444.mov",
           "1qg33S9pq9rbFlKx6SbB6cn1UZDGYsqcW",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p39",
-      "名前": "P39｜ロケット爆速・一気に加速（3層独立モーション）Claude",
-      "組": "時短・収益・理想の成果（After）",
+      "名前": "ロケット爆速・一気に加速",
+      "組": "時短・収益・成果",
       "ファイル": "pose_39_loop_animated.png",
       "src": "media/cc-sticker/pose_39_loop_animated.png",
       "静止画": "media/cc-sticker/pose_39_claude_rocket_boost_1024.png",
@@ -2473,14 +2485,14 @@
         [
           "pose_39_loop_prores4444.mov",
           "1kEmoZgMbKnlC_9fhTHqT9aqfF6o1lxqR",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p23",
-      "名前": "P23｜DMお届け・特典ギフト封筒Claude",
-      "組": "保存・DM特典・購入誘導（結び・CTA）",
+      "名前": "DMお届け・特典ギフト封筒",
+      "組": "保存・DM特典・案内",
       "ファイル": "pose_23_loop_animated.png",
       "src": "media/cc-sticker/pose_23_loop_animated.png",
       "静止画": "media/cc-sticker/pose_23_claude_dm_gift_1024.png",
@@ -2511,14 +2523,14 @@
         [
           "pose_23_loop_prores4444.mov",
           "1-5dURvxlujtR7_CHoFN8pN1GqxamhLCs",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p30",
-      "名前": "P30｜お買い物・ダンボール箱（Amazon 0円note連携・配送箱）Claude",
-      "組": "保存・DM特典・購入誘導（結び・CTA）",
+      "名前": "お買い物・ダンボール箱（配送箱）",
+      "組": "保存・DM特典・案内",
       "ファイル": "pose_30_loop_animated.png",
       "src": "media/cc-sticker/pose_30_loop_animated.png",
       "静止画": "media/cc-sticker/pose_30_claude_amazon_box_1024.png",
@@ -2549,14 +2561,14 @@
         [
           "pose_30_loop_prores4444.mov",
           "1KJ9XdZuORGyJ2iH4an13mlZ62gl7kSjc",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p34",
-      "名前": "P34｜「保存してね」ブックマークリボン Claude",
-      "組": "保存・DM特典・購入誘導（結び・CTA）",
+      "名前": "「保存してね」ブックマークリボン",
+      "組": "保存・DM特典・案内",
       "ファイル": "pose_34_loop_animated.png",
       "src": "media/cc-sticker/pose_34_loop_animated.png",
       "静止画": "media/cc-sticker/pose_34_claude_bookmark_save_1024.png",
@@ -2587,14 +2599,14 @@
         [
           "pose_34_loop_prores4444.mov",
           "1cQq63PXlVyhd9knlpwuydaV2C6bE5pYq",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p07",
-      "名前": "P07｜Claude × ChatGPT白 手つなぎ連携",
-      "組": "相棒AI（ChatGPT・Codex）・ペア・チーム集合",
+      "名前": "Claude × ChatGPT 手つなぎ連携",
+      "組": "相棒AI（ChatGPT・Codex）・チーム集合",
       "ファイル": "pose_07_loop_animated.png",
       "src": "media/cc-sticker/pose_07_loop_animated.png",
       "静止画": "media/cc-sticker/pose_07_claude_chatgpt_link_1440x960.png",
@@ -2625,14 +2637,14 @@
         [
           "pose_07_loop_prores4444.mov",
           "13YHAVAxXonpwBxFWJsaJx2vUuMvbNGZT",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p08",
-      "名前": "P08｜Claude × Codex青 共同検品",
-      "組": "相棒AI（ChatGPT・Codex）・ペア・チーム集合",
+      "名前": "Claude × Codex 共同検品",
+      "組": "相棒AI（ChatGPT・Codex）・チーム集合",
       "ファイル": "pose_08_loop_animated.png",
       "src": "media/cc-sticker/pose_08_loop_animated.png",
       "静止画": "media/cc-sticker/pose_08_claude_codex_inspect_1440x960.png",
@@ -2663,14 +2675,14 @@
         [
           "pose_08_loop_prores4444.mov",
           "1ORG0rrSwYJ7EVlD9mMgffyC_pVPHZP2j",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p10",
-      "名前": "P10｜戦国武将Claude × 西洋騎士ChatGPT白",
-      "組": "相棒AI（ChatGPT・Codex）・ペア・チーム集合",
+      "名前": "戦国武将Claude × 西洋騎士ChatGPT",
+      "組": "相棒AI（ChatGPT・Codex）・チーム集合",
       "ファイル": "pose_10_loop_animated.png",
       "src": "media/cc-sticker/pose_10_loop_animated.png",
       "静止画": "media/cc-sticker/pose_10_claude_samurai_vs_chatgpt_knight_1440x960.png",
@@ -2701,14 +2713,14 @@
         [
           "pose_10_loop_prores4444.mov",
           "11-Khir6RAEypyJybmv3f-iUJGE4k56B4",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p11",
-      "名前": "P11｜剣＆盾ChatGPT白 単体バトル",
-      "組": "相棒AI（ChatGPT・Codex）・ペア・チーム集合",
+      "名前": "剣＆盾ChatGPT 単体バトル",
+      "組": "相棒AI（ChatGPT・Codex）・チーム集合",
       "ファイル": "pose_11_loop_animated.png",
       "src": "media/cc-sticker/pose_11_loop_animated.png",
       "静止画": "media/cc-sticker/pose_11_chatgpt_sword_shield_1024.png",
@@ -2739,14 +2751,14 @@
         [
           "pose_11_loop_prores4444.mov",
           "1C5D4wbnQ1X0Oo0jH6taZSep1j0Ws19o2",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p20",
-      "名前": "P20｜Claude×ChatGPT白×Codex青 3体集合",
-      "組": "相棒AI（ChatGPT・Codex）・ペア・チーム集合",
+      "名前": "Claude×ChatGPT×Codex 3体集合",
+      "組": "相棒AI（ChatGPT・Codex）・チーム集合",
       "ファイル": "pose_20_loop_animated.png",
       "src": "media/cc-sticker/pose_20_loop_animated.png",
       "静止画": "media/cc-sticker/pose_20_ai_trio_team_1440x960.png",
@@ -2777,14 +2789,14 @@
         [
           "pose_20_loop_prores4444.mov",
           "1SqXQLXj69j14gKL6XrzZkbfZR3N-v469",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p40",
-      "名前": "P40｜AI社員ミニ軍団（影分身・5体チーム）",
-      "組": "相棒AI（ChatGPT・Codex）・ペア・チーム集合",
+      "名前": "AI社員ミニ軍団（影分身・5体チーム）",
+      "組": "相棒AI（ChatGPT・Codex）・チーム集合",
       "ファイル": "pose_40_loop_animated.png",
       "src": "media/cc-sticker/pose_40_loop_animated.png",
       "静止画": "media/cc-sticker/pose_40_claude_ai_army_1440x960.png",
@@ -2815,14 +2827,14 @@
         [
           "pose_40_loop_prores4444.mov",
           "1uCflqRY4wW9yDYxKrRP1wds11pCNu8Ee",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p41",
-      "名前": "P41｜ChatGPT白：汗・困り顔／限界リアクション（単体）",
-      "組": "相棒AI（ChatGPT・Codex）・ペア・チーム集合",
+      "名前": "ChatGPT：汗・困り顔／限界リアクション（単体）",
+      "組": "相棒AI（ChatGPT・Codex）・チーム集合",
       "ファイル": "pose_41_loop_animated.png",
       "src": "media/cc-sticker/pose_41_loop_animated.png",
       "静止画": "media/cc-sticker/pose_41_chatgpt_sweat_limit_1024.png",
@@ -2853,14 +2865,14 @@
         [
           "pose_41_loop_prores4444.mov",
           "1deKSuj58-Pof6LqUrX_kG7vBucO0a2fu",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p42",
-      "名前": "P42｜Codex青：裏方エンジニア・高速コーディング（単体）",
-      "組": "相棒AI（ChatGPT・Codex）・ペア・チーム集合",
+      "名前": "Codex：裏方エンジニア・高速コーディング（単体）",
+      "組": "相棒AI（ChatGPT・Codex）・チーム集合",
       "ファイル": "pose_42_loop_animated.png",
       "src": "media/cc-sticker/pose_42_loop_animated.png",
       "静止画": "media/cc-sticker/pose_42_codex_fast_coding_1024.png",
@@ -2891,14 +2903,14 @@
         [
           "pose_42_loop_prores4444.mov",
           "1vTl4m2TXXePEJku-xDrr1Jf99i-gzIT8",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     },
     {
       "id": "sticker_claude_p43",
-      "名前": "P43｜Claude × ChatGPT白 × Codex青：バトンリレー分業ワークフロー（v2）",
-      "組": "相棒AI（ChatGPT・Codex）・ペア・チーム集合",
+      "名前": "Claude × ChatGPT × Codex：バトンリレー分業ワークフロー",
+      "組": "相棒AI（ChatGPT・Codex）・チーム集合",
       "ファイル": "pose_43_loop_animated.png",
       "src": "media/cc-sticker/pose_43_loop_animated.png",
       "静止画": "media/cc-sticker/pose_43_ai_trio_relay_1440x960.png",
@@ -2929,7 +2941,7 @@
         [
           "pose_43_loop_prores4444.mov",
           "1x_5iwCTIkk-nfRfzo6mHvXH8PfN7xgtx",
-          "透過ProRes 4444 MOV"
+          "透過動画(MOV)"
         ]
       ]
     }
@@ -3778,147 +3790,5 @@
       ]
     }
   ],
-  "Claude Codeキャラの要望素材": [
-    {
-      "id": "qc20261120-01",
-      "依頼": "しかめっ面から怒って叫ぶ",
-      "出どころ": "Chatwork 受付c20261120-09（段階2・codex exec）",
-      "届いた日": "2026-11-20 14:47",
-      "素材": [
-        {
-          "名前": "しかめっ面から怒って叫ぶ",
-          "種類": "Claude Codeキャラ",
-          "ファイル": "しかめっ面から怒って叫ぶ.gif",
-          "src": "media/cc-v4/37.gif",
-          "状態": "要望",
-          "メモ": "しかめっ面から口を大きく開けて怒って叫び、元の表情に戻る。 現行配布版はp01原寸基準の160×160px。",
-          "dl": [
-            [
-              "しかめっ面から怒って叫ぶ.gif",
-              "1OzGurciJ9e1yF6P0M0qansLz4t_0arb2",
-              "本体"
-            ],
-            [
-              "01.png",
-              "16MSlA-ATON4zZIar5iqB3YTVTkTw95Y3",
-              "コマ"
-            ],
-            [
-              "02.png",
-              "1aPoAqsUcGGGX7j-RAEARI4LhxcezFwE_",
-              "コマ"
-            ],
-            [
-              "03.png",
-              "1XhTbCvkKBAVD6BHdIK0Kz-ZFa2eBIIXa",
-              "コマ"
-            ],
-            [
-              "04.png",
-              "1am1STQco8jFQu6Ifb9JtdOhQNFaQ3xwD",
-              "コマ"
-            ],
-            [
-              "05.png",
-              "1PSJNyfT2tFltLGJFxecRy3SKaAwGXFX_",
-              "コマ"
-            ],
-            [
-              "06.png",
-              "1klUHM8PMEMlqIktvPpNzTxkwA7NaGJsj",
-              "コマ"
-            ],
-            [
-              "07.png",
-              "1rYfdKYCIBYoRg5R2PG5humw2GjGmgyc6",
-              "コマ"
-            ],
-            [
-              "08.png",
-              "1ewqXgD8ZoBH-fmimTi5Ri9CuL1zsE07U",
-              "コマ"
-            ],
-            [
-              "09.png",
-              "1xbOOS2ejJXZRchIQDdXT2XKyIs02Qn43",
-              "コマ"
-            ],
-            [
-              "10.png",
-              "1eUSruijdQarllBOA4u8u3cJ0CCEmRtnz",
-              "コマ"
-            ],
-            [
-              "11.png",
-              "1fwe2G51L8PG7cF9c7XtqGzBM6qd4OQZH",
-              "コマ"
-            ],
-            [
-              "12.png",
-              "1z_YPKmXSOGxcK_0Iyd7Ye68oXiGVD3br",
-              "コマ"
-            ]
-          ]
-        }
-      ]
-    }
-  ],
-  "背景動画生成パック": [
-    {
-      "id": "athle-stage1",
-      "名前": "マイクラアスレ 第1弾「苔と滝の渓谷」リファレンス7枚＆動画生成パック",
-      "説明": "縦9:16（941×1672）・本人OK確定キーフレーム7枚と、Seedance 2.5（開始・終了フレーム指定／10秒／720p／無音）用プロンプトです。",
-      "画像": [
-        {
-          "名前": "00秒｜茶色い高原のスタート",
-          "ファイル": "00秒_茶色い高原のスタート.png",
-          "src": "media/athle-stage1/k00.png"
-        },
-        {
-          "名前": "10秒｜苔の段丘の上",
-          "ファイル": "10秒_苔の段丘の上.png",
-          "src": "media/athle-stage1/k10.png"
-        },
-        {
-          "名前": "20秒｜支流の飛び石",
-          "ファイル": "20秒_支流の飛び石.png",
-          "src": "media/athle-stage1/k20.png"
-        },
-        {
-          "名前": "30秒｜根の張った土手",
-          "ファイル": "30秒_根の張った土手.png",
-          "src": "media/athle-stage1/k30.png"
-        },
-        {
-          "名前": "40秒｜滝つぼの縁",
-          "ファイル": "40秒_滝つぼの縁.png",
-          "src": "media/athle-stage1/k40.png"
-        },
-        {
-          "名前": "50秒｜下流へ抜ける水路",
-          "ファイル": "50秒_下流へ抜ける水路.png",
-          "src": "media/athle-stage1/k50.png"
-        },
-        {
-          "名前": "60秒｜下流の岸から滝を振り返る",
-          "ファイル": "60秒_下流の岸から滝を振り返る.png",
-          "src": "media/athle-stage1/k60.png"
-        }
-      ],
-      "プロンプト": {
-        "対象": "先行テスト1本目（00–10秒）｜@Image 1＝00秒_茶色い高原のスタート.png ／ @Image 2＝10秒_苔の段丘の上.png",
-        "設定": "Seedance 2.5 ／ 開始・終了フレーム指定 ／ 10秒 ／ 縦9:16（720p） ／ 無音",
-        "英語": "First-person vanilla Minecraft parkour gameplay in one continuous 10-second take, transitioning smoothly from @Image 1 to @Image 2. Start on the dry coarse-dirt plateau in @Image 1 and hop down the stepped brown terraces at a natural human player pace. Pause briefly at a ledge, glance slightly left and right to check the next solid block top, then jump cleanly onto the mossy cobblestone below without stepping into empty air. As the player descends the slope, lush green grass, moss, and tall bamboo gradually increase around the path, arriving at the grassy terrace edge beside the bamboo in @Image 2 facing the stepped mossy blocks and blue stream below. Keep the cubic voxel terrain rigid and geometrically fixed with consistent block sizes, crisp vanilla textures, natural first-person landing bob, no teleporting, no melting blocks, no player hands, no HUD or crosshair, no text, silent.",
-        "日本語": "@Image 1 から @Image 2 へ滑らかにつながる、バニラのマイクラ一人称アスレチックの10秒ワンカット映像。@Image 1 の乾いた粗い土の高原からスタートし、人間プレイヤーの自然なテンポで茶色い段差を跳び下りる。途中で縁にわずかに立ち止まり、左右へ軽く視線を振って次の固いブロック上面を確かめてから、何もない空中を踏まずに下の苔むした丸石へ正確に着地する。斜面を下るにつれて鮮やかな草・苔・高い竹が周囲に徐々に増えていき、@Image 2 の竹の脇の草の段丘エッジへ到達し、段になった苔ブロックとその下の青い小川へ向く。立方体のボクセル地形とブロック寸法は厳密に固定し、鮮明なバニラテクスチャと自然な着地ブレを維持する。瞬間移動なし、ブロックの溶解・変形なし、プレイヤーの手・HUD・クロスヘア・文字は完全非表示、無音。",
-        "全区間": [
-          "00–10秒：00秒_茶色い高原のスタート.png → 10秒_苔の段丘の上.png（先行テスト1本目）",
-          "10–20秒：10秒_苔の段丘の上.png → 20秒_支流の飛び石.png（1本目OK後に展開）",
-          "20–30秒：20秒_支流の飛び石.png → 30秒_根の張った土手.png（1本目OK後に展開）",
-          "30–40秒：30秒_根の張った土手.png → 40秒_滝つぼの縁.png（1本目OK後に展開）",
-          "40–50秒：40秒_滝つぼの縁.png → 50秒_下流へ抜ける水路.png（1本目OK後に展開）",
-          "50–60秒：50秒_下流へ抜ける水路.png → 60秒_下流の岸から滝を振り返る.png（1本目OK後に展開）"
-        ]
-      }
-    }
-  ]
+  "Claude Codeキャラの要望素材": []
 }
