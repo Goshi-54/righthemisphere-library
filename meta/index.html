@@ -89,7 +89,7 @@ body.bg-dark .media-box{background:#161920}
 .doc-tabs button[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
 .doc-pre{margin:0;background:var(--stage);border-radius:10px;padding:14px;font-size:12px;line-height:1.65;white-space:pre-wrap;word-break:break-word;max-height:440px;overflow:auto;font-family:ui-monospace,SFMono-Regular,Menlo,"Hiragino Sans",monospace}
 
-.log-list{display:grid;gap:10px}
+.log-sec{margin-top:26px}.log-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px}.log-head h3{font-size:15px}.log-list{display:grid;gap:10px}.log-badge{font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent)}.log-sub{font-size:12px;color:var(--muted);margin-top:5px}
 .log-card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
 .log-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;margin-bottom:4px;font-size:12.5px;color:var(--muted)}
 .log-top strong{color:var(--ink);font-size:14px}
@@ -139,7 +139,7 @@ dialog::backdrop{background:#000a}
   const resolveSrc = s => s || "";
   const isVid = s => /\.(mp4|mov|webm)(\?|$)/i.test(s || "");
   let HUB;
-  try { HUB = await (await window["fetch"]("../data/hub.json?v=20261208c")).json(); }
+  try { HUB = await (await window["fetch"]("../data/hub.json?v=20261208d")).json(); }
   catch (e) { document.getElementById("panel").textContent = "データを読み込めませんでした。"; return; }
   const driveBtn = document.getElementById("drive-root");
   if (HUB.links && HUB.links.drive_meta_root) driveBtn.href = HUB.links.drive_meta_root;
@@ -167,7 +167,6 @@ dialog::backdrop{background:#000a}
   }
 
   const CATS = HUB.categories || [];
-  const LOGS = HUB.worklogs || [];
   const TABS = [
     { id: "home", label: "TOP", render: renderHome },
     ...CATS.map(c => ({
@@ -178,8 +177,7 @@ dialog::backdrop{background:#000a}
       n: c.count || 0,
       cat: c,
       render: () => renderCategory(c)
-    })),
-    { id: "worklog", group: "その他・記録", label: "作業ログ", title: "作業ログ（素材制作・改修履歴）", n: LOGS.length, render: renderWorklogs }
+    }))
   ];
 
   const side = document.getElementById("side"), root = document.documentElement, panel = document.getElementById("panel");
@@ -315,6 +313,12 @@ dialog::backdrop{background:#000a}
     if (c.script_location) {
       const r = $("div"); r.append($("strong", "", "稼働スクリプト・仕様"), $("code", "", c.script_location), makeCopyBtn(c.script_location, "パスを写す")); kv.append(r);
     }
+    if (c.command) {
+      const r = $("div"); r.append($("strong", "", "実行コマンド（AI再現）"), $("code", "", c.command), makeCopyBtn(c.command, "コマンドを写す")); kv.append(r);
+    }
+    if (c.worklog_file) {
+      const r = $("div"); r.append($("strong", "", "カテゴリ作業ログ正本"), $("code", "", c.worklog_file), makeCopyBtn(c.worklog_file, "パスを写す")); kv.append(r);
+    }
     if (c.chatwork) {
       const r = $("div"); r.append($("strong", "", "運用区分"), $("span", "", c.chatwork)); kv.append(r);
     }
@@ -367,6 +371,33 @@ dialog::backdrop{background:#000a}
       renderGallery();
     }
 
+    const catLogs = c.worklogs || [];
+    if (catLogs.length) {
+      const lsec = $("section", "log-sec");
+      const lhead = $("div", "log-head");
+      lhead.append($("h3", "", `このカテゴリの作業ログ（${catLogs.length}件）`));
+      if (HUB.links && HUB.links.worklog_sheet) {
+        const sa = $("a", "ghost-btn", "全体作業ログ台帳シート ↗");
+        sa.href = HUB.links.worklog_sheet; sa.target = "_blank"; sa.rel = "noopener";
+        lhead.append(sa);
+      }
+      lsec.append(lhead);
+      const list = $("div", "log-list");
+      catLogs.forEach(w => {
+        const card = $("article", "log-card");
+        const top = $("div", "log-top");
+        top.append($("strong", "", w.action || ""), $("span", "", `${w.date || ""}｜${w.actor || ""}`));
+        if (w.status) top.append($("span", "log-badge", w.status));
+        card.append(top);
+        if (w.detail) card.append($("div", "log-body", w.detail));
+        if (w.used_refs) card.append($("div", "log-sub", "対象正本：" + w.used_refs));
+        if (w.note) card.append($("div", "log-sub", "注意点・教訓：" + w.note));
+        list.append(card);
+      });
+      lsec.append(list);
+      panel.append(lsec);
+    }
+
     const docs = c.docs || [];
     if (docs.length) {
       const det = $("details", "docs-drawer");
@@ -390,30 +421,6 @@ dialog::backdrop{background:#000a}
       showDoc(0);
       panel.append(det);
     }
-  }
-
-  function renderWorklogs() {
-    panel.append($("p", "lead", "素材制作・リファレンス更新・公開棚整理の作業ログ一覧です。"));
-    if (HUB.links && HUB.links.worklog_sheet) {
-      const bar = $("div", "bar");
-      const a = $("a", "ghost-btn", "作業ログスプレッドシートを開く ↗"); a.href = HUB.links.worklog_sheet; a.target = "_blank"; a.rel = "noopener";
-      bar.append(a); panel.append(bar);
-    }
-    const list = $("div", "log-list");
-    LOGS.slice().reverse().forEach(w => {
-      const card = $("article", "log-card");
-      const top = $("div", "log-top");
-      top.append($("strong", "", `${w["対象キャラ・系統"] || ""}｜${w["作業種別"] || ""}`), $("span", "", `${w["日付"] || ""}（${w["担当AI・作業者"] || ""}）`));
-      const body = $("div", "log-body", w["実施内容（何をどう変えたか）"] || "");
-      card.append(top, body);
-      if (w["困った点・次回への教訓"]) {
-        const note = $("div", "log-body", "メモ：" + w["困った点・次回への教訓"]);
-        note.style.color = "var(--muted)"; note.style.fontSize = "12px"; note.style.marginTop = "6px";
-        card.append(note);
-      }
-      list.append(card);
-    });
-    panel.append(list);
   }
 
   const dlg = document.getElementById("dlg");
