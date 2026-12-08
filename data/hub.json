@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08 16:08:22",
-  "total_refs": 406,
+  "generated_at": "2026-12-08 17:06:18",
+  "total_refs": 562,
   "links": {
     "public_top": "../",
     "public_depure": "../depure/",
@@ -469,7 +469,8 @@
           "note": "長尺の台本本編は容量肥大を防ぐためGIFではなく編集用透過動画（通し＋行別分割）で納品する。",
           "status": "検収完了"
         }
-      ]
+      ],
+      "folder": "depure"
     },
     {
       "id": "minichara_body",
@@ -912,7 +913,451 @@
           "note": "36フレーム自動補間モーフィングや過剰な足元0px接地固定は動きが硬直するため禁止し、5〜6コマの自然なキーフレーム構成を基本とする。",
           "status": "完了"
         }
-      ]
+      ],
+      "folder": "depure"
+    },
+    {
+      "id": "minichara_duet",
+      "folder": "depure",
+      "group": "ミニキャラ",
+      "label": "掛け合い",
+      "title": "ミニキャラ｜掛け合い（でぷれさん × AIキャラ）",
+      "summary": "でぷれさんミニキャラとClaude Code等のAIキャラがやり取りする掛け合いアニメ（でぷれさん棚 16本）の参照基準と制作ルールです。",
+      "drive_meta": "https://drive.google.com/drive/folders/19klI0cUA3EIHWHtPmGTLO4amMd9M4Uoe",
+      "shelf_url": "../depure/#duet",
+      "shelf_label": "でぷれさん棚（掛け合い 16本）を見る",
+      "chatwork": "でぷれさん棚（#duet）に全16本（ループGIF・ワンショットGIF・コマPNG）を公開中／新規制作時はv5全身正本＋AIキャラ正本を併用",
+      "ref_location": "systems/library/chatwork/基準/掛け合い.md（および でぷれさん_ミニキャラ/01_確定リファレンス）",
+      "script_location": "systems/library/chatwork/基準/掛け合い.md",
+      "command": "",
+      "worklog_file": "systems/library/メタ環境/でぷれさん_ミニキャラ/00_作業ログ_ミニキャラ掛け合い.md",
+      "steps": [
+        "でぷれさん側は必ずミニキャラv5確定リファレンス（YT-B01〜B08 / DF-B01〜B08・PT-01ハーフリム眼鏡・PT-04バルーンパンツ・HB-01/02手元比率）を参照する。",
+        "相手役のAIキャラ側は共通素材の『Claude Codeキャラ（2Dドット）』または『Claude Codeステッカー（白フチダイカット）』の確定正本を参照し、視線と受け渡し動作が噛み合うコマ構成にする。"
+      ],
+      "rules": [
+        "コマ途中ででぷれさんの眼鏡が外れたり、noteアイコンが縦長に歪んだり、立ち位置がコマ間でズレたりしないよう原寸重ね合わせで検品する。",
+        "アプリアイコンに手足を生やした旧キャラクター表現は使用禁止（公式アイコン67点または確定AIキャラ正本のみを使用）。"
+      ],
+      "groups": [
+        {
+          "name": "公開中の掛け合いアニメーション（全16本）",
+          "items": [
+            {
+              "label": "D03_PCの前でファイルを渡す",
+              "file": "D03_PCの前でファイルを渡す.gif",
+              "src": "../depure/media/d/d03_01.avif",
+              "frames": [
+                {
+                  "src": "../depure/media/d/d03_01.avif",
+                  "ms": 360
+                },
+                {
+                  "src": "../depure/media/d/d03_02.avif",
+                  "ms": 360
+                },
+                {
+                  "src": "../depure/media/d/d03_03.avif",
+                  "ms": 440
+                },
+                {
+                  "src": "../depure/media/d/d03_04.avif",
+                  "ms": 650
+                }
+              ]
+            },
+            {
+              "label": "D04_原稿を返す → Claude Codeが気づいて直す",
+              "file": "D04_原稿を返す → Claude Codeが気づいて直す.gif",
+              "src": "../depure/media/d/d04_01.avif",
+              "frames": [
+                {
+                  "src": "../depure/media/d/d04_01.avif",
+                  "ms": 350
+                },
+                {
+                  "src": "../depure/media/d/d04_02.avif",
+                  "ms": 350
+                },
+                {
+                  "src": "../depure/media/d/d04_03.avif",
+                  "ms": 360
+                },
+                {
+                  "src": "../depure/media/d/d04_04.avif",
+                  "ms": 710
+                }
+              ]
+            },
+            {
+              "label": "D07_Claude Codeが質問し、でぷれさんが答える",
+              "file": "D07_Claude Codeが質問し、でぷれさんが答える.gif",
+              "src": "../depure/media/d/d07_01.avif",
+              "frames": [
+                {
+                  "src": "../depure/media/d/d07_01.avif",
+                  "ms": 420
+                },
+                {
+                  "src": "../depure/media/d/d07_02.avif",
+                  "ms": 390
+                },
+                {
+                  "src": "../depure/media/d/d07_03.avif",
+                  "ms": 430
+                },
+                {
+                  "src": "../depure/media/d/d07_04.avif",
+                  "ms": 640
+                }
+              ]
+            },
+            {
+              "label": "D08_長い原稿を受け取って驚く",
+              "file": "D08_長い原稿を受け取って驚く.gif",
+              "src": "../depure/media/d/d08_01.avif",
+              "frames": [
+                {
+                  "src": "../depure/media/d/d08_01.avif",
+                  "ms": 390
+                },
+                {
+                  "src": "../depure/media/d/d08_02.avif",
+                  "ms": 390
+                },
+                {
+                  "src": "../depure/media/d/d08_03.avif",
+                  "ms": 450
+                },
+                {
+                  "src": "../depure/media/d/d08_04.avif",
+                  "ms": 720
+                }
+              ]
+            },
+            {
+              "label": "D09_ChatGPTに「もう少し短く」と伝える",
+              "file": "D09_ChatGPTに「もう少し短く」と伝える.gif",
+              "src": "../depure/media/d/d09_01.avif",
+              "frames": [
+                {
+                  "src": "../depure/media/d/d09_01.avif",
+                  "ms": 410
+                },
+                {
+                  "src": "../depure/media/d/d09_02.avif",
+                  "ms": 480
+                },
+                {
+                  "src": "../depure/media/d/d09_03.avif",
+                  "ms": 490
+                },
+                {
+                  "src": "../depure/media/d/d09_04.avif",
+                  "ms": 680
+                }
+              ]
+            },
+            {
+              "label": "D10_Codexと指摘箇所を直す",
+              "file": "D10_Codexと指摘箇所を直す.gif",
+              "src": "../depure/media/d/d10_01.avif",
+              "frames": [
+                {
+                  "src": "../depure/media/d/d10_01.avif",
+                  "ms": 420
+                },
+                {
+                  "src": "../depure/media/d/d10_02.avif",
+                  "ms": 470
+                },
+                {
+                  "src": "../depure/media/d/d10_03.avif",
+                  "ms": 460
+                },
+                {
+                  "src": "../depure/media/d/d10_04.avif",
+                  "ms": 680
+                }
+              ]
+            },
+            {
+              "label": "D11_ChatGPTの案をCodexへ渡す",
+              "file": "D11_ChatGPTの案をCodexへ渡す.gif",
+              "src": "../depure/media/d/d11_01.avif",
+              "frames": [
+                {
+                  "src": "../depure/media/d/d11_01.avif",
+                  "ms": 420
+                },
+                {
+                  "src": "../depure/media/d/d11_02.avif",
+                  "ms": 420
+                },
+                {
+                  "src": "../depure/media/d/d11_03.avif",
+                  "ms": 460
+                },
+                {
+                  "src": "../depure/media/d/d11_04.avif",
+                  "ms": 680
+                }
+              ]
+            },
+            {
+              "label": "D12_ChatGPTと話す順番を入れ替える",
+              "file": "D12_ChatGPTと話す順番を入れ替える.gif",
+              "src": "../depure/media/d/d12_01.avif",
+              "frames": [
+                {
+                  "src": "../depure/media/d/d12_01.avif",
+                  "ms": 420
+                },
+                {
+                  "src": "../depure/media/d/d12_02.avif",
+                  "ms": 480
+                },
+                {
+                  "src": "../depure/media/d/d12_03.avif",
+                  "ms": 450
+                },
+                {
+                  "src": "../depure/media/d/d12_04.avif",
+                  "ms": 670
+                }
+              ]
+            },
+            {
+              "label": "D13_作業が終わったCodexとグータッチ",
+              "file": "D13_作業が終わったCodexとグータッチ.gif",
+              "src": "../depure/media/d/d13_01.avif",
+              "frames": [
+                {
+                  "src": "../depure/media/d/d13_01.avif",
+                  "ms": 400
+                },
+                {
+                  "src": "../depure/media/d/d13_02.avif",
+                  "ms": 420
+                },
+                {
+                  "src": "../depure/media/d/d13_03.avif",
+                  "ms": 380
+                },
+                {
+                  "src": "../depure/media/d/d13_04.avif",
+                  "ms": 650
+                }
+              ]
+            },
+            {
+              "label": "D15_Claude CodeのAI社員5人に点呼",
+              "file": "D15_Claude CodeのAI社員5人に点呼.gif",
+              "src": "../depure/media/d/d15_01.avif",
+              "frames": [
+                {
+                  "src": "../depure/media/d/d15_01.avif",
+                  "ms": 430
+                },
+                {
+                  "src": "../depure/media/d/d15_02.avif",
+                  "ms": 470
+                },
+                {
+                  "src": "../depure/media/d/d15_03.avif",
+                  "ms": 450
+                },
+                {
+                  "src": "../depure/media/d/d15_04.avif",
+                  "ms": 670
+                }
+              ]
+            },
+            {
+              "label": "D17_見つけた記事を執筆担当へ渡す",
+              "file": "D17_見つけた記事を執筆担当へ渡す.gif",
+              "src": "../depure/media/d/d17_01.avif",
+              "frames": [
+                {
+                  "src": "../depure/media/d/d17_01.avif",
+                  "ms": 390
+                },
+                {
+                  "src": "../depure/media/d/d17_02.avif",
+                  "ms": 400
+                },
+                {
+                  "src": "../depure/media/d/d17_03.avif",
+                  "ms": 310
+                },
+                {
+                  "src": "../depure/media/d/d17_04.avif",
+                  "ms": 430
+                },
+                {
+                  "src": "../depure/media/d/d17_05.avif",
+                  "ms": 610
+                }
+              ]
+            },
+            {
+              "label": "D18_チェック担当が修正箇所を返す",
+              "file": "D18_チェック担当が修正箇所を返す.gif",
+              "src": "../depure/media/d/d18_01.avif",
+              "frames": [
+                {
+                  "src": "../depure/media/d/d18_01.avif",
+                  "ms": 410
+                },
+                {
+                  "src": "../depure/media/d/d18_02.avif",
+                  "ms": 410
+                },
+                {
+                  "src": "../depure/media/d/d18_03.avif",
+                  "ms": 370
+                },
+                {
+                  "src": "../depure/media/d/d18_04.avif",
+                  "ms": 480
+                },
+                {
+                  "src": "../depure/media/d/d18_05.avif",
+                  "ms": 670
+                }
+              ]
+            },
+            {
+              "label": "D19_制作担当の表紙を出品担当が受け取る",
+              "file": "D19_制作担当の表紙を出品担当が受け取る.gif",
+              "src": "../depure/media/d/d19_01.avif",
+              "frames": [
+                {
+                  "src": "../depure/media/d/d19_01.avif",
+                  "ms": 390
+                },
+                {
+                  "src": "../depure/media/d/d19_02.avif",
+                  "ms": 450
+                },
+                {
+                  "src": "../depure/media/d/d19_03.avif",
+                  "ms": 320
+                },
+                {
+                  "src": "../depure/media/d/d19_04.avif",
+                  "ms": 440
+                },
+                {
+                  "src": "../depure/media/d/d19_05.avif",
+                  "ms": 660
+                }
+              ]
+            },
+            {
+              "label": "D20_5人で作業をつなぎ、下書きを届ける",
+              "file": "D20_5人で作業をつなぎ、下書きを届ける.gif",
+              "src": "../depure/media/d/d20_01.avif",
+              "frames": [
+                {
+                  "src": "../depure/media/d/d20_01.avif",
+                  "ms": 410
+                },
+                {
+                  "src": "../depure/media/d/d20_02.avif",
+                  "ms": 410
+                },
+                {
+                  "src": "../depure/media/d/d20_03.avif",
+                  "ms": 410
+                },
+                {
+                  "src": "../depure/media/d/d20_04.avif",
+                  "ms": 410
+                },
+                {
+                  "src": "../depure/media/d/d20_05.avif",
+                  "ms": 710
+                }
+              ]
+            },
+            {
+              "label": "D21_ChatGPTに回答の出典を聞く",
+              "file": "D21_ChatGPTに回答の出典を聞く.gif",
+              "src": "../depure/media/d/d21_01.avif",
+              "frames": [
+                {
+                  "src": "../depure/media/d/d21_01.avif",
+                  "ms": 410
+                },
+                {
+                  "src": "../depure/media/d/d21_02.avif",
+                  "ms": 450
+                },
+                {
+                  "src": "../depure/media/d/d21_03.avif",
+                  "ms": 450
+                },
+                {
+                  "src": "../depure/media/d/d21_04.avif",
+                  "ms": 670
+                }
+              ]
+            },
+            {
+              "label": "D22_Codexを止めて警告を一緒に見る",
+              "file": "D22_Codexを止めて警告を一緒に見る.gif",
+              "src": "../depure/media/d/d22_01.avif",
+              "frames": [
+                {
+                  "src": "../depure/media/d/d22_01.avif",
+                  "ms": 400
+                },
+                {
+                  "src": "../depure/media/d/d22_02.avif",
+                  "ms": 460
+                },
+                {
+                  "src": "../depure/media/d/d22_03.avif",
+                  "ms": 380
+                },
+                {
+                  "src": "../depure/media/d/d22_04.avif",
+                  "ms": 690
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "docs": [
+        {
+          "title": "基準：掛け合い.md",
+          "file": "掛け合い.md",
+          "content": "# 基準：掛け合い\n\n- 何の資料か：Chatworkで掛け合いの要望が来たとき、Codexに作ってもらう依頼に添える「基準」。段階2（stage2_codex.py）が、作る依頼のたびにこのファイルを作業フォルダへ写して、最初に読ませる。\n- 中身は2つ。上は、ゴーシさんがこれまでに良し悪しを言った言葉の原文。下は、編集者が完成の返信に返した言葉の原文（段階2が自動で足す。新しいものが下）。\n- 上の原文の出所：精査7（2026-11-17）`案件/素材ライブラリ（でぷれさん含め）再出発/成果物/精査6_でぷれさんの人物設定_作り直し/種類ごとの判断軸_材料.md` の「2」「4」から写した。その資料の「3」（軸の並べ方・名前づけ）と【AIの読み】はAIの解釈で未承認なので、入れていない。\n- 基準は、編集者のフィードバックを受けてブラッシュアップしていく（2026-11-19 本人「また、編集者からのフィードバックを受けて基準をブラッシュアップしていく」。方針記録 41cc12971e2781a8811bf921838c5f5e）。\n\n## 作るときの読み方（Codexへ）\n\n- 「NG」に書かれた失敗をくり返さない。「OK」とされた所に、仕上がりをそろえる。\n- 編集者のフィードバックと、ゴーシさんの言葉が食い違うときは、ゴーシさんの言葉を優先し、食い違ったことを返信の最初に書く。\n- 印：本人「…」＝ゴーシさんの原文（「…」は途中を省いた所）／`…`＝ボタンの答え（ラベルだけの承認）／［要確認］＝原文のままで、意味を確かめていない語。\n\n## 確定正本リファレンス（2026-11-25 本人ロック済・最優先参照）\n\n- **確定正本目録（全61枚・LOCKED）**：`systems/library/案件/でぷれさん素材（制作）/正本_20261123/01_ミニキャラ正本/00_確定正本目録_TrackA_ミニキャラ正本v5_全61枚_LOCKED_20261125.md`\n- **でぷれさん側の参照ルール（旧試行物参照禁止）**：\n  - 掛け合いシーンにおける「でぷれさん（ミニキャラ）」は、必ず確定正本v5の `YT-B01〜B08`（または `DF-B01〜B08`）・`PT-01`（ハーフリム眼鏡）・`PT-04`（332準拠丸バルーンパンツ＆白ソックス黒靴）・`HB-01/02`（全身手元比率基準）を参照し、眼鏡外れ・頭身ブレ・コマ間の立ち位置ズレを防ぐこと。\n  - AIキャラ側（Claude / ChatGPT / Codex / note 等）は既存の掛け合い基準・`Claude Codeキャラ.md` を維持する。\n\n## ゴーシさんの言葉（原文）\n\n### 2-A2. 掛け合い（読み2のとき組Aに入る）\n\n出所は ChatGPT 6af1936c（精査2の1が json で確かめた）。\n\n- 本人「NoteアイコンやCloudアイコン、またそのキャラクターやちょっとアイコンに手足とか生えて軽くキャラクター化したものとの掛け合いパターンとかも作って」（2026-11-12 18:21:11）\n- 本人「ちょっと掛け合いっぽくないのもあるので角度とか調整してキャラ同士のコミュニケーションを作ってください！」（2026-11-12 18:37:40）\n- 本人「一緒に画面を見て公開を喜ぶところが、でぷれさんの眼鏡が外れているところがあるので、気をつけてください。そちらの修正と他の動作の追加をお願いします。」（2026-11-12 21:38:44）\n- 本人「…個人的にはnoteのアイコンがちょっと縦長になりつつあるのかなとか、そのあたりがちょっと気になっています。」（2026-11-12 22:00:50）\n- 本人「ところどころキャラクターの位置がコマによってずれるところとかがあるので、そちらを確認してください。」（2026-11-12 23:37:11）\n- 本人「クロードコードのキャラクターは複数出す場合、小物持ったりなどのリファレンスがあったと思うのでそれぞれの個性を出した集団にしてください」（2026-11-13 04:28:01）\n- 本人「ChatGPTとの掛け合いなどの品質が落ちてない？」（2026-11-13 13:35:32）\n\n### 両方に関わる言葉\n\n- 本人「…ただ、強い感情のパターンもないと表現が弱くなる可能性があるため、発散パターンの一つとして強い感情や表現は持っておいてください。…」（2026-11-17 17:04:38、柱のセッション。方針記録 41bc12971e27815dbe7bd97233907d95）\n\n## 編集者からのフィードバック（完成の返信への返信。原文。新しいものが下）\n\n- 2026-11-20 16:00　受付c20261120-14　涼子（投稿ID 2175520269165535232・https://www.chatwork.com/#!rid453253767-2175520269165535232）\n  > でぷれさんの身ぶりは両手でやってほしい\n"
+        }
+      ],
+      "worklogs": [
+        {
+          "date": "2026-12-08",
+          "action": "でぷれさん素材（メタ環境）フォルダへの『掛け合い（全16本）』カテゴリ統合",
+          "actor": "Gemini（映像素材ライブラリ統括）",
+          "used_refs": "でぷれさんミニキャラv5全身基準（YT-B01〜08・PT-01・PT-04・HB-01/02）＋Claude Codeキャラ／ステッカー正本",
+          "detail": "編集者用のでぷれさん素材ライブラリ（#duet 全16本）と同じ階層構成になるよう、メタ環境『でぷれさん素材』内に掛け合いカテゴリを配備し、v5正本参照ルールと手足付き旧アイコン除外基準を明記。",
+          "note": "掛け合い内のミニキャラでぷれさんは旧試行物を参照せず、必ずv5正本（ハーフリム眼鏡・丸バルーンパンツ・手元比率）を参照して眼鏡外れやコマ間の立ち位置ズレを防ぐ。",
+          "status": "反映済"
+        },
+        {
+          "date": "2026-12-07",
+          "action": "手足付き旧アイコン掛け合いの除外整理・現行公開16本確定",
+          "actor": "Gemini（映像素材ライブラリ統括）",
+          "used_refs": "D03〜D20 現行採用16本（ループGIF＋ワンショットGIF＋コマPNG）",
+          "detail": "手足が生えた旧アプリアイコン系の不採用素材を整理し、Claude Codeキャラ・相棒との掛け合い16本を公開正本として確定。",
+          "note": "複数体のClaude Codeキャラを並べる際は、小物を収める都合で本体サイズを縮めず、それぞれの役割小物を手に合わせて個性を出す。",
+          "status": "完了"
+        }
+      ],
+      "count": 16
     },
     {
       "id": "vtuber_lip",
@@ -1133,7 +1578,8 @@
           "note": "単体手元パーツの切り貼り後乗せは廃止し、クリーンな正面表情切替と丸枠小窓で運用する。",
           "status": "承認済"
         }
-      ]
+      ],
+      "folder": "depure"
     },
     {
       "id": "vtuber_pose",
@@ -1454,7 +1900,8 @@
           "note": "ポーズ追加時は複数体が並んだ組シートではなく、必ず01_確定リファレンスの単体透過PNGを直接参照する。",
           "status": "承認済"
         }
-      ]
+      ],
+      "folder": "depure"
     },
     {
       "id": "mc_char",
@@ -2121,7 +2568,8 @@
           "note": "非ボクセル小物の混入や丸みのある関節曲げはNG。note本は小文字『n』の白い本を正本とする。",
           "status": "完了"
         }
-      ]
+      ],
+      "folder": "depure"
     },
     {
       "id": "mc_video",
@@ -2312,7 +2760,8 @@
           "note": "動画生成時はカメラ完全固定5秒とし、納品ファイルは編集干渉を防ぐため完全無音（ミュート）に統一する。",
           "status": "完了"
         }
-      ]
+      ],
+      "folder": "depure"
     },
     {
       "id": "moshimo",
@@ -2604,7 +3053,126 @@
           "note": "ザラつくマイクラ標準テクスチャの流用は避け、キャラとUIモックが映える暖色無地マット質感を基準とする。",
           "status": "完了"
         }
-      ]
+      ],
+      "folder": "depure"
+    },
+    {
+      "id": "yt_rec",
+      "group": "YouTube抽出",
+      "label": "YouTube抽出素材",
+      "title": "YouTube抽出素材",
+      "summary": "でぷれさんの既存YouTube本編映像から切り出し・透過処理した実演素材57件（実演カード47枚・5秒実演動画8本・note公式画面2枚）の代表見本と切り出し遵守ルールです。",
+      "drive_meta": "https://drive.google.com/drive/folders/1vJWjn5UdwyGdzZQrzMw_s8HIdxI8KBb5",
+      "shelf_url": "../depure/#recordings",
+      "shelf_label": "でぷれさん棚（YouTube抽出素材 57件）を見る",
+      "chatwork": "でぷれさん棚（#recordings）に全57件を公開中／台本・収録音声11本はでぷれさん棚（#script）で分離管理",
+      "ref_location": "systems/library/メタ環境/でぷれさん_YouTube収録素材（実体全57件は depure/media/recordings/ 収録）",
+      "script_location": "systems/library/メタ環境/でぷれさん_YouTube収録素材/02_仕様書と制作判断軸.md（および 05_制作レシピと成功実物ログ.md）",
+      "steps": [
+        "新規切り出し時は文字起こしテキストのタイムスタンプだけで判断せず、必ず元動画（.mp4）の前後フレームを直接目視確認してから切り出し範囲を決める。",
+        "UIカード類は角丸・余白・文字欠けがないか確認して透過PNG化し、操作実演クリップは5秒前後の編集用動画＋確認プレビューとして書き出す。"
+      ],
+      "rules": [
+        "AI生成キャラクター素材やイメージ強化UIと混ぜず『YouTube抽出素材』として独立管理する。",
+        "台本テキスト11本・11/25本人収録MOV・AI音声・BGM/SEはでぷれさん棚の『台本（../depure/#script）』で管理し、新規ナレーション音声生成は専用スキル（goshi-narration-voice）を使用する。"
+      ],
+      "groups": [
+        {
+          "name": "YouTube実演カード（透過PNG 47件より代表サンプル）",
+          "items": [
+            {
+              "label": "note売上実績一覧 月80万〜320万（透過PNG）",
+              "file": "V3_0020_note売上実績一覧_月80万〜320万_編集投入OK_透過.png",
+              "src": "../depure/media/recordings/01/V3_0020_note売上実績一覧_月80万〜320万_編集投入OK_透過.png"
+            },
+            {
+              "label": "YouTubeコメント欄反応（透過PNG）",
+              "file": "V3_0028_YouTubeコメント欄反応_編集投入OK_透過.png",
+              "src": "../depure/media/recordings/01/V3_0028_YouTubeコメント欄反応_編集投入OK_透過.png"
+            },
+            {
+              "label": "受講生成果報告メッセージ（透過PNG）",
+              "file": "V3_0145_受講生成果報告メッセージ_編集投入OK_透過.png",
+              "src": "../depure/media/recordings/01/V3_0145_受講生成果報告メッセージ_編集投入OK_透過.png"
+            }
+          ]
+        },
+        {
+          "name": "主要実演クリップ（5秒動画 8件より代表サンプル）",
+          "items": [
+            {
+              "label": "Claude Code 音声入力プロンプト（5秒実演）",
+              "file": "V1_1400_ClaudeCode_音声入力プロンプト_5秒_確認用プレビュー.mp4",
+              "src": "../depure/media/recordings/02/V1_1400_ClaudeCode_音声入力プロンプト_5秒_確認用プレビュー.mp4"
+            },
+            {
+              "label": "Claude Code 選択肢質問UI（5秒実演）",
+              "file": "V1_2140_ClaudeCode_選択肢質問AskUserQuestion_5秒_確認用プレビュー.mp4",
+              "src": "../depure/media/recordings/02/V1_2140_ClaudeCode_選択肢質問AskUserQuestion_5秒_確認用プレビュー.mp4"
+            }
+          ]
+        },
+        {
+          "name": "note公式画面キャプチャ（2件より代表サンプル）",
+          "items": [
+            {
+              "label": "note公式トップ 記事一覧",
+              "file": "01_note公式トップ_記事一覧_編集投入OK.png",
+              "src": "../depure/media/recordings/03/01_note公式トップ_記事一覧_編集投入OK.png"
+            }
+          ]
+        }
+      ],
+      "docs": [
+        {
+          "file": "02_仕様書と制作判断軸.md",
+          "title": "02_仕様書と制作判断軸",
+          "path": "02_仕様書と制作判断軸.md",
+          "content": "# 02_仕様書と制作判断軸 — でぷれさん_YouTube収録素材\n\n- **対象範囲**: でぷれさんYouTube実演動画から切り出し・クリーン化した「編集投入OK」収録素材一式（透過PNGカード 47件・note公式実物 2件・ProRes 4444透過動画 8本）\n- **Chatwork区分**: `収録・切り出し系（自動生成対象外）`\n\n## 1. 制作・検品の判断軸\n\n1. **一次映像の直接確認**: 文字起こし・要約文だけで切り出し位置を決めず、必ず元の `.mp4` 映像とフレーム実物を直接確認してから切り出す。\n2. **編集即投入品質**: 角丸カード化・不要UIクロップ・RGBA透過（PNG）および ProRes 4444 アルファ付き（MOV）で、編集者がそのままタイムラインに載せられる状態で納品する。\n3. **実物再現の厳守**: note公式画面・ツール実演画面はAI生成で捏造せず、実録画・実キャプチャからクリーン化する。\n"
+        },
+        {
+          "file": "03_ブラッシュアップと角度追加手順.md",
+          "title": "03_ブラッシュアップと角度追加手順",
+          "path": "03_ブラッシュアップと角度追加手順.md",
+          "content": "# 03_ブラッシュアップと角度追加手順 — でぷれさん_YouTube収録素材\n\n1. 新規YouTube動画が追加された場合、まず元 `.mp4` をローカルキャッシュへ配置し、タイムコード付きの切り出し指示表を作成する。\n2. `build_clean_edit_assets.sh` / `build_note_and_video_cards.sh` のレシピを流用し、透過PNG（RGBA）と 5秒 ProRes 4444 透過MOV（＋確認用MP4）を生成する。\n3. 一覧ボードHTMLで全件の視認性・文字潰れ・透過マスクを確認後、編集者共有Drive `05_収録素材` へ格納し、ステージングJSONと作業ログを更新する。\n"
+        },
+        {
+          "file": "04_関連資料リンク一覧.md",
+          "title": "04_関連資料リンク一覧",
+          "path": "04_関連資料リンク一覧.md",
+          "content": "# 04_関連資料リンク一覧 — でぷれさん_YouTube収録素材\n\n- **編集者共有Googleドライブ**: `1・クリエイティブ／2・素材ライブラリ／でぷれさん／05_収録素材`（ID: `1zj1U58tQfblO9PWL7IaMSEqQl9t5IGW3`）\n  - `01_透過PNGカード_全47件`（ID: `1ZHFNoMjkrZwI6hUGgHJOT37oc1cjndpo`）\n  - `02_透過動画カード_主要実演8本`（ID: `1poPrx545hvpteJZBVvv4mBl_6NAZmxvx`）\n  - `03_note公式実物素材`（ID: `1ACJUleH_cf80CEazSXBEejA1Dlgq5k4w`）\n- **オーナー専用メタ環境ドライブ**: `2・AI／4.素材ライブラリ_メタ環境／でぷれさん_YouTube収録素材`（ID: `1vJWjn5UdwyGdzZQrzMw_s8HIdxI8KBb5`）\n- **ローカル一次原本・スクリプト**: `05_YouTube切り出しとC制作`\n- **一覧ボード**: `depure-youtube-track-e-all47-ready-20261127.html`\n"
+        },
+        {
+          "file": "05_制作レシピと成功実物ログ.md",
+          "title": "05_制作レシピと成功実物ログ",
+          "path": "05_制作レシピと成功実物ログ.md",
+          "content": "# 05_制作レシピと成功実物ログ — でぷれさん_YouTube収録素材\n\n- **対象系統**: `でぷれさん_YouTube収録素材`（透過PNG 47件＋note公式 2件＋透過MOV 8本）\n- **Chatwork自動生成対応状況**: `収録・切り出し系（自動生成対象外）`\n- **編集者共有Googleドライブ**: `05_収録素材`（ID: `1zj1U58tQfblO9PWL7IaMSEqQl9t5IGW3`）\n- **オーナー専用メタ環境ドライブ**: `でぷれさん_YouTube収録素材`（ID: `1vJWjn5UdwyGdzZQrzMw_s8HIdxI8KBb5`）\n\n## 1. 制作レシピ・システム要件\n\n- **実行環境**: `python` ＋ `imageio_ffmpeg`（FFmpeg 7.1 aarch64）\n- **使用スクリプト**:\n  - `build_clean_edit_assets.sh`\n  - `build_note_and_video_cards.sh`\n  - `capture_note_assets.sh`\n- **出力透過仕様**:\n  - 静止画カード47件：`RGBA` 32-bit 透過PNG（角丸マスク・ドロップシャドウ付き、アルファ実測 `0..255`）\n  - note公式実物2件：編集投入OKクリーンPNG\n  - 実演動画8本：5秒 **ProRes 4444 (`ap4h`, `yuva444p12le`) 透過 `.mov`** ＋ プレビュー用軽量 `.mp4`\n\n## 2. 過去成功実物ログ\n\n- **元セッション `c_e84dc1d44da41d9d` → WK-2026-11-27-11 引き取り格納**\n  - 透過PNG 47件（6カテゴリ）・note公式 2件・透過MOV 8本を全件実物検証し、編集者共有Drive `05_収録素材` へ格納および `staging_depure_youtube_shuroku.json` を出力。\n\n## 3. 注意事項\n\n- 本カテゴリはAI画像生成ではなく**実録切り出し・透過変換系**のため、Chatwork自動生成ラインの対象外とする。\n"
+        }
+      ],
+      "count": 6,
+      "command": "",
+      "worklog_file": "systems/library/メタ環境/でぷれさん_YouTube収録素材/00_作業ログ_YouTube抽出素材.md",
+      "worklogs": [
+        {
+          "date": "2026-12-08",
+          "action": "代表サンプル6点の実プレビュー追加（0件解消）・元動画直接確認ルールと台本棚（11本）境界の明記",
+          "actor": "Gemini（映像素材ライブラリ統括）",
+          "used_refs": "でぷれさん棚 YouTube抽出素材（全57件：実演カード透過PNG 47件・主要実演5秒動画8件・note公式画面2件）から代表6点表示",
+          "detail": "メタ環境側で0件表示になっていたYouTube抽出素材に3分類の代表実物サンプル6点を接続し、でぷれさん棚（#recordings 全57件）および台本棚（#script 全11本・収録音声・BGM/SE）との役割分担を明記。",
+          "note": "新規切り出し時は文字起こしテキストだけで判断せず、必ず元動画（.mp4）の前後フレームを直接目視確認してから切り出し範囲と透過境界を決める。",
+          "status": "反映済"
+        },
+        {
+          "date": "2026-11-27〜12-07",
+          "action": "既存YouTube実演カード・5秒実演動画・note公式画面 全57件の整備と『YouTube抽出素材』呼称統一",
+          "actor": "Gemini（映像素材ライブラリ統括）",
+          "used_refs": "V3実演カード47枚・V1 Claude Code実演5秒動画8本・note公式画面2枚（計57件）",
+          "detail": "AI生成素材と混同しないよう『YouTube抽出素材』としてでぷれさん素材ライブラリへ57件を収録し、台本11本の個別ページ（11/25本人収録MOV・AI音声紐付け）と分離整理。",
+          "note": "でぷれさんの新規ナレーション音声生成は本カテゴリではなく専用スキル（goshi-narration-voice）の確定パラメータで作成する。",
+          "status": "完了"
+        }
+      ],
+      "folder": "depure"
     },
     {
       "id": "img_boost",
@@ -3409,7 +3977,785 @@
           "note": "新規台本で固有テキストを載せる際は、コア10エンジンの空ベース（empty）にオーバーレイ描画して60fps透過動画を書き出す。",
           "status": "完了"
         }
-      ]
+      ],
+      "folder": "common"
+    },
+    {
+      "id": "icon_ref",
+      "folder": "common",
+      "group": "イメージ補完",
+      "label": "アイコン",
+      "title": "アイコン（公式ロゴ・文字バッジ・相棒キャラ 全67点）",
+      "summary": "共通素材棚（#icon）で公開中の公式アプリアイコン・文字バッジ・ドット相棒など全67点の正本一覧と使用ルールです（手足付き旧アイコン12点は除外済）。",
+      "drive_meta": "https://drive.google.com/drive/folders/1KsVALfpWNMG8LH0IcDvZ4c5tHBN_iSMJ",
+      "shelf_url": "../common/#icon",
+      "shelf_label": "共通素材棚（アイコン 67点）を見る",
+      "chatwork": "共通素材棚（#icon）に全67点を公開中／イメージ強化UI・解説テロップのアイコン参照正本",
+      "ref_location": "systems/library/chatwork/基準/アイコン.md（実体67点は common/media/icon/ 収録）",
+      "script_location": "systems/library/chatwork/基準/アイコン.md",
+      "command": "",
+      "worklog_file": "systems/library/メタ環境/IGイメージ強化UI/00_作業ログ_アイコン.md",
+      "steps": [
+        "台本内でツール・SNS・AIサービスを示す際は、本カテゴリの公式アプリアイコン・文字バッジから該当PNGを選ぶ。",
+        "イメージ強化UI（template_new_script_overlay.py）へ組み込む際も、外部から別ロゴを拾わず本カテゴリの確定ファイルを参照する。"
+      ],
+      "rules": [
+        "アプリアイコンに手足を生やした旧キャラクター12点は除外済みのため再混入・新規制作を禁止する。",
+        "公式ロゴの縦横比やブランド配色を変形させない（noteアイコンの縦長変形NG）。"
+      ],
+      "groups": [
+        {
+          "name": "アプリアイコン",
+          "items": [
+            {
+              "label": "Claude",
+              "file": "Claude.png",
+              "src": "../common/media/icon/claude.png"
+            },
+            {
+              "label": "note",
+              "file": "note.png",
+              "src": "../common/media/icon/note.png"
+            },
+            {
+              "label": "ChatGPT",
+              "file": "ChatGPT.png",
+              "src": "../common/media/icon/chatgpt.png"
+            },
+            {
+              "label": "Codex",
+              "file": "Codex.png",
+              "src": "../common/media/icon/codex.png"
+            },
+            {
+              "label": "Notion",
+              "file": "Notion.png",
+              "src": "../common/media/icon/notion.png"
+            },
+            {
+              "label": "PremierePro",
+              "file": "PremierePro.png",
+              "src": "../common/media/icon/premiere.png"
+            },
+            {
+              "label": "Gemini",
+              "file": "Gemini.png",
+              "src": "../common/media/icon/gemini.png"
+            },
+            {
+              "label": "LINE",
+              "file": "LINE.png",
+              "src": "../common/media/icon/line.png"
+            },
+            {
+              "label": "CapCut",
+              "file": "CapCut.png",
+              "src": "../common/media/icon/n000.png"
+            },
+            {
+              "label": "X",
+              "file": "X.png",
+              "src": "../common/media/icon/n001.png"
+            },
+            {
+              "label": "Grok",
+              "file": "Grok.png",
+              "src": "../common/media/icon/n002.png"
+            },
+            {
+              "label": "Canva",
+              "file": "Canva.png",
+              "src": "../common/media/icons/Canva.avif"
+            }
+          ]
+        },
+        {
+          "name": "文字バッジ",
+          "items": [
+            {
+              "label": "CLAUDE CODE",
+              "file": "文字バッジ_CLAUDE CODE.png",
+              "src": "../common/media/icon/b01.png"
+            },
+            {
+              "label": "note公式ロゴ 黒",
+              "file": "文字バッジ_note公式ロゴ_黒.png",
+              "src": "../common/media/icon/n003.png"
+            },
+            {
+              "label": "note公式ロゴ 白",
+              "file": "文字バッジ_note公式ロゴ_白.png",
+              "src": "../common/media/icon/n004.png"
+            },
+            {
+              "label": "note公式ロゴ 淡色",
+              "file": "文字バッジ_note公式ロゴ_淡色.png",
+              "src": "../common/media/icon/n073.png"
+            },
+            {
+              "label": "note公式ロゴ 濃色",
+              "file": "文字バッジ_note公式ロゴ_濃色.png",
+              "src": "../common/media/icon/n074.png"
+            },
+            {
+              "label": "note公式ロゴ 淡色 角丸",
+              "file": "文字バッジ_note公式ロゴ_淡色_角丸.png",
+              "src": "../common/media/icon/n075.png"
+            },
+            {
+              "label": "note公式ロゴ 濃色 角丸",
+              "file": "文字バッジ_note公式ロゴ_濃色_角丸.png",
+              "src": "../common/media/icon/n076.png"
+            },
+            {
+              "label": "Claude 濃色",
+              "file": "文字バッジ_Claude_濃色.png",
+              "src": "../common/media/icon/n005.png"
+            },
+            {
+              "label": "Claude 淡色",
+              "file": "文字バッジ_Claude_淡色.png",
+              "src": "../common/media/icon/n006.png"
+            },
+            {
+              "label": "Claude 文字のみ",
+              "file": "文字バッジ_Claude_文字のみ.png",
+              "src": "../common/media/icon/n007.png"
+            },
+            {
+              "label": "ChatGPT 濃色",
+              "file": "文字バッジ_ChatGPT_濃色.png",
+              "src": "../common/media/icon/n008.png"
+            },
+            {
+              "label": "ChatGPT 淡色",
+              "file": "文字バッジ_ChatGPT_淡色.png",
+              "src": "../common/media/icon/n009.png"
+            },
+            {
+              "label": "ChatGPT 文字のみ",
+              "file": "文字バッジ_ChatGPT_文字のみ.png",
+              "src": "../common/media/icon/n010.png"
+            },
+            {
+              "label": "Codex 濃色",
+              "file": "文字バッジ_Codex_濃色.png",
+              "src": "../common/media/icon/n011.png"
+            },
+            {
+              "label": "Codex 淡色",
+              "file": "文字バッジ_Codex_淡色.png",
+              "src": "../common/media/icon/n012.png"
+            },
+            {
+              "label": "Codex 文字のみ",
+              "file": "文字バッジ_Codex_文字のみ.png",
+              "src": "../common/media/icon/n013.png"
+            },
+            {
+              "label": "Notion 濃色",
+              "file": "文字バッジ_Notion_濃色.png",
+              "src": "../common/media/icon/n014.png"
+            },
+            {
+              "label": "Notion 淡色",
+              "file": "文字バッジ_Notion_淡色.png",
+              "src": "../common/media/icon/n015.png"
+            },
+            {
+              "label": "Notion 文字のみ",
+              "file": "文字バッジ_Notion_文字のみ.png",
+              "src": "../common/media/icon/n016.png"
+            },
+            {
+              "label": "PremierePro 濃色",
+              "file": "文字バッジ_PremierePro_濃色.png",
+              "src": "../common/media/icon/n017.png"
+            },
+            {
+              "label": "PremierePro 淡色",
+              "file": "文字バッジ_PremierePro_淡色.png",
+              "src": "../common/media/icon/n018.png"
+            },
+            {
+              "label": "PremierePro 文字のみ",
+              "file": "文字バッジ_PremierePro_文字のみ.png",
+              "src": "../common/media/icon/n019.png"
+            },
+            {
+              "label": "CapCut 濃色",
+              "file": "文字バッジ_CapCut_濃色.png",
+              "src": "../common/media/icon/n020.png"
+            },
+            {
+              "label": "CapCut 淡色",
+              "file": "文字バッジ_CapCut_淡色.png",
+              "src": "../common/media/icon/n021.png"
+            },
+            {
+              "label": "CapCut 文字のみ",
+              "file": "文字バッジ_CapCut_文字のみ.png",
+              "src": "../common/media/icon/n022.png"
+            },
+            {
+              "label": "X 濃色",
+              "file": "文字バッジ_X_濃色.png",
+              "src": "../common/media/icon/n023.png"
+            },
+            {
+              "label": "X 淡色",
+              "file": "文字バッジ_X_淡色.png",
+              "src": "../common/media/icon/n024.png"
+            },
+            {
+              "label": "X 文字のみ",
+              "file": "文字バッジ_X_文字のみ.png",
+              "src": "../common/media/icon/n025.png"
+            },
+            {
+              "label": "Grok 濃色",
+              "file": "文字バッジ_Grok_濃色.png",
+              "src": "../common/media/icon/n026.png"
+            },
+            {
+              "label": "Grok 淡色",
+              "file": "文字バッジ_Grok_淡色.png",
+              "src": "../common/media/icon/n027.png"
+            },
+            {
+              "label": "Grok 文字のみ",
+              "file": "文字バッジ_Grok_文字のみ.png",
+              "src": "../common/media/icon/n028.png"
+            },
+            {
+              "label": "Gemini 濃色",
+              "file": "文字バッジ_Gemini_濃色.png",
+              "src": "../common/media/icon/n029.png"
+            },
+            {
+              "label": "Gemini 淡色",
+              "file": "文字バッジ_Gemini_淡色.png",
+              "src": "../common/media/icon/n030.png"
+            },
+            {
+              "label": "Gemini 文字のみ",
+              "file": "文字バッジ_Gemini_文字のみ.png",
+              "src": "../common/media/icon/n031.png"
+            },
+            {
+              "label": "LINE 濃色",
+              "file": "文字バッジ_LINE_濃色.png",
+              "src": "../common/media/icon/n032.png"
+            },
+            {
+              "label": "LINE 淡色",
+              "file": "文字バッジ_LINE_淡色.png",
+              "src": "../common/media/icon/n033.png"
+            },
+            {
+              "label": "LINE 文字のみ",
+              "file": "文字バッジ_LINE_文字のみ.png",
+              "src": "../common/media/icon/n034.png"
+            },
+            {
+              "label": "ClaudeCode 濃色",
+              "file": "文字バッジ_ClaudeCode_濃色.png",
+              "src": "../common/media/icon/n035.png"
+            },
+            {
+              "label": "ClaudeCode 淡色",
+              "file": "文字バッジ_ClaudeCode_淡色.png",
+              "src": "../common/media/icon/n036.png"
+            },
+            {
+              "label": "ClaudeCode 文字のみ",
+              "file": "文字バッジ_ClaudeCode_文字のみ.png",
+              "src": "../common/media/icon/n037.png"
+            }
+          ]
+        },
+        {
+          "name": "Codexキャラ",
+          "items": [
+            {
+              "label": "基本",
+              "file": "Codexキャラ_基本.png",
+              "src": "../common/media/icon/n044.png"
+            },
+            {
+              "label": "手を振る",
+              "file": "Codexキャラ_手を振る.png",
+              "src": "../common/media/icon/n045.png"
+            },
+            {
+              "label": "ジャンプ",
+              "file": "Codexキャラ_ジャンプ.png",
+              "src": "../common/media/icon/n046.png"
+            },
+            {
+              "label": "処理中",
+              "file": "Codexキャラ_処理中.png",
+              "src": "../common/media/icon/n047.png"
+            },
+            {
+              "label": "入力待ち",
+              "file": "Codexキャラ_入力待ち.png",
+              "src": "../common/media/icon/n048.png"
+            },
+            {
+              "label": "レビュー",
+              "file": "Codexキャラ_レビュー.png",
+              "src": "../common/media/icon/n049.png"
+            },
+            {
+              "label": "エラー",
+              "file": "Codexキャラ_エラー.png",
+              "src": "../common/media/icon/n050.png"
+            }
+          ]
+        },
+        {
+          "name": "ChatGPTペット",
+          "items": [
+            {
+              "label": "Dewey",
+              "file": "ChatGPTペット_Dewey.png",
+              "src": "../common/media/icon/n051.png"
+            },
+            {
+              "label": "Fireball",
+              "file": "ChatGPTペット_Fireball.png",
+              "src": "../common/media/icon/n052.png"
+            },
+            {
+              "label": "Rocky",
+              "file": "ChatGPTペット_Rocky.png",
+              "src": "../common/media/icon/n053.png"
+            },
+            {
+              "label": "Seedy",
+              "file": "ChatGPTペット_Seedy.png",
+              "src": "../common/media/icon/n054.png"
+            },
+            {
+              "label": "Stacky",
+              "file": "ChatGPTペット_Stacky.png",
+              "src": "../common/media/icon/n055.png"
+            },
+            {
+              "label": "BSOD",
+              "file": "ChatGPTペット_BSOD.png",
+              "src": "../common/media/icon/n056.png"
+            },
+            {
+              "label": "NullSignal",
+              "file": "ChatGPTペット_NullSignal.png",
+              "src": "../common/media/icon/n057.png"
+            },
+            {
+              "label": "Hoots",
+              "file": "ChatGPTペット_Hoots.png",
+              "src": "../common/media/icon/n058.png"
+            }
+          ]
+        }
+      ],
+      "docs": [
+        {
+          "title": "基準：アイコン.md",
+          "file": "アイコン.md",
+          "content": "# 基準：アイコン\n\n- 何の資料か：Chatworkでアイコンの要望が来たとき、Codexに作ってもらう依頼に添える「基準」。段階2（stage2_codex.py）が、作る依頼のたびにこのファイルを作業フォルダへ写して、最初に読ませる。\n- 中身は2つ。上は、ゴーシさんがこれまでに良し悪しを言った言葉の原文。下は、編集者が完成の返信に返した言葉の原文（段階2が自動で足す。新しいものが下）。\n- 上の原文の出所：精査7（2026-11-17）`案件/素材ライブラリ（でぷれさん含め）再出発/成果物/精査6_でぷれさんの人物設定_作り直し/種類ごとの判断軸_材料.md` の「2」「4」から写した。その資料の「3」（軸の並べ方・名前づけ）と【AIの読み】はAIの解釈で未承認なので、入れていない。\n- 基準は、編集者のフィードバックを受けてブラッシュアップしていく（2026-11-19 本人「また、編集者からのフィードバックを受けて基準をブラッシュアップしていく」。方針記録 41cc12971e2781a8811bf921838c5f5e）。\n- 共通の素材（でぷれさんだけの物ではない）。\n\n## 作るときの読み方（Codexへ）\n\n- 「NG」に書かれた失敗をくり返さない。「OK」とされた所に、仕上がりをそろえる。\n- 編集者のフィードバックと、ゴーシさんの言葉が食い違うときは、ゴーシさんの言葉を優先し、食い違ったことを返信の最初に書く。\n- 印：本人「…」＝ゴーシさんの原文（「…」は途中を省いた所）／`…`＝ボタンの答え（ラベルだけの承認）／［要確認］＝原文のままで、意味を確かめていない語。\n\n## ゴーシさんの言葉（原文）\n\n（この種類について、ゴーシさんが良し悪しを言った言葉は、まだ集めていない。今ある素材と見本にそろえて作る）\n\n## 編集者からのフィードバック（完成の返信への返信。原文。新しいものが下）\n\n（まだ無い）\n"
+        }
+      ],
+      "worklogs": [
+        {
+          "date": "2026-12-08",
+          "action": "共通素材（メタ環境）フォルダへの『アイコン（公式・バッジ・ドット等 全67点）』統合",
+          "actor": "Gemini（映像素材ライブラリ統括）",
+          "used_refs": "共通素材ライブラリ（common/#icon）確定公開67点",
+          "detail": "編集者用の共通素材ライブラリと同じ構成になるよう、メタ環境『共通素材』のイメージ補完内にアイコン67点の基準一覧と手足付き旧アイコン除外ルールを配備。",
+          "note": "イメージ強化UIや解説カットでアプリアイコンを出す際は必ず本カテゴリの公式アイコン正本を参照し、勝手に変形・手足キャラ化しない。",
+          "status": "反映済"
+        },
+        {
+          "date": "2026-12-07",
+          "action": "手足付き旧アイコン12枚の除外・全67点クリーン化完了",
+          "actor": "Gemini（映像素材ライブラリ統括）",
+          "used_refs": "アプリアイコン・文字バッジ・ドット絵・Codex・ChatGPTペット・note/Claude系 全67点",
+          "detail": "旧世代の手足付きアイコンキャラ12枚を公開棚から除外（バックアップ保全済）し、現行67点へ整理完了。",
+          "note": "暗い背景用の白文字ロゴ等はメタ環境の背景切替（透過チェック／白背景／暗背景）で視認性を確認してから使用する。",
+          "status": "本人承認済"
+        }
+      ],
+      "count": 67
+    },
+    {
+      "id": "cc_char",
+      "folder": "common",
+      "group": "イメージ補完",
+      "label": "Claude Codeキャラ",
+      "title": "Claude Codeキャラ（2Dドット・160×160px基準 全49点）",
+      "summary": "共通素材棚（#cc）で公開中の2Dドット版 Claude Codeキャラ全49点と、基本p01（160×160px・額幅56px・本体色#CC6B4D・縁取りなし）を土台にした制作・原寸検品ルールです。",
+      "drive_meta": "https://drive.google.com/drive/folders/1ciG-ASRfZs0HX-PyaILE1emkH8mBtyRQ",
+      "shelf_url": "../common/#cc",
+      "shelf_label": "共通素材棚（Claude Codeキャラ 49点）を見る",
+      "chatwork": "共通素材棚（#cc）に全49点を公開中／白フチ付きの『Claude Codeステッカー』とは別カテゴリとして独立運用",
+      "ref_location": "systems/library/chatwork/基準/Claude Codeキャラ.md（基本素体 common/media/icon/p01.png ＋ common/media/cc-v4/）",
+      "script_location": "systems/library/chatwork/基準/Claude Codeキャラ.md",
+      "command": "",
+      "worklog_file": "systems/library/メタ環境/Claude Code_ステッカー/00_作業ログ_ClaudeCodeキャラ2D.md",
+      "steps": [
+        "通常の正面顔と体型は原寸の基本 p01（160×160px透明キャンバス・額幅56px・本体色 #CC6B4D）を土台にし、役割を表す道具を手に合わせる。",
+        "配布GIFと個別コマPNGでコマ数・順番・見た目を一致させ、p01と原寸で横並び比較して表情や動作が読めることを確認する。"
+      ],
+      "rules": [
+        "小物を収める都合でキャラクター本体を縮小しない（一覧で並べたときにサイズ感が揃うことを最優先する）。",
+        "本体の外周は p01 と同じく縁取り（白フチ・黒フチ）なしとし、白フチダイカットの『Claude Codeステッカー』と混在させない。"
+      ],
+      "groups": [
+        {
+          "name": "基本",
+          "items": [
+            {
+              "label": "基本",
+              "file": "Claude Codeキャラ_基本.png",
+              "src": "../common/media/icon/p01.png",
+              "pixel": true
+            },
+            {
+              "label": "笑顔",
+              "file": "Claude Codeキャラ_笑顔.png",
+              "src": "../common/media/cc-v4/2.png",
+              "pixel": true
+            },
+            {
+              "label": "ひらめき",
+              "file": "Claude Codeキャラ_ひらめき.png",
+              "src": "../common/media/cc-v4/3.png",
+              "pixel": true
+            },
+            {
+              "label": "読書",
+              "file": "Claude Codeキャラ_読書.png",
+              "src": "../common/media/cc-v4/4.png",
+              "pixel": true
+            },
+            {
+              "label": "企画",
+              "file": "Claude Codeキャラ_企画.png",
+              "src": "../common/media/cc-v4/5.png",
+              "pixel": true
+            },
+            {
+              "label": "動画制作",
+              "file": "Claude Codeキャラ_動画制作.png",
+              "src": "../common/media/cc-v4/6.png",
+              "pixel": true
+            },
+            {
+              "label": "コーディング",
+              "file": "Claude Codeキャラ_コーディング.png",
+              "src": "../common/media/cc-v4/7.png",
+              "pixel": true
+            },
+            {
+              "label": "処理中",
+              "file": "Claude Codeキャラ_処理中.png",
+              "src": "../common/media/cc-v4/8.png",
+              "pixel": true
+            },
+            {
+              "label": "完了",
+              "file": "Claude Codeキャラ_完了.png",
+              "src": "../common/media/cc-v4/9.png",
+              "pixel": true
+            },
+            {
+              "label": "検索",
+              "file": "Claude Codeキャラ_検索.png",
+              "src": "../common/media/cc-v4/10.png",
+              "pixel": true
+            },
+            {
+              "label": "質問",
+              "file": "Claude Codeキャラ_質問.png",
+              "src": "../common/media/cc-v4/11.png",
+              "pixel": true
+            },
+            {
+              "label": "エラー",
+              "file": "Claude Codeキャラ_エラー.png",
+              "src": "../common/media/cc-v4/12.png",
+              "pixel": true
+            },
+            {
+              "label": "比較",
+              "file": "Claude Codeキャラ_比較.png",
+              "src": "../common/media/cc-v4/13.png",
+              "pixel": true
+            },
+            {
+              "label": "テスト",
+              "file": "Claude Codeキャラ_テスト.png",
+              "src": "../common/media/cc-v4/14.png",
+              "pixel": true
+            },
+            {
+              "label": "受け渡し",
+              "file": "Claude Codeキャラ_受け渡し.png",
+              "src": "../common/media/cc-v4/15.png",
+              "pixel": true
+            }
+          ]
+        },
+        {
+          "name": "保留から合流",
+          "items": [
+            {
+              "label": "力こぶ（静止画）",
+              "file": "Claude Codeキャラ_力こぶ.png",
+              "src": "../common/media/cc-v4/16.png",
+              "pixel": true
+            },
+            {
+              "label": "力こぶ（動き）",
+              "file": "Claude Codeキャラ_力こぶ.gif",
+              "src": "../common/media/cc-v4/17.gif",
+              "pixel": true
+            },
+            {
+              "label": "考え中（静止画）",
+              "file": "Claude Codeキャラ_考え中.png",
+              "src": "../common/media/cc-v4/18.png",
+              "pixel": true
+            },
+            {
+              "label": "考え中（動き）",
+              "file": "Claude Codeキャラ_考え中.gif",
+              "src": "../common/media/cc-v4/19.gif",
+              "pixel": true
+            },
+            {
+              "label": "レンチとPC（静止画）",
+              "file": "Claude Codeキャラ_レンチとPC.png",
+              "src": "../common/media/cc-v4/20.png",
+              "pixel": true
+            },
+            {
+              "label": "レンチとPC（動き）",
+              "file": "Claude Codeキャラ_レンチとPC.gif",
+              "src": "../common/media/cc-v4/21.gif",
+              "pixel": true
+            },
+            {
+              "label": "大小のAIキャラ（静止画）",
+              "file": "Claude Codeキャラ_大小のAIキャラ.png",
+              "src": "../common/media/cc-v4/22.png",
+              "pixel": true
+            },
+            {
+              "label": "大小のAIキャラ（動き）",
+              "file": "Claude Codeキャラ_大小のAIキャラ.gif",
+              "src": "../common/media/cc-v4/23.gif",
+              "pixel": true
+            },
+            {
+              "label": "通話しながら台本を書く（静止画）",
+              "file": "Claude Codeキャラ_通話しながら台本を書く.png",
+              "src": "../common/media/cc-v4/24.png",
+              "pixel": true
+            },
+            {
+              "label": "通話しながら台本を書く（動き）",
+              "file": "Claude Codeキャラ_通話しながら台本を書く.gif",
+              "src": "../common/media/cc-v4/25.gif",
+              "pixel": true
+            },
+            {
+              "label": "サムネ作成（静止画）",
+              "file": "Claude Codeキャラ_サムネ作成.png",
+              "src": "../common/media/cc-v4/26.png",
+              "pixel": true
+            },
+            {
+              "label": "サムネ作成（動き）",
+              "file": "Claude Codeキャラ_サムネ作成.gif",
+              "src": "../common/media/cc-v4/27.gif",
+              "pixel": true
+            },
+            {
+              "label": "カット箇所を探す（静止画）",
+              "file": "Claude Codeキャラ_カット箇所を探す.png",
+              "src": "../common/media/cc-v4/28.png",
+              "pixel": true
+            },
+            {
+              "label": "カット箇所を探す（動き）",
+              "file": "Claude Codeキャラ_カット箇所を探す.gif",
+              "src": "../common/media/cc-v4/29.gif",
+              "pixel": true
+            },
+            {
+              "label": "投稿予定を確認する（静止画）",
+              "file": "Claude Codeキャラ_投稿予定を確認する.png",
+              "src": "../common/media/cc-v4/30.png",
+              "pixel": true
+            },
+            {
+              "label": "投稿予定を確認する（動き）",
+              "file": "Claude Codeキャラ_投稿予定を確認する.gif",
+              "src": "../common/media/cc-v4/31.gif",
+              "pixel": true
+            },
+            {
+              "label": "地球儀とAIキャラ（静止画）",
+              "file": "Claude Codeキャラ_地球儀とAIキャラ.png",
+              "src": "../common/media/cc-v4/32.png",
+              "pixel": true
+            },
+            {
+              "label": "地球儀とAIキャラ（動き）",
+              "file": "Claude Codeキャラ_地球儀とAIキャラ.gif",
+              "src": "../common/media/cc-v4/33.gif",
+              "pixel": true
+            },
+            {
+              "label": "札束とバスタブ（静止画）",
+              "file": "Claude Codeキャラ_札束とバスタブ.png",
+              "src": "../common/media/cc-v4/34.png",
+              "pixel": true
+            },
+            {
+              "label": "札束とバスタブ（動き）",
+              "file": "Claude Codeキャラ_札束とバスタブ.gif",
+              "src": "../common/media/cc-v4/35.gif",
+              "pixel": true
+            }
+          ]
+        },
+        {
+          "name": "担当キャラ",
+          "items": [
+            {
+              "label": "調査（虫眼鏡と資料）",
+              "file": "Claude Codeキャラ_調査（虫眼鏡と資料）.png",
+              "src": "../common/media/cc-v4/tR01.png",
+              "pixel": true
+            },
+            {
+              "label": "台本（紙と鉛筆）",
+              "file": "Claude Codeキャラ_台本（紙と鉛筆）.png",
+              "src": "../common/media/cc-v4/tR02.png",
+              "pixel": true
+            },
+            {
+              "label": "動画編集（フィルムとハサミ）",
+              "file": "Claude Codeキャラ_動画編集（フィルムとハサミ）.png",
+              "src": "../common/media/cc-v4/tR03.png",
+              "pixel": true
+            },
+            {
+              "label": "分析（緑の上昇グラフ）",
+              "file": "Claude Codeキャラ_分析（緑の上昇グラフ）.png",
+              "src": "../common/media/cc-v4/tR04.png",
+              "pixel": true
+            },
+            {
+              "label": "企画（電球と企画図）",
+              "file": "Claude Codeキャラ_企画（電球と企画図）.png",
+              "src": "../common/media/cc-v4/tR05.png",
+              "pixel": true
+            },
+            {
+              "label": "台本（執筆とPC）",
+              "file": "Claude Codeキャラ_台本（執筆とPC）.png",
+              "src": "../common/media/cc-v4/tR06.png",
+              "pixel": true
+            },
+            {
+              "label": "経理（帳簿と電卓）",
+              "file": "Claude Codeキャラ_経理（帳簿と電卓）.png",
+              "src": "../common/media/cc-v4/t33.png",
+              "pixel": true
+            },
+            {
+              "label": "分析（手持ちグラフ）",
+              "file": "Claude Codeキャラ_分析（手持ちグラフ）.png",
+              "src": "../common/media/cc-v4/t39.png",
+              "pixel": true
+            },
+            {
+              "label": "制作（ヘッドセットとPC）",
+              "file": "Claude Codeキャラ_制作（ヘッドセットとPC）.png",
+              "src": "../common/media/cc-v4/t32.png",
+              "pixel": true
+            },
+            {
+              "label": "添削（赤ペンと原稿）",
+              "file": "Claude Codeキャラ_添削（赤ペンと原稿）.png",
+              "src": "../common/media/cc-v4/t40.png",
+              "pixel": true
+            },
+            {
+              "label": "企画（ホワイトボード）",
+              "file": "Claude Codeキャラ_企画（ホワイトボード）.png",
+              "src": "../common/media/cc-v4/t31.png",
+              "pixel": true
+            },
+            {
+              "label": "サムネ作成（モニター）",
+              "file": "Claude Codeキャラ_サムネ作成（モニター）.png",
+              "src": "../common/media/cc-v4/t18.png",
+              "pixel": true
+            }
+          ]
+        },
+        {
+          "name": "要望素材から",
+          "items": [
+            {
+              "label": "考え込んでからひらめいて喜ぶ",
+              "file": "Claude Codeキャラ_考え込んでからひらめいて喜ぶ.gif",
+              "src": "../common/media/cc-v4/36.gif",
+              "pixel": true
+            },
+            {
+              "label": "しかめっ面から怒って叫ぶ（💢付き）",
+              "file": "しかめっ面から怒って叫ぶ（直し版）.gif",
+              "src": "../common/media/cc-v4/38.gif",
+              "pixel": true
+            }
+          ]
+        }
+      ],
+      "docs": [
+        {
+          "title": "基準：Claude Codeキャラ.md",
+          "file": "Claude Codeキャラ.md",
+          "content": "# 基準：Claude Codeキャラ\n\n- 何の資料か：ChatworkでClaude Codeキャラの要望が来たとき、Codexに作ってもらう依頼に添える「基準」。段階2（stage2_codex.py）が、作る依頼のたびにこのファイルを作業フォルダへ写して、最初に読ませる。\n- 中身は2つ。上は、ゴーシさんがこれまでに良し悪しを言った言葉の原文。下は、編集者が完成の返信に返した言葉の原文（段階2が自動で足す。新しいものが下）。\n- 11/19 本人「Claude Codeのキャラクターはそこから細分化する必要ない。」で、Claude Codeのキャラはこの1つの種類にした（アイコン・イメージ強化に分けない）。\n- （参考）アイコンの基準の原文の出所：精査7（2026-11-17）`案件/素材ライブラリ（でぷれさん含め）再出発/成果物/精査6_でぷれさんの人物設定_作り直し/種類ごとの判断軸_材料.md` の「2」「4」から写した。その資料の「3」（軸の並べ方・名前づけ）と【AIの読み】はAIの解釈で未承認なので、入れていない。\n- 基準は、編集者のフィードバックを受けてブラッシュアップしていく（2026-11-19 本人「また、編集者からのフィードバックを受けて基準をブラッシュアップしていく」。方針記録 41cc12971e2781a8811bf921838c5f5e）。\n- 共通の素材（でぷれさんだけの物ではない）。\n\n## 作るときの読み方（Codexへ）\n\n- 「NG」に書かれた失敗をくり返さない。「OK」とされた所に、仕上がりをそろえる。\n- 編集者のフィードバックと、ゴーシさんの言葉が食い違うときは、ゴーシさんの言葉を優先し、食い違ったことを返信の最初に書く。\n- 印：本人「…」＝ゴーシさんの原文（「…」は途中を省いた所）／`…`＝ボタンの答え（ラベルだけの承認）／［要確認］＝原文のままで、意味を確かめていない語。\n\n## ゴーシさんの言葉（原文）\n\n- 本人「後、サイズ感も合わせて欲しい。小物追加した結果サイズが変わることがないようにサイズ感のベースを揃えて」（確定方針）\n- 本人「上の比較では揃っていて、ライブラリ上で違って見える」（確定方針。💢付きと喜ぶ素材の表示について）\n\n## 納品前の確認（Codexの実装手順、確定方針）\n\n基本p01と納品ファイルを同じ160×160pxの透明キャンバスに載せて比較する。基準姿勢では額幅56px、本体色は #CC6B4D。ポーズの変化は動きの中で確かめ、小物を収める都合でキャラ全体を縮めない。配布GIFと個別PNGでコマ数・順番・見た目を合わせる。納品前チェックが作る原寸比較で、依頼の表情や動作が読めることも確認する。採否は本人が決める。\n\n本体の外周はp01と同じく縁取りなし。額・腕・脚の境界を原寸で見比べ、目や小物を描く線は保持する（確定方針）。通常の正面顔では目の高さ・間隔、額に対する胴の幅と高さも点検する。これらは追加の点検項目で、表情やポーズごとの数値仕様ではない。\n\n確定方針で承認された方向。通常の正面顔と体型は原寸p01を土台にし、道具を手に合わせる。無表情の基本姿勢、役割を表す小物、動作に必要な表情やポーズの差を原寸で比較する。\n\n## 編集者からのフィードバック（完成の返信への返信。原文。新しいものが下）\n\n（まだ無い）\n"
+        }
+      ],
+      "worklogs": [
+        {
+          "date": "2026-12-08",
+          "action": "共通素材（メタ環境）フォルダへの『Claude Codeキャラ（2Dドット 全49点）』独立配備",
+          "actor": "Gemini（映像素材ライブラリ統括）",
+          "used_refs": "基本素体 p01.png（160×160px・額幅56px・#CC6B4D・外周縁取りなし）＋公開全49点",
+          "detail": "編集者用の共通素材ライブラリ（common/#cc 全49点）と1対1で対応するよう、白フチダイカットの『Claude Codeステッカー』とは別カテゴリとして2Dドット版の確定基準と原寸検品ルールを配備。",
+          "note": "小物を追加した都合でキャラ本体を縮小させず、必ず基本p01と同じ160×160px透明キャンバス上で額幅56px・本体サイズを揃えて検品する。",
+          "status": "反映済"
+        },
+        {
+          "date": "2026-11-22〜12-07",
+          "action": "160×160px原寸キャンバス基準（p01土台・外周縁取りなし）の確立と全49点公開整備",
+          "actor": "Codex × Gemini",
+          "used_refs": "common/media/icon/p01.png ＋ common/media/cc-v4/ 全48点（計49点）",
+          "detail": "基本姿勢（静止画・動くGIF）と役割小物・感情差分の全49点を160×160px原寸比較ルールで整備し、共通素材ライブラリへ収録。",
+          "note": "白フチダイカット・ベクター幾何学の『Claude Codeステッカー（P01〜P43）』とは用途・製法が異なるため混ぜない。",
+          "status": "完了"
+        }
+      ],
+      "count": 49
     },
     {
       "id": "sticker_claude",
@@ -3923,7 +5269,8 @@
           "note": "通常2Dドットミニキャラの『Claude Codeキャラ（160×160px・額56px・#CC6B4D・白フチなし）』とは別カテゴリとして運用する。",
           "status": "完了"
         }
-      ]
+      ],
+      "folder": "common"
     },
     {
       "id": "parkour",
@@ -4202,130 +5549,14 @@
           "note": "生成クリップを空間基準静止画と見比べずに機械連結するとコース構造が破綻するため、毎クリップ3.5〜4.8秒着地フレーム抽出前の目視照合を徹底する。",
           "status": "整理区切り完了"
         }
-      ]
-    },
-    {
-      "id": "yt_rec",
-      "group": "YouTube抽出",
-      "label": "YouTube抽出素材",
-      "title": "YouTube抽出素材",
-      "summary": "でぷれさんの既存YouTube本編映像から切り出し・透過処理した実演素材57件（実演カード47枚・5秒実演動画8本・note公式画面2枚）の代表見本と切り出し遵守ルールです。",
-      "drive_meta": "https://drive.google.com/drive/folders/1vJWjn5UdwyGdzZQrzMw_s8HIdxI8KBb5",
-      "shelf_url": "../depure/#recordings",
-      "shelf_label": "でぷれさん棚（YouTube抽出素材 57件）を見る",
-      "chatwork": "でぷれさん棚（#recordings）に全57件を公開中／台本・収録音声11本はでぷれさん棚（#script）で分離管理",
-      "ref_location": "systems/library/メタ環境/でぷれさん_YouTube収録素材（実体全57件は depure/media/recordings/ 収録）",
-      "script_location": "systems/library/メタ環境/でぷれさん_YouTube収録素材/02_仕様書と制作判断軸.md（および 05_制作レシピと成功実物ログ.md）",
-      "steps": [
-        "新規切り出し時は文字起こしテキストのタイムスタンプだけで判断せず、必ず元動画（.mp4）の前後フレームを直接目視確認してから切り出し範囲を決める。",
-        "UIカード類は角丸・余白・文字欠けがないか確認して透過PNG化し、操作実演クリップは5秒前後の編集用動画＋確認プレビューとして書き出す。"
       ],
-      "rules": [
-        "AI生成キャラクター素材やイメージ強化UIと混ぜず『YouTube抽出素材』として独立管理する。",
-        "台本テキスト11本・11/25本人収録MOV・AI音声・BGM/SEはでぷれさん棚の『台本（../depure/#script）』で管理し、新規ナレーション音声生成は専用スキル（goshi-narration-voice）を使用する。"
-      ],
-      "groups": [
-        {
-          "name": "YouTube実演カード（透過PNG 47件より代表サンプル）",
-          "items": [
-            {
-              "label": "note売上実績一覧 月80万〜320万（透過PNG）",
-              "file": "V3_0020_note売上実績一覧_月80万〜320万_編集投入OK_透過.png",
-              "src": "../depure/media/recordings/01/V3_0020_note売上実績一覧_月80万〜320万_編集投入OK_透過.png"
-            },
-            {
-              "label": "YouTubeコメント欄反応（透過PNG）",
-              "file": "V3_0028_YouTubeコメント欄反応_編集投入OK_透過.png",
-              "src": "../depure/media/recordings/01/V3_0028_YouTubeコメント欄反応_編集投入OK_透過.png"
-            },
-            {
-              "label": "受講生成果報告メッセージ（透過PNG）",
-              "file": "V3_0145_受講生成果報告メッセージ_編集投入OK_透過.png",
-              "src": "../depure/media/recordings/01/V3_0145_受講生成果報告メッセージ_編集投入OK_透過.png"
-            }
-          ]
-        },
-        {
-          "name": "主要実演クリップ（5秒動画 8件より代表サンプル）",
-          "items": [
-            {
-              "label": "Claude Code 音声入力プロンプト（5秒実演）",
-              "file": "V1_1400_ClaudeCode_音声入力プロンプト_5秒_確認用プレビュー.mp4",
-              "src": "../depure/media/recordings/02/V1_1400_ClaudeCode_音声入力プロンプト_5秒_確認用プレビュー.mp4"
-            },
-            {
-              "label": "Claude Code 選択肢質問UI（5秒実演）",
-              "file": "V1_2140_ClaudeCode_選択肢質問AskUserQuestion_5秒_確認用プレビュー.mp4",
-              "src": "../depure/media/recordings/02/V1_2140_ClaudeCode_選択肢質問AskUserQuestion_5秒_確認用プレビュー.mp4"
-            }
-          ]
-        },
-        {
-          "name": "note公式画面キャプチャ（2件より代表サンプル）",
-          "items": [
-            {
-              "label": "note公式トップ 記事一覧",
-              "file": "01_note公式トップ_記事一覧_編集投入OK.png",
-              "src": "../depure/media/recordings/03/01_note公式トップ_記事一覧_編集投入OK.png"
-            }
-          ]
-        }
-      ],
-      "docs": [
-        {
-          "file": "02_仕様書と制作判断軸.md",
-          "title": "02_仕様書と制作判断軸",
-          "path": "02_仕様書と制作判断軸.md",
-          "content": "# 02_仕様書と制作判断軸 — でぷれさん_YouTube収録素材\n\n- **対象範囲**: でぷれさんYouTube実演動画から切り出し・クリーン化した「編集投入OK」収録素材一式（透過PNGカード 47件・note公式実物 2件・ProRes 4444透過動画 8本）\n- **Chatwork区分**: `収録・切り出し系（自動生成対象外）`\n\n## 1. 制作・検品の判断軸\n\n1. **一次映像の直接確認**: 文字起こし・要約文だけで切り出し位置を決めず、必ず元の `.mp4` 映像とフレーム実物を直接確認してから切り出す。\n2. **編集即投入品質**: 角丸カード化・不要UIクロップ・RGBA透過（PNG）および ProRes 4444 アルファ付き（MOV）で、編集者がそのままタイムラインに載せられる状態で納品する。\n3. **実物再現の厳守**: note公式画面・ツール実演画面はAI生成で捏造せず、実録画・実キャプチャからクリーン化する。\n"
-        },
-        {
-          "file": "03_ブラッシュアップと角度追加手順.md",
-          "title": "03_ブラッシュアップと角度追加手順",
-          "path": "03_ブラッシュアップと角度追加手順.md",
-          "content": "# 03_ブラッシュアップと角度追加手順 — でぷれさん_YouTube収録素材\n\n1. 新規YouTube動画が追加された場合、まず元 `.mp4` をローカルキャッシュへ配置し、タイムコード付きの切り出し指示表を作成する。\n2. `build_clean_edit_assets.sh` / `build_note_and_video_cards.sh` のレシピを流用し、透過PNG（RGBA）と 5秒 ProRes 4444 透過MOV（＋確認用MP4）を生成する。\n3. 一覧ボードHTMLで全件の視認性・文字潰れ・透過マスクを確認後、編集者共有Drive `05_収録素材` へ格納し、ステージングJSONと作業ログを更新する。\n"
-        },
-        {
-          "file": "04_関連資料リンク一覧.md",
-          "title": "04_関連資料リンク一覧",
-          "path": "04_関連資料リンク一覧.md",
-          "content": "# 04_関連資料リンク一覧 — でぷれさん_YouTube収録素材\n\n- **編集者共有Googleドライブ**: `1・クリエイティブ／2・素材ライブラリ／でぷれさん／05_収録素材`（ID: `1zj1U58tQfblO9PWL7IaMSEqQl9t5IGW3`）\n  - `01_透過PNGカード_全47件`（ID: `1ZHFNoMjkrZwI6hUGgHJOT37oc1cjndpo`）\n  - `02_透過動画カード_主要実演8本`（ID: `1poPrx545hvpteJZBVvv4mBl_6NAZmxvx`）\n  - `03_note公式実物素材`（ID: `1ACJUleH_cf80CEazSXBEejA1Dlgq5k4w`）\n- **オーナー専用メタ環境ドライブ**: `2・AI／4.素材ライブラリ_メタ環境／でぷれさん_YouTube収録素材`（ID: `1vJWjn5UdwyGdzZQrzMw_s8HIdxI8KBb5`）\n- **ローカル一次原本・スクリプト**: `05_YouTube切り出しとC制作`\n- **一覧ボード**: `depure-youtube-track-e-all47-ready-20261127.html`\n"
-        },
-        {
-          "file": "05_制作レシピと成功実物ログ.md",
-          "title": "05_制作レシピと成功実物ログ",
-          "path": "05_制作レシピと成功実物ログ.md",
-          "content": "# 05_制作レシピと成功実物ログ — でぷれさん_YouTube収録素材\n\n- **対象系統**: `でぷれさん_YouTube収録素材`（透過PNG 47件＋note公式 2件＋透過MOV 8本）\n- **Chatwork自動生成対応状況**: `収録・切り出し系（自動生成対象外）`\n- **編集者共有Googleドライブ**: `05_収録素材`（ID: `1zj1U58tQfblO9PWL7IaMSEqQl9t5IGW3`）\n- **オーナー専用メタ環境ドライブ**: `でぷれさん_YouTube収録素材`（ID: `1vJWjn5UdwyGdzZQrzMw_s8HIdxI8KBb5`）\n\n## 1. 制作レシピ・システム要件\n\n- **実行環境**: `python` ＋ `imageio_ffmpeg`（FFmpeg 7.1 aarch64）\n- **使用スクリプト**:\n  - `build_clean_edit_assets.sh`\n  - `build_note_and_video_cards.sh`\n  - `capture_note_assets.sh`\n- **出力透過仕様**:\n  - 静止画カード47件：`RGBA` 32-bit 透過PNG（角丸マスク・ドロップシャドウ付き、アルファ実測 `0..255`）\n  - note公式実物2件：編集投入OKクリーンPNG\n  - 実演動画8本：5秒 **ProRes 4444 (`ap4h`, `yuva444p12le`) 透過 `.mov`** ＋ プレビュー用軽量 `.mp4`\n\n## 2. 過去成功実物ログ\n\n- **元セッション `c_e84dc1d44da41d9d` → WK-2026-11-27-11 引き取り格納**\n  - 透過PNG 47件（6カテゴリ）・note公式 2件・透過MOV 8本を全件実物検証し、編集者共有Drive `05_収録素材` へ格納および `staging_depure_youtube_shuroku.json` を出力。\n\n## 3. 注意事項\n\n- 本カテゴリはAI画像生成ではなく**実録切り出し・透過変換系**のため、Chatwork自動生成ラインの対象外とする。\n"
-        }
-      ],
-      "count": 6,
-      "command": "",
-      "worklog_file": "systems/library/メタ環境/でぷれさん_YouTube収録素材/00_作業ログ_YouTube抽出素材.md",
-      "worklogs": [
-        {
-          "date": "2026-12-08",
-          "action": "代表サンプル6点の実プレビュー追加（0件解消）・元動画直接確認ルールと台本棚（11本）境界の明記",
-          "actor": "Gemini（映像素材ライブラリ統括）",
-          "used_refs": "でぷれさん棚 YouTube抽出素材（全57件：実演カード透過PNG 47件・主要実演5秒動画8件・note公式画面2件）から代表6点表示",
-          "detail": "メタ環境側で0件表示になっていたYouTube抽出素材に3分類の代表実物サンプル6点を接続し、でぷれさん棚（#recordings 全57件）および台本棚（#script 全11本・収録音声・BGM/SE）との役割分担を明記。",
-          "note": "新規切り出し時は文字起こしテキストだけで判断せず、必ず元動画（.mp4）の前後フレームを直接目視確認してから切り出し範囲と透過境界を決める。",
-          "status": "反映済"
-        },
-        {
-          "date": "2026-11-27〜12-07",
-          "action": "既存YouTube実演カード・5秒実演動画・note公式画面 全57件の整備と『YouTube抽出素材』呼称統一",
-          "actor": "Gemini（映像素材ライブラリ統括）",
-          "used_refs": "V3実演カード47枚・V1 Claude Code実演5秒動画8本・note公式画面2枚（計57件）",
-          "detail": "AI生成素材と混同しないよう『YouTube抽出素材』としてでぷれさん素材ライブラリへ57件を収録し、台本11本の個別ページ（11/25本人収録MOV・AI音声紐付け）と分離整理。",
-          "note": "でぷれさんの新規ナレーション音声生成は本カテゴリではなく専用スキル（goshi-narration-voice）の確定パラメータで作成する。",
-          "status": "完了"
-        }
-      ]
+      "folder": "common"
     },
     {
       "id": "ig_female",
-      "group": "AI演者（外部提示用）",
-      "label": "Instagram女性",
-      "title": "Instagram女性（実写系AI演者・外部提示実例）",
+      "group": "Instagram女性",
+      "label": "Instagram女性 1人目",
+      "title": "Instagram女性 1人目（確定リファレンス32枚＋採用動画263本基準）",
       "summary": "人物五面図・表情手足小物・衣装髪型9種の確定リファレンス32枚（および2・AIドライブ保管の採用カット263本）の基準と制作フローです。社外打ち合わせやセミナー等でのAI演者提示実例に使用します。",
       "drive_meta": "https://drive.google.com/drive/folders/1b_d-DJbbxhfe-EDGSrjnt-SK4vBAi2fS",
       "shelf_url": "",
@@ -4673,7 +5904,255 @@
           "note": "組シート丸ごとではなく人物五面図と対象衣装単体PNGを組み合わせて参照する。",
           "status": "完了"
         }
-      ]
+      ],
+      "folder": "actors"
+    },
+    {
+      "id": "ig_female_2",
+      "folder": "actors",
+      "group": "Instagram女性",
+      "label": "Instagram女性 2人目",
+      "title": "Instagram女性 2人目（確定リファレンス24枚）",
+      "summary": "2人目の実写系女性AI演者（人物五面図3枚・髪型3種・表情3種・手足・投稿衣装2系統・MacBook・iPhoneケース＝全24枚）の確定リファレンスと部位別参照ルールです。",
+      "drive_meta": "https://drive.google.com/drive/folders/1ljAiln6FzNJMV0f6FgKHu9jVSlefKxDA",
+      "shelf_url": "",
+      "shelf_label": "",
+      "chatwork": "本人・AI管理および外部提示対応の実写系AI演者2人目（部屋・背景・カット別開始画は別途設計）",
+      "ref_location": "systems/library/メタ環境/Instagram女性_AI演者2人目/01_確定リファレンス（全24枚）",
+      "script_location": "systems/library/メタ環境/Instagram女性_AI演者2人目/02_仕様書と制作判断軸.md",
+      "command": "",
+      "worklog_file": "systems/library/メタ環境/Instagram女性_AI演者2人目/00_作業ログ_Instagram女性2人目.md",
+      "steps": [
+        "顔・立位・着座の人物五面図を順番に確認し、顔の寄りには顔五面図第3稿、体格や姿勢には立位・着座五面図を優先参照する。",
+        "投稿衣装（①生成りUネック＋ブルーグレー羽織り＋淡色デニム、②レースキャミ＋シアーシャツ＋墨紺ナロースカート）は着用図と服単体を使い分け、PC・スマホの寄りには該当小物の単体角度画像を渡す。"
+      ],
+      "rules": [
+        "全身画を顔色の基準にすると頬の赤みや化粧の強さが変わるため、顔色・目鼻立ちは必ず顔五面図と照合する。",
+        "衣装2（スカート全身）のシルエットを揃える際、身体の胸や下半身を描き替えたりシャツを不自然に張らせたりしない。",
+        "でぷれさん関連素材は協業先固有情報を含むため外部提示には使わず、外部打ち合わせ・セミナー等の実例提示にはAI演者（仮）フォルダの演者を使用する。"
+      ],
+      "groups": [
+        {
+          "name": "人物五面図",
+          "items": [
+            {
+              "label": "顔五面図・第3稿（顔・化粧・肌の赤み・輪郭の基準）",
+              "file": "01_人物五面図/顔五面図.png",
+              "src": "media/ig_female_2/ig2_01.webp"
+            },
+            {
+              "label": "立位五面図（立ったときの体格・肩幅・胸腰・脚の比率）",
+              "file": "01_人物五面図/立位五面図.png",
+              "src": "media/ig_female_2/ig2_02.webp"
+            },
+            {
+              "label": "着座五面図（座ったときの体格・姿勢・腿と足の見え方）",
+              "file": "01_人物五面図/着座五面図.png",
+              "src": "media/ig_female_2/ig2_03.webp"
+            }
+          ]
+        },
+        {
+          "name": "髪型",
+          "items": [
+            {
+              "label": "下ろし髪（立位正面からの切り出し。標準の髪型）",
+              "file": "02_髪型/01_下ろし髪_立位正面から.png",
+              "src": "media/ig_female_2/ig2_04.webp"
+            },
+            {
+              "label": "低いひとつ結び・正面の色（肌色を揃えて確認した正面に限る）",
+              "file": "02_髪型/ひとつ結び_肌色確認.png",
+              "src": "media/ig_female_2/ig2_05.webp"
+            },
+            {
+              "label": "ハーフアップ・正面（顔の印象を確認した正面に限る）",
+              "file": "02_髪型/ハーフアップ_正面確認.png",
+              "src": "media/ig_female_2/ig2_06.webp"
+            }
+          ]
+        },
+        {
+          "name": "表情",
+          "items": [
+            {
+              "label": "作業中の表情（顔の印象と作業中の視線を確認した版）",
+              "file": "03_表情/作業中_表情確認.png",
+              "src": "media/ig_female_2/ig2_07.webp"
+            },
+            {
+              "label": "軽い微笑み（確認済み顔五面図の正面を使った微笑み）",
+              "file": "03_表情/03_軽い微笑み.png",
+              "src": "media/ig_female_2/ig2_08.webp"
+            },
+            {
+              "label": "笑顔",
+              "file": "03_表情/笑顔_確認案.png",
+              "src": "media/ig_female_2/ig2_09.webp"
+            }
+          ]
+        },
+        {
+          "name": "手元と足元",
+          "items": [
+            {
+              "label": "手元・足元の5カット（手の甲・ひら・右手斜め、両足正面・片足内側）",
+              "file": "04_手元と足元/手元と足元_5カット.png",
+              "src": "media/ig_female_2/ig2_10.webp"
+            }
+          ]
+        },
+        {
+          "name": "投稿衣装",
+          "items": [
+            {
+              "label": "衣装1・デニム全身（衣装1の上下・靴の組み合わせ）",
+              "file": "05_投稿衣装/淡色ストレートデニム_全身.png",
+              "src": "media/ig_female_2/ig2_11.webp"
+            },
+            {
+              "label": "衣装1・立位五面図",
+              "file": "05_投稿衣装/淡色デニムの投稿服_立位五面図.png",
+              "src": "media/ig_female_2/ig2_12.webp"
+            },
+            {
+              "label": "衣装1・上半身着座（採用した胸元の開き・羽織り方）",
+              "file": "05_投稿衣装/投稿時のUネックと羽織り_着座.png",
+              "src": "media/ig_female_2/ig2_13.webp"
+            },
+            {
+              "label": "衣装1・上半身の服単体（Uネックと羽織りの色・素材・形）",
+              "file": "05_投稿衣装/投稿時のUネックと羽織り_服単体.png",
+              "src": "media/ig_female_2/ig2_14.webp"
+            },
+            {
+              "label": "衣装2・スカート全身（4枚比較の右端。上下・靴・シャツの掛かり方）",
+              "file": "05_投稿衣装/A_元の立位で胸周り再調整.png",
+              "src": "media/ig_female_2/ig2_15.webp"
+            }
+          ]
+        },
+        {
+          "name": "MacBook",
+          "items": [
+            {
+              "label": "Mac・外観と手元",
+              "file": "06_MacBook/外観と手元.jpg",
+              "src": "media/ig_female_2/ig2_16.webp"
+            },
+            {
+              "label": "Mac・天板と前端",
+              "file": "06_MacBook/天板と前端.jpg",
+              "src": "media/ig_female_2/ig2_17.webp"
+            },
+            {
+              "label": "Mac・開いた正面",
+              "file": "06_MacBook/開いた正面.jpg",
+              "src": "media/ig_female_2/ig2_18.webp"
+            },
+            {
+              "label": "Mac・日本語キーボード",
+              "file": "06_MacBook/日本語キーボード.jpg",
+              "src": "media/ig_female_2/ig2_19.webp"
+            }
+          ]
+        },
+        {
+          "name": "iPhoneケース",
+          "items": [
+            {
+              "label": "ケース・装着背面",
+              "file": "07_iPhoneケース/02_Coeur参照_ローズ_装着背面.png",
+              "src": "media/ig_female_2/ig2_20.webp"
+            },
+            {
+              "label": "ケース・背面斜め",
+              "file": "07_iPhoneケース/背面斜め.png",
+              "src": "media/ig_female_2/ig2_21.webp"
+            },
+            {
+              "label": "ケース・真横",
+              "file": "07_iPhoneケース/真横.png",
+              "src": "media/ig_female_2/ig2_22.webp"
+            },
+            {
+              "label": "ケース・画面側斜め",
+              "file": "07_iPhoneケース/画面側斜め.png",
+              "src": "media/ig_female_2/ig2_23.webp"
+            },
+            {
+              "label": "ケース・4方向一覧",
+              "file": "07_iPhoneケース/4方向の比較.jpg",
+              "src": "media/ig_female_2/ig2_24.webp"
+            }
+          ]
+        }
+      ],
+      "docs": [
+        {
+          "title": "00_正本案内.md",
+          "file": "00_正本案内.md",
+          "content": "# Instagram 女性AI演者 2人目\n2026年12月8日確定。人物・衣装・小物について、下表の用途で参照する。\n[意思決定 確定方針](（内部リンク省略） ／ [元の制作チャット](（制作スレッド記録）\n\n[画像一覧](00_画像一覧.jpg) ／ [原寸・出所・SHA-256の目録](01_確定リファレンス/00_正本目録.tsv) ／ [次の制作で使う判断軸](02_仕様書と制作判断軸.md)\n\n| 種類 | 原寸画像 | 参照する範囲 |\n|---|---|---|\n| 人物五面図 | [顔五面図・第3稿](01_%E7%A2%BA%E5%AE%9A%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9/01_%E4%BA%BA%E7%89%A9%E4%BA%94%E9%9D%A2%E5%9B%B3/%E9%A1%94%E4%BA%94%E9%9D%A2%E5%9B%B3.png) | 顔・化粧・肌の赤み・輪郭の基準 |\n| 人物五面図 | [立位五面図](01_%E7%A2%BA%E5%AE%9A%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9/01_%E4%BA%BA%E7%89%A9%E4%BA%94%E9%9D%A2%E5%9B%B3/%E7%AB%8B%E4%BD%8D%E4%BA%94%E9%9D%A2%E5%9B%B3.png) | 立ったときの体格・肩幅・胸腰・脚の比率 |\n| 人物五面図 | [着座五面図](01_%E7%A2%BA%E5%AE%9A%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9/01_%E4%BA%BA%E7%89%A9%E4%BA%94%E9%9D%A2%E5%9B%B3/%E7%9D%80%E5%BA%A7%E4%BA%94%E9%9D%A2%E5%9B%B3.png) | 座ったときの体格・姿勢・腿と足の見え方 |\n| 髪型 | [下ろし髪](01_%E7%A2%BA%E5%AE%9A%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9/02_%E9%AB%AA%E5%9E%8B/01_%E4%B8%8B%E3%82%8D%E3%81%97%E9%AB%AA_%E7%AB%8B%E4%BD%8D%E6%AD%A3%E9%9D%A2%E3%81%8B%E3%82%89.png) | 立位正面からの切り出し。標準の髪型 |\n| 髪型 | [低いひとつ結び・正面の色](01_%E7%A2%BA%E5%AE%9A%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9/02_%E9%AB%AA%E5%9E%8B/%E3%81%B2%E3%81%A8%E3%81%A4%E7%B5%90%E3%81%B3_%E8%82%8C%E8%89%B2%E7%A2%BA%E8%AA%8D.png) | 肌色を揃えて確認した正面に限る |\n| 髪型 | [ハーフアップ・正面](01_%E7%A2%BA%E5%AE%9A%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9/02_%E9%AB%AA%E5%9E%8B/%E3%83%8F%E3%83%BC%E3%83%95%E3%82%A2%E3%83%83%E3%83%97_%E6%AD%A3%E9%9D%A2%E7%A2%BA%E8%AA%8D.png) | 顔の印象を確認した正面に限る |\n| 表情 | [作業中の表情](01_%E7%A2%BA%E5%AE%9A%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9/03_%E8%A1%A8%E6%83%85/%E4%BD%9C%E6%A5%AD%E4%B8%AD_%E8%A1%A8%E6%83%85%E7%A2%BA%E8%AA%8D.png) | 顔の印象と作業中の視線を確認した版 |\n| 表情 | [軽い微笑み](01_%E7%A2%BA%E5%AE%9A%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9/03_%E8%A1%A8%E6%83%85/03_%E8%BB%BD%E3%81%84%E5%BE%AE%E7%AC%91%E3%81%BF.png) | 確認済み顔五面図の正面を使った微笑み |\n| 表情 | [笑顔](01_%E7%A2%BA%E5%AE%9A%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9/03_%E8%A1%A8%E6%83%85/%E7%AC%91%E9%A1%94_%E7%A2%BA%E8%AA%8D%E6%A1%88.png) | 口角と小鼻から頬へのつながりを修正後、単体でOK |\n| 手元と足元 | [手元・足元の5カット](01_%E7%A2%BA%E5%AE%9A%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9/04_%E6%89%8B%E5%85%83%E3%81%A8%E8%B6%B3%E5%85%83/%E6%89%8B%E5%85%83%E3%81%A8%E8%B6%B3%E5%85%83_5%E3%82%AB%E3%83%83%E3%83%88.png) | 手の甲・ひら・右手斜め、両足正面・片足内側 |\n| 投稿衣装 | [衣装1・デニム全身](01_%E7%A2%BA%E5%AE%9A%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9/05_%E6%8A%95%E7%A8%BF%E8%A1%A3%E8%A3%85/%E6%B7%A1%E8%89%B2%E3%82%B9%E3%83%88%E3%83%AC%E3%83%BC%E3%83%88%E3%83%87%E3%83%8B%E3%83%A0_%E5%85%A8%E8%BA%AB.png) | 衣装1の上下・靴の組み合わせ |\n| 投稿衣装 | [衣装1・立位五面図](01_%E7%A2%BA%E5%AE%9A%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9/05_%E6%8A%95%E7%A8%BF%E8%A1%A3%E8%A3%85/%E6%B7%A1%E8%89%B2%E3%83%87%E3%83%8B%E3%83%A0%E3%81%AE%E6%8A%95%E7%A8%BF%E6%9C%8D_%E7%AB%8B%E4%BD%8D%E4%BA%94%E9%9D%A2%E5%9B%B3.png) | 指定された衣装1の多方向着用資料。体格は人物五面図を優先 |\n| 投稿衣装 | [衣装1・上半身着座](01_%E7%A2%BA%E5%AE%9A%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9/05_%E6%8A%95%E7%A8%BF%E8%A1%A3%E8%A3%85/%E6%8A%95%E7%A8%BF%E6%99%82%E3%81%AEU%E3%83%8D%E3%83%83%E3%82%AF%E3%81%A8%E7%BE%BD%E7%B9%94%E3%82%8A_%E7%9D%80%E5%BA%A7.png) | 採用した胸元の開き・羽織り方 |\n| 投稿衣装 | [衣装1・上半身の服単体](01_%E7%A2%BA%E5%AE%9A%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9/05_%E6%8A%95%E7%A8%BF%E8%A1%A3%E8%A3%85/%E6%8A%95%E7%A8%BF%E6%99%82%E3%81%AEU%E3%83%8D%E3%83%83%E3%82%AF%E3%81%A8%E7%BE%BD%E7%B9%94%E3%82%8A_%E6%9C%8D%E5%8D%98%E4%BD%93.png) | Uネックと羽織りの色・素材・形 |\n| 投稿衣装 | [衣装2・スカート全身](01_%E7%A2%BA%E5%AE%9A%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9/05_%E6%8A%95%E7%A8%BF%E8%A1%A3%E8%A3%85/A_%E5%85%83%E3%81%AE%E7%AB%8B%E4%BD%8D%E3%81%A7%E8%83%B8%E5%91%A8%E3%82%8A%E5%86%8D%E8%AA%BF%E6%95%B4.png) | 4枚比較の右端。上下・靴・シャツの掛かり方 |\n| MacBook | [Mac・外観と手元](01_%E7%A2%BA%E5%AE%9A%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9/06_MacBook/%E5%A4%96%E8%A6%B3%E3%81%A8%E6%89%8B%E5%85%83.jpg) | 最初に提示したApple公式画像の切り抜き組。外観と手元 |\n| MacBook | [Mac・天板と前端](01_%E7%A2%BA%E5%AE%9A%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9/06_MacBook/%E5%A4%A9%E6%9D%BF%E3%81%A8%E5%89%8D%E7%AB%AF.jpg) | 最初に提示したApple公式画像の切り抜き組。天板と前端 |\n| MacBook | [Mac・開いた正面](01_%E7%A2%BA%E5%AE%9A%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9/06_MacBook/%E9%96%8B%E3%81%84%E3%81%9F%E6%AD%A3%E9%9D%A2.jpg) | 最初に提示したApple公式画像の切り抜き組。開いた正面 |\n| MacBook | [Mac・日本語キーボード](01_%E7%A2%BA%E5%AE%9A%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9/06_MacBook/%E6%97%A5%E6%9C%AC%E8%AA%9E%E3%82%AD%E3%83%BC%E3%83%9C%E3%83%BC%E3%83%89.jpg) | 最初に提示したApple公式画像の切り抜き組。日本語キーボード |\n| iPhoneケース | [ケース・装着背面](01_%E7%A2%BA%E5%AE%9A%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9/07_iPhone%E3%82%B1%E3%83%BC%E3%82%B9/02_Coeur%E5%8F%82%E7%85%A7_%E3%83%AD%E3%83%BC%E3%82%BA_%E8%A3%85%E7%9D%80%E8%83%8C%E9%9D%A2.png) | 実在するCoeurのケースを参照して作成した演者用小物の外観基準 |\n| iPhoneケース | [ケース・背面斜め](01_%E7%A2%BA%E5%AE%9A%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9/07_iPhone%E3%82%B1%E3%83%BC%E3%82%B9/%E8%83%8C%E9%9D%A2%E6%96%9C%E3%82%81.png) | 装着背面から展開した演者用の角度資料。実物の寸法は未確認 |\n| iPhoneケース | [ケース・真横](01_%E7%A2%BA%E5%AE%9A%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9/07_iPhone%E3%82%B1%E3%83%BC%E3%82%B9/%E7%9C%9F%E6%A8%AA.png) | 装着背面から展開した演者用の角度資料。実物の寸法は未確認 |\n| iPhoneケース | [ケース・画面側斜め](01_%E7%A2%BA%E5%AE%9A%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9/07_iPhone%E3%82%B1%E3%83%BC%E3%82%B9/%E7%94%BB%E9%9D%A2%E5%81%B4%E6%96%9C%E3%82%81.png) | 装着背面から展開した演者用の角度資料。実物の寸法は未確認 |\n| iPhoneケース | [ケース・4方向一覧](01_%E7%A2%BA%E5%AE%9A%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9/07_iPhone%E3%82%B1%E3%83%BC%E3%82%B9/4%E6%96%B9%E5%90%91%E3%81%AE%E6%AF%94%E8%BC%83.jpg) | 装着背面から展開した演者用の角度資料。実物の寸法は未確認 |\n"
+        },
+        {
+          "title": "02_仕様書と制作判断軸.md",
+          "file": "02_仕様書と制作判断軸.md",
+          "content": "# 二人目を別カットで使うとき\n\n## 人物像と投稿時の見せ方\n本人発言の要旨。普段も化粧をする地味めの女性。投稿では胸元のゆるさや肌の見え方を少し意識する。仕事やホテルでの生活との取り合わせで、見る人に「なんでこんな人がこういう生活できてるんだろう」という軽い引っ掛かりが生まれることを狙う。実際の資金源や視聴者の反応は設定・検証していない。候補Cは人物全体の印象、顔比較の中央は顔立ちと化粧、投稿時の候補Eは見せ方を探る際の目安だった。現在の制作では確定した画像を入力する。\n\n## 顔・身体・表情\n顔の寄りには顔五面図第3稿の該当角度を使う。立位・着座は身体の比率・姿勢・衣服の乗り方を見る。全身画を顔色の基準にすると、頬の赤み、顔の細部、化粧の強さが変わる。髪型を変えた2枚を同じ大きさで並べ、相互の頬・顎・首の赤みを見る。目が大きくなったり顔が整いすぎたりしていないかも顔五面図と照合する。\n笑顔では小鼻の脇から頬・ほうれい線・口角までを一続きで見る。唇の端の二重線や、元の微笑みのくぼみが残る合成は使わない。表情の正本は作業中・軽い微笑み・笑顔の3用途。穏やかな真顔、まとめ髪の後ろ斜めは未確定。\n\n## 投稿衣装\n1. 生成りのUネック、ブルーグレーの羽織り、淡色ストレートデニム、黒のサンダル。上半身の着座資料では胸元の開きと羽織りの落ち方、全身図では腰回りから靴までの組み合わせを見る。\n2. 生成りのレースキャミ、グレージュのシアーシャツ、墨紺のナロースカート、黒のサンダル。本人が4枚比較の右端と特定した「A_元の立位で胸周り再調整.png」を使う。シルエットを揃えるため、身体の胸や下半身を描き替えたり、シャツを張らせたりしない。\n\n## 仕事用PCとスマホ\nMacBook Neoはブラッシュ。天板・前端は閉じた資料、開いた正面は画面のふち、日本語配列・キー周りは専用画像を見る。本人指定のApple公式画像由来の初回セット。\niPhoneはローズ色のリボンケースを装着した背面が基準。背面斜め・真横・画面側斜めは同一小物を生成に使うための補助。4方向一覧で向きを選び、寄りの生成には必要な方向の単体を渡す。参照した実在製品は[Coeurの商品ページ](https://coeur-u.com/items/665c541ac60d690bcc8f5efe)。追加角度は生成による外観資料で、実機の採寸資料ではない。\n\n## 一人目から引き継いだ使い方\n顔、立位、着座を順番に確認し、変更するたびに用途に合う正本へ戻る。衣装単体と着用図を使い分け、寄りの顔、手足、キーボード、スマホには該当部位の元画像を渡す。新しい角度は必要なものを一つずつ確認する。部屋・ホテル・背景、カット別の開始画はこのセットの対象外。\n\n[画像ごとの採用範囲・原寸画像](00_正本案内.md) ／ [一人目の仕様と判断軸](../Instagram女性_AI演者1人目/02_仕様書と制作判断軸.md)\n"
+        }
+      ],
+      "worklogs": [
+        {
+          "date": "2026-12-08",
+          "action": "メタ環境『AI演者（仮）』フォルダ新設・Instagram女性 2人目（確定24枚）登録",
+          "actor": "Gemini（映像素材ライブラリ統括）",
+          "used_refs": "人物五面図3・髪型3・表情3・手足1・投稿衣装5・MacBook 4・iPhoneケース5（全24枚）",
+          "detail": "メタ環境配下の『AI演者（仮）』フォルダ内にInstagram女性 2人目のカテゴリを新設し、7分類・全24枚の確定リファレンスと用途別参照ルール・作業ログを配備。",
+          "note": "顔の寄りには顔五面図第3稿、体格・姿勢には立位／着座五面図を優先し、全身画を顔色や化粧濃度の基準に流用しない。",
+          "status": "反映済"
+        },
+        {
+          "date": "2026-12-08",
+          "action": "Instagram女性 2人目 確定リファレンス全24枚の正本確定・判断軸整備",
+          "actor": "Codex（リファレンス整備）",
+          "used_refs": "01_確定リファレンス/00_正本目録.tsv（全24枚ハッシュ照合済）",
+          "detail": "普段も化粧をする地味めの女性像を基準に、人物五面図3枚・髪型3種・表情3種（作業中・軽い微笑み・笑顔）・手足5カット・投稿衣装2系統・MacBook Neoブラッシュ4枚・ローズ色リボンiPhoneケース5枚を確定。",
+          "note": "笑顔は小鼻の脇から頬・口角までを一続きで確認し、唇端の二重線や元表情のくぼみが残る合成は使わない。",
+          "status": "承認済"
+        }
+      ],
+      "count": 24
+    }
+  ],
+  "folders": [
+    {
+      "id": "depure",
+      "title": "でぷれさん素材",
+      "page_title": "でぷれさん素材｜メタ環境（リファレンス・制作フロー）",
+      "badge": "キャラクター別メタ環境",
+      "description": "ミニキャラ（口パク・全身アクション・掛け合い）、Vtuber（口パク・ポーズ）、マイクラキャラ・マイクラ映像・もしもシリーズ、YouTube抽出素材のリファレンス・制作フロー・作業ログです。",
+      "editor_url": "../../depure/",
+      "editor_label": "でぷれさん素材ライブラリ（編集者用棚）",
+      "drive_url": "https://drive.google.com/drive/folders/1ljAiln6FzNJMV0f6FgKHu9jVSlefKxDA"
+    },
+    {
+      "id": "common",
+      "title": "共通素材",
+      "page_title": "共通素材｜メタ環境（リファレンス・制作フロー）",
+      "badge": "共通メタ環境",
+      "description": "イメージ補完（イメージ強化UI・アイコン・Claude Codeキャラ・Claude Codeステッカー）と、背景動画のリファレンス・制作フロー・作業ログです。",
+      "editor_url": "../../common/",
+      "editor_label": "共通素材ライブラリ（編集者用棚）",
+      "drive_url": "https://drive.google.com/drive/folders/1ljAiln6FzNJMV0f6FgKHu9jVSlefKxDA"
+    },
+    {
+      "id": "actors",
+      "title": "AI演者（仮）",
+      "page_title": "AI演者（仮）｜メタ環境（リファレンス・制作フロー）",
+      "badge": "実写系AI演者・外部提示用",
+      "description": "実写系AI演者（Instagram女性 1人目・2人目）の人物五面図・表情・衣装・小物リファレンスと制作フロー・作業ログです（外部打ち合わせ・セミナー提示実例対応）。",
+      "editor_url": "",
+      "editor_label": "",
+      "drive_url": "https://drive.google.com/drive/folders/1b_d-DJbbxhfe-EDGSrjnt-SK4vBAi2fS"
     }
   ]
 }
