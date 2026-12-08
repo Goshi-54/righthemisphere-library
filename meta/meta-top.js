@@ -13,7 +13,7 @@
     return;
   }
   try {
-    const hub = await (await fetch("../data/hub.json?v=20261208e")).json();
+    const hub = await (await fetch("../data/hub.json?v=20261208f")).json();
     const btn = document.getElementById("drive-meta-top");
     if (btn && hub.links && hub.links.drive_meta_root) {
       btn.href = hub.links.drive_meta_root;

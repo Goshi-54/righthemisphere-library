@@ -15,7 +15,7 @@
 
   let HUB;
   try {
-    const res = await fetch("../../data/hub.json?v=20261208e");
+    const res = await fetch("../../data/hub.json?v=20261208f");
     HUB = await res.json();
   } catch (e) {
     document.getElementById("panel").textContent = "データを読み込めませんでした。";
