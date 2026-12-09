@@ -1,5 +1,5 @@
 (async () => {
-  const VER = "20261209g";
+  const VER = "20261209h";
   const raw = decodeURIComponent((window.location.hash || "").slice(1));
   const map = {
     minichara: "depure", minichara_lip: "depure", minichara_body: "depure", minichara_sticker_full: "depure", minichara_sticker_upper: "depure", minichara_duet: "depure",

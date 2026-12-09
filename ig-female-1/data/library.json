@@ -6,63 +6,78 @@
       "id": "pc",
       "group": "日常・ホテル・PC",
       "label": "PC・スマホ作業",
-      "count": 39
+      "count": 41
     },
     {
       "id": "hotel",
       "group": "日常・ホテル・PC",
       "label": "ホテル客室・ラウンジ",
-      "count": 18
+      "count": 19
     },
     {
       "id": "resort",
       "group": "日常・ホテル・PC",
       "label": "沖縄リゾート・窓辺",
-      "count": 7
+      "count": 8
     },
     {
       "id": "outdoor",
       "group": "日常・ホテル・PC",
       "label": "海辺・公園・街歩き",
-      "count": 31
+      "count": 37
     },
     {
       "id": "europe",
       "group": "旅行・海外ロケ",
       "label": "パリ・スイス街並み",
       "travel_only": true,
-      "count": 17
+      "count": 23
     },
     {
       "id": "asia",
       "group": "旅行・海外ロケ",
       "label": "台湾・アジア街歩き",
       "travel_only": true,
-      "count": 16
+      "count": 22
     },
     {
       "id": "nature",
       "group": "旅行・海外ロケ",
       "label": "自然・大滝・山里",
       "travel_only": true,
-      "count": 19
+      "count": 24
     },
     {
       "id": "local",
       "group": "旅行・海外ロケ",
       "label": "福岡タワー・屋台・温浴",
       "travel_only": true,
-      "count": 10
+      "count": 13
     },
     {
       "id": "reserve",
       "group": "予備カット",
       "label": "条件付き予備",
       "reserve": true,
-      "count": 34
+      "count": 38
     }
   ],
   "素材": [
+    {
+      "id": "IGW_No026_v039",
+      "tab": "outdoor",
+      "tier_group": "a1",
+      "名前": "海沿いで風に揺れ振り返る笑顔",
+      "説明": "海沿いで風に髪がなびく中カメラへ振り返り微笑む中景",
+      "場所": "公園・街歩き",
+      "画角": "寄り",
+      "秒数": 3.5,
+      "推奨": true,
+      "備考": "",
+      "ファイル": "IGW_No026_v039.mp4",
+      "src": "media/clips/IGW_No026_v039.mp4",
+      "poster": "media/posters/IGW_No026_v039.webp"
+    },
     {
       "id": "IGW_No029_v045",
       "tab": "outdoor",
@@ -139,6 +154,36 @@
       "poster": "media/posters/IGW_No040_v053.webp"
     },
     {
+      "id": "IGW_No044_v054",
+      "tab": "asia",
+      "tier_group": "a2",
+      "名前": "台北夕景を背に振り返り微笑む",
+      "説明": "展望台で夕暮れの台北101を背に振り返り微笑む中景",
+      "場所": "台湾・台北",
+      "画角": "中景",
+      "秒数": 2.5,
+      "推奨": true,
+      "備考": "",
+      "ファイル": "IGW_No044_v054.mp4",
+      "src": "media/clips/IGW_No044_v054.mp4",
+      "poster": "media/posters/IGW_No044_v054.webp"
+    },
+    {
+      "id": "IGW_No046_v055",
+      "tab": "asia",
+      "tier_group": "a2",
+      "名前": "寺院回廊を歩き天井を見上げる",
+      "説明": "寺院の回廊を歩きながら天井装飾を見上げる引き",
+      "場所": "台湾・台北",
+      "画角": "中景",
+      "秒数": 4.5,
+      "推奨": true,
+      "備考": "",
+      "ファイル": "IGW_No046_v055.mp4",
+      "src": "media/clips/IGW_No046_v055.mp4",
+      "poster": "media/posters/IGW_No046_v055.webp"
+    },
+    {
       "id": "IGW_No048_v055",
       "tab": "asia",
       "tier_group": "a2",
@@ -152,6 +197,36 @@
       "ファイル": "IGW_No048_v055.mp4",
       "src": "media/clips/IGW_No048_v055.mp4",
       "poster": "media/posters/IGW_No048_v055.webp"
+    },
+    {
+      "id": "IGW_No067_v067",
+      "tab": "europe",
+      "tier_group": "a2",
+      "名前": "夕焼けの山頂を眺める肩越し",
+      "説明": "山頂で夕焼け空と山並みを眺める後ろ姿の肩越し寄り",
+      "場所": "スイス・湖畔",
+      "画角": "寄り",
+      "秒数": 4.7,
+      "推奨": true,
+      "備考": "",
+      "ファイル": "IGW_No067_v067.mp4",
+      "src": "media/clips/IGW_No067_v067.mp4",
+      "poster": "media/posters/IGW_No067_v067.webp"
+    },
+    {
+      "id": "IGW_No080_v072",
+      "tab": "outdoor",
+      "tier_group": "a1",
+      "名前": "清流の木漏れ日遊歩道を歩く",
+      "説明": "清流沿いの木漏れ日遊歩道を正面へ自然に歩いてくる引き",
+      "場所": "山里・渓流",
+      "画角": "中景",
+      "秒数": 3.8,
+      "推奨": true,
+      "備考": "",
+      "ファイル": "IGW_No080_v072.mp4",
+      "src": "media/clips/IGW_No080_v072.mp4",
+      "poster": "media/posters/IGW_No080_v072.webp"
     },
     {
       "id": "IGW_No093_v081",
@@ -289,6 +364,21 @@
       "poster": "media/posters/IGW_P2_R020_s02.webp"
     },
     {
+      "id": "IGW_No001_v006",
+      "tab": "hotel",
+      "tier_group": "a1",
+      "名前": "高層窓際で珈琲を飲み外を見る",
+      "説明": "高層ビル群を背景に窓際テーブルでコーヒーを飲み外を眺める引き",
+      "場所": "東京ホテル",
+      "画角": "引き",
+      "秒数": 4.4,
+      "推奨": false,
+      "備考": "",
+      "ファイル": "IGW_No001_v006.mp4",
+      "src": "media/clips/IGW_No001_v006.mp4",
+      "poster": "media/posters/IGW_No001_v006.webp"
+    },
+    {
       "id": "IGW_No002_v006",
       "tab": "pc",
       "tier_group": "a1",
@@ -349,6 +439,36 @@
       "poster": "media/posters/IGW_No007_v008.webp"
     },
     {
+      "id": "IGW_No009_v013",
+      "tab": "pc",
+      "tier_group": "a1",
+      "名前": "室内デスクでのPC作業上半身",
+      "説明": "クラシカルな室内デスクでノートPCを操作する上半身",
+      "場所": "パリホテル",
+      "画角": "寄り",
+      "秒数": 2.6,
+      "推奨": false,
+      "備考": "",
+      "ファイル": "IGW_No009_v013.mp4",
+      "src": "media/clips/IGW_No009_v013.mp4",
+      "poster": "media/posters/IGW_No009_v013.webp"
+    },
+    {
+      "id": "IGW_No010_v013",
+      "tab": "europe",
+      "tier_group": "a2",
+      "名前": "サロンで肩越しにスマホ操作",
+      "説明": "クラシカルなサロンで肩越しにスマホを操作する中景",
+      "場所": "パリホテル",
+      "画角": "中景",
+      "秒数": 3.6,
+      "推奨": false,
+      "備考": "",
+      "ファイル": "IGW_No010_v013.mp4",
+      "src": "media/clips/IGW_No010_v013.mp4",
+      "poster": "media/posters/IGW_No010_v013.webp"
+    },
+    {
       "id": "IGW_No011_v013",
       "tab": "europe",
       "tier_group": "a2",
@@ -377,6 +497,36 @@
       "ファイル": "IGW_No012_v016.mp4",
       "src": "media/clips/IGW_No012_v016.mp4",
       "poster": "media/posters/IGW_No012_v016.webp"
+    },
+    {
+      "id": "IGW_No013_v016",
+      "tab": "pc",
+      "tier_group": "a1",
+      "名前": "テラス席でノートPC操作寄り",
+      "説明": "開放的なテラス席でノートPCを操作する寄り",
+      "場所": "沖縄ヴィラ",
+      "画角": "寄り",
+      "秒数": 2.4,
+      "推奨": false,
+      "備考": "",
+      "ファイル": "IGW_No013_v016.mp4",
+      "src": "media/clips/IGW_No013_v016.mp4",
+      "poster": "media/posters/IGW_No013_v016.webp"
+    },
+    {
+      "id": "IGW_No016_v018",
+      "tab": "resort",
+      "tier_group": "a1",
+      "名前": "海の見える窓辺チェアで微笑む",
+      "説明": "海が見える窓辺のラタンチェアでくつろぎ微笑む引き",
+      "場所": "沖縄ヴィラ",
+      "画角": "中景",
+      "秒数": 4.5,
+      "推奨": false,
+      "備考": "",
+      "ファイル": "IGW_No016_v018.mp4",
+      "src": "media/clips/IGW_No016_v018.mp4",
+      "poster": "media/posters/IGW_No016_v018.webp"
     },
     {
       "id": "IGW_No018_v027",
@@ -409,6 +559,21 @@
       "poster": "media/posters/IGW_No020_v027.webp"
     },
     {
+      "id": "IGW_No022_v031",
+      "tab": "reserve",
+      "tier_group": "reserve",
+      "名前": "水辺の公園ベンチで穏やか笑顔",
+      "説明": "水辺の公園ベンチに座り穏やかに微笑む引き",
+      "場所": "海辺・散策",
+      "画角": "中景",
+      "秒数": 2.7,
+      "推奨": false,
+      "備考": "予備テイク",
+      "ファイル": "IGW_No022_v031.mp4",
+      "src": "media/clips/IGW_No022_v031.mp4",
+      "poster": "media/posters/IGW_No022_v031.webp"
+    },
+    {
       "id": "IGW_No023_v031",
       "tab": "reserve",
       "tier_group": "reserve",
@@ -422,6 +587,21 @@
       "ファイル": "IGW_No023_v031.mp4",
       "src": "media/clips/IGW_No023_v031.mp4",
       "poster": "media/posters/IGW_No023_v031.webp"
+    },
+    {
+      "id": "IGW_No025_v039",
+      "tab": "reserve",
+      "tier_group": "reserve",
+      "名前": "木漏れ日の並木道を歩く後ろ姿",
+      "説明": "木漏れ日の並木道をミントシャツの後ろ姿で歩く引き",
+      "場所": "公園・街歩き",
+      "画角": "中景",
+      "秒数": 3.8,
+      "推奨": false,
+      "備考": "予備テイク",
+      "ファイル": "IGW_No025_v039.mp4",
+      "src": "media/clips/IGW_No025_v039.mp4",
+      "poster": "media/posters/IGW_No025_v039.webp"
     },
     {
       "id": "IGW_No027_v039",
@@ -484,6 +664,36 @@
       "poster": "media/posters/IGW_No036_v050.webp"
     },
     {
+      "id": "IGW_No038_v053",
+      "tab": "outdoor",
+      "tier_group": "a1",
+      "名前": "浜辺の階段に座りこちらを見る",
+      "説明": "砂浜の階段に座って穏やかにカメラを見つめる引き",
+      "場所": "国内・海辺",
+      "画角": "引き",
+      "秒数": 3.6,
+      "推奨": false,
+      "備考": "",
+      "ファイル": "IGW_No038_v053.mp4",
+      "src": "media/clips/IGW_No038_v053.mp4",
+      "poster": "media/posters/IGW_No038_v053.webp"
+    },
+    {
+      "id": "IGW_No039_v053",
+      "tab": "outdoor",
+      "tier_group": "a1",
+      "名前": "波打ち際を正面へ歩く全身引き",
+      "説明": "波打ち際をカメラ側へ自然に歩いてくる全身引き",
+      "場所": "国内・海辺",
+      "画角": "引き",
+      "秒数": 3.5,
+      "推奨": false,
+      "備考": "",
+      "ファイル": "IGW_No039_v053.mp4",
+      "src": "media/clips/IGW_No039_v053.mp4",
+      "poster": "media/posters/IGW_No039_v053.webp"
+    },
+    {
       "id": "IGW_No042_v054",
       "tab": "asia",
       "tier_group": "a2",
@@ -529,6 +739,21 @@
       "poster": "media/posters/IGW_No047_v055.webp"
     },
     {
+      "id": "IGW_No049_v056",
+      "tab": "asia",
+      "tier_group": "a2",
+      "名前": "門前広場を歩き振り返り微笑む",
+      "説明": "広場を歩きながら自然に振り返って微笑む引き",
+      "場所": "台湾・台北",
+      "画角": "引き",
+      "秒数": 2.7,
+      "推奨": false,
+      "備考": "",
+      "ファイル": "IGW_No049_v056.mp4",
+      "src": "media/clips/IGW_No049_v056.mp4",
+      "poster": "media/posters/IGW_No049_v056.webp"
+    },
+    {
       "id": "IGW_No052_v056",
       "tab": "asia",
       "tier_group": "a2",
@@ -559,6 +784,36 @@
       "poster": "media/posters/IGW_No054_v058.webp"
     },
     {
+      "id": "IGW_No055_v058",
+      "tab": "asia",
+      "tier_group": "a2",
+      "名前": "彫刻柱の回廊を歩き見上げる",
+      "説明": "寺院回廊の柱横を歩きながら天井を見上げる中景",
+      "場所": "台湾・台北",
+      "画角": "中景",
+      "秒数": 2.5,
+      "推奨": false,
+      "備考": "",
+      "ファイル": "IGW_No055_v058.mp4",
+      "src": "media/clips/IGW_No055_v058.mp4",
+      "poster": "media/posters/IGW_No055_v058.webp"
+    },
+    {
+      "id": "IGW_No056_v058",
+      "tab": "asia",
+      "tier_group": "a2",
+      "名前": "台北夜景で髪をかけ振り返る",
+      "説明": "台北夜景を背に髪を耳にかけ振り返り微笑む中景",
+      "場所": "台湾・台北",
+      "画角": "中景",
+      "秒数": 3.7,
+      "推奨": false,
+      "備考": "",
+      "ファイル": "IGW_No056_v058.mp4",
+      "src": "media/clips/IGW_No056_v058.mp4",
+      "poster": "media/posters/IGW_No056_v058.webp"
+    },
+    {
       "id": "IGW_No057_v059",
       "tab": "asia",
       "tier_group": "a2",
@@ -574,6 +829,21 @@
       "poster": "media/posters/IGW_No057_v059.webp"
     },
     {
+      "id": "IGW_No061_v066",
+      "tab": "europe",
+      "tier_group": "a2",
+      "名前": "滝と清流を背に頬杖で微笑む",
+      "説明": "滝とシャレー・清流を背に頬杖をついて微笑む横顔",
+      "場所": "スイス・湖畔",
+      "画角": "寄り",
+      "秒数": 2.3,
+      "推奨": false,
+      "備考": "",
+      "ファイル": "IGW_No061_v066.mp4",
+      "src": "media/clips/IGW_No061_v066.mp4",
+      "poster": "media/posters/IGW_No061_v066.webp"
+    },
+    {
       "id": "IGW_No062_v066",
       "tab": "europe",
       "tier_group": "a2",
@@ -587,6 +857,21 @@
       "ファイル": "IGW_No062_v066.mp4",
       "src": "media/clips/IGW_No062_v066.mp4",
       "poster": "media/posters/IGW_No062_v066.webp"
+    },
+    {
+      "id": "IGW_No063_v066",
+      "tab": "reserve",
+      "tier_group": "reserve",
+      "名前": "湖畔テラスで珈琲を飲み微笑む",
+      "説明": "シャレーが見えるテラス席でコーヒーを飲み微笑む中景",
+      "場所": "スイス・湖畔",
+      "画角": "中景",
+      "秒数": 3.6,
+      "推奨": false,
+      "備考": "予備テイク",
+      "ファイル": "IGW_No063_v066.mp4",
+      "src": "media/clips/IGW_No063_v066.mp4",
+      "poster": "media/posters/IGW_No063_v066.webp"
     },
     {
       "id": "IGW_No064_v066",
@@ -619,6 +904,66 @@
       "poster": "media/posters/IGW_No065_v067.webp"
     },
     {
+      "id": "IGW_No066_v067",
+      "tab": "europe",
+      "tier_group": "a2",
+      "名前": "氷河湖と雪山で空を見上げる",
+      "説明": "ターコイズ色の湖と雪山を背に岩に座り空を見上げ微笑む",
+      "場所": "スイス・湖畔",
+      "画角": "寄り",
+      "秒数": 4.4,
+      "推奨": false,
+      "備考": "",
+      "ファイル": "IGW_No066_v067.mp4",
+      "src": "media/clips/IGW_No066_v067.mp4",
+      "poster": "media/posters/IGW_No066_v067.webp"
+    },
+    {
+      "id": "IGW_No074_v070",
+      "tab": "nature",
+      "tier_group": "a2",
+      "名前": "黄金色のあぜ道で稲穂に触れる",
+      "説明": "黄金色のあぜ道を歩きながら右手で稲穂にそっと触れる",
+      "場所": "山里・渓流",
+      "画角": "中景",
+      "秒数": 3.4,
+      "推奨": false,
+      "備考": "",
+      "ファイル": "IGW_No074_v070.mp4",
+      "src": "media/clips/IGW_No074_v070.mp4",
+      "poster": "media/posters/IGW_No074_v070.webp"
+    },
+    {
+      "id": "IGW_No076_v070",
+      "tab": "nature",
+      "tier_group": "a2",
+      "名前": "紅葉の高台ベンチで山里を見る",
+      "説明": "紅葉の下の高台ベンチに座り山里を見下ろす後ろ姿",
+      "場所": "山里・渓流",
+      "画角": "中景",
+      "秒数": 3.2,
+      "推奨": false,
+      "備考": "",
+      "ファイル": "IGW_No076_v070.mp4",
+      "src": "media/clips/IGW_No076_v070.mp4",
+      "poster": "media/posters/IGW_No076_v070.webp"
+    },
+    {
+      "id": "IGW_No078_v072",
+      "tab": "nature",
+      "tier_group": "a2",
+      "名前": "清流の木橋で風を感じ微笑む",
+      "説明": "茅葺き古民家と清流を背に木橋で目を閉じ微笑む中景",
+      "場所": "山里・渓流",
+      "画角": "中景",
+      "秒数": 3.6,
+      "推奨": false,
+      "備考": "",
+      "ファイル": "IGW_No078_v072.mp4",
+      "src": "media/clips/IGW_No078_v072.mp4",
+      "poster": "media/posters/IGW_No078_v072.webp"
+    },
+    {
       "id": "IGW_No079_v072",
       "tab": "nature",
       "tier_group": "a2",
@@ -634,6 +979,21 @@
       "poster": "media/posters/IGW_No079_v072.webp"
     },
     {
+      "id": "IGW_No083_v076",
+      "tab": "nature",
+      "tier_group": "a2",
+      "名前": "川沿いの東屋ベンチで一休み",
+      "説明": "川沿いの東屋ベンチに腰掛けてひと休みする引き",
+      "場所": "自然・大滝",
+      "画角": "引き",
+      "秒数": 2.4,
+      "推奨": false,
+      "備考": "",
+      "ファイル": "IGW_No083_v076.mp4",
+      "src": "media/clips/IGW_No083_v076.mp4",
+      "poster": "media/posters/IGW_No083_v076.webp"
+    },
+    {
       "id": "IGW_No084_v076",
       "tab": "nature",
       "tier_group": "a2",
@@ -647,6 +1007,21 @@
       "ファイル": "IGW_No084_v076.mp4",
       "src": "media/clips/IGW_No084_v076.mp4",
       "poster": "media/posters/IGW_No084_v076.webp"
+    },
+    {
+      "id": "IGW_No086_v077",
+      "tab": "nature",
+      "tier_group": "a2",
+      "名前": "木漏れ日の参道を奥へ歩く引き",
+      "説明": "木漏れ日の参道を自然に奥へ歩いていく引き",
+      "場所": "自然・大滝",
+      "画角": "中景",
+      "秒数": 3.5,
+      "推奨": false,
+      "備考": "",
+      "ファイル": "IGW_No086_v077.mp4",
+      "src": "media/clips/IGW_No086_v077.mp4",
+      "poster": "media/posters/IGW_No086_v077.webp"
     },
     {
       "id": "IGW_No090_v080",
@@ -724,6 +1099,21 @@
       "poster": "media/posters/IGW_No095_v081.webp"
     },
     {
+      "id": "IGW_No096_v081",
+      "tab": "local",
+      "tier_group": "a2",
+      "名前": "夕日反射の水面を背に微笑む",
+      "説明": "水面の夕日反射を背に伏し目で柔らかく微笑む寄り",
+      "場所": "国内・海辺",
+      "画角": "中景",
+      "秒数": 2.0,
+      "推奨": false,
+      "備考": "",
+      "ファイル": "IGW_No096_v081.mp4",
+      "src": "media/clips/IGW_No096_v081.mp4",
+      "poster": "media/posters/IGW_No096_v081.webp"
+    },
+    {
       "id": "IGW_No098_v082",
       "tab": "outdoor",
       "tier_group": "a1",
@@ -784,6 +1174,21 @@
       "poster": "media/posters/IGW_No104_v088.webp"
     },
     {
+      "id": "IGW_No105_v088",
+      "tab": "outdoor",
+      "tier_group": "a1",
+      "名前": "港の岸壁に座り海から振り向く",
+      "説明": "漁港の岸壁に座って海を眺めた後カメラへ振り返り微笑む",
+      "場所": "船旅・港町",
+      "画角": "中景",
+      "秒数": 2.7,
+      "推奨": false,
+      "備考": "",
+      "ファイル": "IGW_No105_v088.mp4",
+      "src": "media/clips/IGW_No105_v088.mp4",
+      "poster": "media/posters/IGW_No105_v088.webp"
+    },
+    {
       "id": "IGW_No106_v089",
       "tab": "reserve",
       "tier_group": "reserve",
@@ -812,6 +1217,21 @@
       "ファイル": "IGW_No111_v090.mp4",
       "src": "media/clips/IGW_No111_v090.mp4",
       "poster": "media/posters/IGW_No111_v090.webp"
+    },
+    {
+      "id": "IGW_No112_v090",
+      "tab": "local",
+      "tier_group": "a2",
+      "名前": "赤い灯台の防波堤で海を見る",
+      "説明": "防波堤と赤い灯台の前で海を見つめる引き",
+      "場所": "船旅・港町",
+      "画角": "中景",
+      "秒数": 2.2,
+      "推奨": false,
+      "備考": "",
+      "ファイル": "IGW_No112_v090.mp4",
+      "src": "media/clips/IGW_No112_v090.mp4",
+      "poster": "media/posters/IGW_No112_v090.webp"
     },
     {
       "id": "IGW_No113_v090",
@@ -1849,6 +2269,21 @@
       "poster": "media/posters/IGW_P2_R002_s01.webp"
     },
     {
+      "id": "IGW_P2_R002_s03",
+      "tab": "reserve",
+      "tier_group": "reserve",
+      "名前": "街路でスーツケース横スマホ",
+      "説明": "屋根付き街路でスーツケース横に立ちスマホを操作する中景",
+      "場所": "東京ラウンジ",
+      "画角": "中景",
+      "秒数": 3.6,
+      "推奨": false,
+      "備考": "予備テイク",
+      "ファイル": "IGW_P2_R002_s03.mp4",
+      "src": "media/clips/IGW_P2_R002_s03.mp4",
+      "poster": "media/posters/IGW_P2_R002_s03.webp"
+    },
+    {
       "id": "IGW_P2_R002_s04",
       "tab": "reserve",
       "tier_group": "reserve",
@@ -2149,6 +2584,21 @@
       "poster": "media/posters/IGW_P2_R012_s01.webp"
     },
     {
+      "id": "IGW_P2_R012_s02",
+      "tab": "asia",
+      "tier_group": "a2",
+      "名前": "並木道で立ち止まり周りを見る",
+      "説明": "街路樹の歩道で立ち止まり周囲を見回す中景",
+      "場所": "シンガポール",
+      "画角": "中景",
+      "秒数": 2.9,
+      "推奨": false,
+      "備考": "",
+      "ファイル": "IGW_P2_R012_s02.mp4",
+      "src": "media/clips/IGW_P2_R012_s02.mp4",
+      "poster": "media/posters/IGW_P2_R012_s02.webp"
+    },
+    {
       "id": "IGW_P2_R013_s01",
       "tab": "asia",
       "tier_group": "a2",
@@ -2194,6 +2644,21 @@
       "poster": "media/posters/IGW_P2_R014_s01.webp"
     },
     {
+      "id": "IGW_P2_R014_s03",
+      "tab": "europe",
+      "tier_group": "a2",
+      "名前": "パリホテル玄関前でスマホ確認",
+      "説明": "パリのホテル玄関前でスマホを確認する引き",
+      "場所": "パリホテル",
+      "画角": "中景",
+      "秒数": 4.8,
+      "推奨": false,
+      "備考": "",
+      "ファイル": "IGW_P2_R014_s03.mp4",
+      "src": "media/clips/IGW_P2_R014_s03.mp4",
+      "poster": "media/posters/IGW_P2_R014_s03.webp"
+    },
+    {
       "id": "IGW_P2_R014_s05",
       "tab": "reserve",
       "tier_group": "reserve",
@@ -2222,6 +2687,21 @@
       "ファイル": "IGW_P2_R015_s01.mp4",
       "src": "media/clips/IGW_P2_R015_s01.mp4",
       "poster": "media/posters/IGW_P2_R015_s01.webp"
+    },
+    {
+      "id": "IGW_P2_R015_s02",
+      "tab": "europe",
+      "tier_group": "a2",
+      "名前": "パリの横断歩道を横切る引き",
+      "説明": "パリ街路の横断歩道を自然な歩幅で渡る引き",
+      "場所": "パリホテル",
+      "画角": "中景",
+      "秒数": 3.7,
+      "推奨": false,
+      "備考": "",
+      "ファイル": "IGW_P2_R015_s02.mp4",
+      "src": "media/clips/IGW_P2_R015_s02.mp4",
+      "poster": "media/posters/IGW_P2_R015_s02.webp"
     },
     {
       "id": "IGW_P2_R015_s03",
@@ -2824,6 +3304,21 @@
       "poster": "media/posters/IGW_P2_v043_s01a.webp"
     },
     {
+      "id": "IGW_P2_v043_s01b",
+      "tab": "outdoor",
+      "tier_group": "a1",
+      "名前": "水辺の石垣に座り微笑む引き",
+      "説明": "公園の池畔の石垣に腰掛けて穏やかに微笑む引き",
+      "場所": "公園・街歩き",
+      "画角": "中景",
+      "秒数": 3.5,
+      "推奨": false,
+      "備考": "",
+      "ファイル": "IGW_P2_v043_s01b.mp4",
+      "src": "media/clips/IGW_P2_v043_s01b.mp4",
+      "poster": "media/posters/IGW_P2_v043_s01b.webp"
+    },
+    {
       "id": "IGW_P2_v043_s02",
       "tab": "outdoor",
       "tier_group": "a1",
@@ -2927,6 +3422,21 @@
       "ファイル": "IGW_P2_v078_s03.mp4",
       "src": "media/clips/IGW_P2_v078_s03.mp4",
       "poster": "media/posters/IGW_P2_v078_s03.webp"
+    },
+    {
+      "id": "IGW_P2_v092_s02",
+      "tab": "local",
+      "tier_group": "a2",
+      "名前": "夜屋台で振り返り優しく微笑む",
+      "説明": "夜の屋台カウンター席でカメラへ向かい柔らかく微笑む寄り",
+      "場所": "福岡・屋台",
+      "画角": "中景",
+      "秒数": 2.2,
+      "推奨": false,
+      "備考": "",
+      "ファイル": "IGW_P2_v092_s02.mp4",
+      "src": "media/clips/IGW_P2_v092_s02.mp4",
+      "poster": "media/posters/IGW_P2_v092_s02.webp"
     }
   ]
 }
