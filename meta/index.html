@@ -4,12 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="robots" content="noindex,nofollow">
-  <title>メタ環境｜リファレンス・制作フロー</title>
+  <title>メタ環境｜キャラクター別リファレンス・制作フロー</title>
   <style>
     :root {
       color-scheme: light;
       --bg: #f5f6f8; --surface: #ffffff; --ink: #1c2230; --muted: #5d6676;
       --line: #e2e5ea; --accent: #2563c9; --accent-soft: #e8f0fc;
+      --sub-bg: #eef2f7; --sub-ink: #475569;
       --chip-bg: #f5f6f8; --radius: 14px;
     }
     @media (prefers-color-scheme: dark) {
@@ -17,6 +18,7 @@
         color-scheme: dark;
         --bg: #14171c; --surface: #1c2027; --ink: #e6e9ee; --muted: #9aa3b2;
         --line: #2c323c; --accent: #7fa8ee; --accent-soft: #1f2a3d;
+        --sub-bg: #262c36; --sub-ink: #b8c2d1;
         --chip-bg: #232830;
       }
     }
@@ -36,7 +38,8 @@
     @media (prefers-color-scheme: dark) { .link-btn { color: #14171c; } }
     .wrap { max-width: 1180px; margin: 0 auto; padding: 22px 20px 64px; }
     .section-title { font-size: 12.5px; font-weight: 700; letter-spacing: .04em; color: var(--muted); margin: 0 0 12px; white-space: nowrap; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(364px, 1fr)); gap: 16px; }
+    .section-title.mt { margin-top: 30px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(356px, 1fr)); gap: 16px; }
     .card {
       display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line);
       border-radius: var(--radius); padding: 18px; transition: border-color .15s;
@@ -46,6 +49,7 @@
     .card-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 14px; flex-wrap: nowrap; }
     .card h2 { margin: 0; font-size: 16px; line-height: 1.35; white-space: nowrap; }
     .badge { font-size: 11px; font-weight: 600; padding: 2px 9px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); white-space: nowrap; flex-shrink: 0; }
+    .badge.sub { background: var(--sub-bg); color: var(--sub-ink); }
     .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 16px; }
     .chip {
       display: inline-flex; align-items: center; gap: 5px; font-size: 12px; padding: 4px 10px;
@@ -70,9 +74,9 @@
 <body>
   <header class="topbar">
     <div class="topbar-in">
-      <h1>メタ環境｜リファレンス・制作フロー</h1>
+      <h1>メタ環境｜キャラクター別リファレンス・制作フロー</h1>
       <div class="top-links">
-        <a class="ghost-btn" href="../?v=20261209h">← 素材ライブラリ TOP</a>
+        <a class="ghost-btn" href="../?v=20261209i">← 素材ライブラリ TOP</a>
         <a class="link-btn" id="drive-meta-top" href="#" target="_blank" rel="noopener">2・AI ドライブを開く</a>
       </div>
     </div>
@@ -82,93 +86,154 @@
     <div class="section-title">演者・キャラクター別メタ環境</div>
     <div class="grid">
       <article class="card">
-        <a class="card-main" href="./depure/?v=20261209h">
+        <a class="card-main" href="./depure/?v=20261209i">
           <div class="card-head">
             <h2>でぷれさん素材</h2>
-            <span class="badge">演者・キャラ別棚</span>
+            <span class="badge">正本確定・237枚</span>
           </div>
         </a>
         <div class="chips">
-          <a class="chip" href="./depure/?v=20261209h#minichara_lip"><span>ミニキャラ口パク</span><b>36</b></a>
-          <a class="chip" href="./depure/?v=20261209h#minichara_body"><span>全身アクション</span><b>27</b></a>
-          <a class="chip" href="./depure/?v=20261209h#minichara_sticker_full"><span>白ステッカー（全身）</span><b>24</b></a>
-          <a class="chip" href="./depure/?v=20261209h#minichara_sticker_upper"><span>白ステッカー（上半身）</span><b>23</b></a>
-          <a class="chip" href="./depure/?v=20261209h#minichara_duet"><span>掛け合い</span><b>6</b></a>
-          <a class="chip" href="./depure/?v=20261209h#vtuber_lip"><span>Vtuber口パク</span><b>10</b></a>
-          <a class="chip" href="./depure/?v=20261209h#vtuber_pose"><span>Vtuberポーズ</span><b>23</b></a>
-          <a class="chip" href="./depure/?v=20261209h#mc_char"><span>マイクラキャラ</span><b>66</b></a>
-          <a class="chip" href="./depure/?v=20261209h#mc_video"><span>マイクラ映像</span><b>7</b></a>
-          <a class="chip" href="./depure/?v=20261209h#moshimo"><span>もしもシリーズ</span><b>12</b></a>
-          <a class="chip" href="./depure/?v=20261209h#yt_rec"><span>YouTube抽出素材</span><b>3</b></a>
+          <a class="chip" href="./depure/?v=20261209i#minichara_lip"><span>ミニキャラ口パク</span><b>36</b></a>
+          <a class="chip" href="./depure/?v=20261209i#minichara_body"><span>全身アクション</span><b>27</b></a>
+          <a class="chip" href="./depure/?v=20261209i#minichara_sticker_full"><span>白ステッカー（全身）</span><b>24</b></a>
+          <a class="chip" href="./depure/?v=20261209i#minichara_sticker_upper"><span>白ステッカー（上半身）</span><b>23</b></a>
+          <a class="chip" href="./depure/?v=20261209i#minichara_duet"><span>掛け合い</span><b>6</b></a>
+          <a class="chip" href="./depure/?v=20261209i#vtuber_lip"><span>Vtuber口パク</span><b>10</b></a>
+          <a class="chip" href="./depure/?v=20261209i#vtuber_pose"><span>Vtuberポーズ</span><b>23</b></a>
+          <a class="chip" href="./depure/?v=20261209i#mc_char"><span>マイクラキャラ</span><b>66</b></a>
+          <a class="chip" href="./depure/?v=20261209i#mc_video"><span>マイクラ映像</span><b>7</b></a>
+          <a class="chip" href="./depure/?v=20261209i#moshimo"><span>もしもシリーズ</span><b>12</b></a>
+          <a class="chip" href="./depure/?v=20261209i#yt_rec"><span>YouTube抽出素材</span><b>3</b></a>
         </div>
-        <a class="card-foot" href="./depure/?v=20261209h"><span>でぷれさん素材（メタ環境）を開く</span><span>→</span></a>
+        <a class="card-foot" href="./depure/?v=20261209i"><span>でぷれさん素材を開く</span><span>→</span></a>
       </article>
 
       <article class="card">
-        <a class="card-main" href="./ig-female-1/?v=20261209h">
+        <a class="card-main" href="./ig-female-1/?v=20261209i">
           <div class="card-head">
             <h2>Instagram女性 1人目</h2>
             <span class="badge">外部提示実例・45枚</span>
           </div>
         </a>
         <div class="chips">
-          <a class="chip" href="./ig-female-1/?v=20261209h#ig1_person"><span>人物五面図</span><b>3</b></a>
-          <a class="chip" href="./ig-female-1/?v=20261209h#ig1_parts"><span>表情・手足・小物</span><b>7</b></a>
-          <a class="chip" href="./ig-female-1/?v=20261209h#ig1_outfits"><span>衣装・髪型</span><b>22</b></a>
-          <a class="chip" href="./ig-female-1/?v=20261209h#ig1_room"><span>自宅2LDK・専用PC部屋</span><b>13</b></a>
+          <a class="chip" href="./ig-female-1/?v=20261209i#ig1_person"><span>人物五面図</span><b>3</b></a>
+          <a class="chip" href="./ig-female-1/?v=20261209i#ig1_parts"><span>表情・手足・小物</span><b>7</b></a>
+          <a class="chip" href="./ig-female-1/?v=20261209i#ig1_outfits"><span>衣装・髪型</span><b>22</b></a>
+          <a class="chip" href="./ig-female-1/?v=20261209i#ig1_room"><span>自宅2LDK・専用PC部屋</span><b>13</b></a>
         </div>
-        <a class="card-foot" href="./ig-female-1/?v=20261209h"><span>Instagram女性 1人目（メタ環境）を開く</span><span>→</span></a>
+        <a class="card-foot" href="./ig-female-1/?v=20261209i"><span>Instagram女性 1人目を開く</span><span>→</span></a>
       </article>
 
       <article class="card">
-        <a class="card-main" href="./ig-female-2/?v=20261209h">
+        <a class="card-main" href="./ig-female-2/?v=20261209i">
           <div class="card-head">
             <h2>Instagram女性 2人目</h2>
             <span class="badge">正本確定・24枚</span>
           </div>
         </a>
         <div class="chips">
-          <a class="chip" href="./ig-female-2/?v=20261209h#ig2_person"><span>人物五面図・髪型・表情</span><b>10</b></a>
-          <a class="chip" href="./ig-female-2/?v=20261209h#ig2_outfits"><span>投稿衣装（2組）</span><b>5</b></a>
-          <a class="chip" href="./ig-female-2/?v=20261209h#ig2_devices"><span>MacBook・iPhoneケース</span><b>9</b></a>
+          <a class="chip" href="./ig-female-2/?v=20261209i#ig2_person"><span>人物五面図・髪型・表情</span><b>10</b></a>
+          <a class="chip" href="./ig-female-2/?v=20261209i#ig2_outfits"><span>投稿衣装（2組）</span><b>5</b></a>
+          <a class="chip" href="./ig-female-2/?v=20261209i#ig2_devices"><span>MacBook・iPhoneケース</span><b>9</b></a>
         </div>
-        <a class="card-foot" href="./ig-female-2/?v=20261209h"><span>Instagram女性 2人目（メタ環境）を開く</span><span>→</span></a>
+        <a class="card-foot" href="./ig-female-2/?v=20261209i"><span>Instagram女性 2人目を開く</span><span>→</span></a>
       </article>
 
       <article class="card">
-        <a class="card-main" href="./sns-vtuber/?v=20261209h">
+        <a class="card-main" href="./sns-vtuber-c/?v=20261209i">
           <div class="card-head">
-            <h2>SNS用VTuber</h2>
-            <span class="badge">採用基準・22枚</span>
+            <h2>SNS用VTuber 候補C</h2>
+            <span class="badge">メイン先行候補・17枚</span>
           </div>
         </a>
         <div class="chips">
-          <a class="chip" href="./sns-vtuber/?v=20261209h#sns_vtuber_c"><span>候補C（先行基準）</span><b>17</b></a>
-          <a class="chip" href="./sns-vtuber/?v=20261209h#sns_vtuber_h"><span>候補H（同列候補）</span><b>1</b></a>
-          <a class="chip" href="./sns-vtuber/?v=20261209h#sns_vtuber_sub"><span>サブ保管（B・E）</span><b>2</b></a>
-          <a class="chip" href="./sns-vtuber/?v=20261209h#sns_vtuber_all"><span>参考止まり（F・G）</span><b>2</b></a>
+          <a class="chip" href="./sns-vtuber-c/?v=20261209i#vt_c_face"><span>顔基準・基本表情</span><b>3</b></a>
+          <a class="chip" href="./sns-vtuber-c/?v=20261209i#vt_c_body"><span>全身五面図・装着小物</span><b>6</b></a>
+          <a class="chip" href="./sns-vtuber-c/?v=20261209i#vt_c_pose"><span>採用ポーズ・漫画表情</span><b>8</b></a>
         </div>
-        <a class="card-foot" href="./sns-vtuber/?v=20261209h"><span>SNS用VTuber（メタ環境）を開く</span><span>→</span></a>
+        <a class="card-foot" href="./sns-vtuber-c/?v=20261209i"><span>SNS用VTuber 候補Cを開く</span><span>→</span></a>
       </article>
 
       <article class="card">
-        <a class="card-main" href="./common/?v=20261209h">
+        <a class="card-main" href="./sns-vtuber-h/?v=20261209i">
+          <div class="card-head">
+            <h2>SNS用VTuber 候補H</h2>
+            <span class="badge">同列メイン候補・1枚</span>
+          </div>
+        </a>
+        <div class="chips">
+          <a class="chip" href="./sns-vtuber-h/?v=20261209i#vt_h_person"><span>初期選定原画・造形基準</span><b>1</b></a>
+          <a class="chip" href="./sns-vtuber/?v=20261209i#sns_vtuber_all"><span>全8候補の採否記録</span></a>
+        </div>
+        <a class="card-foot" href="./sns-vtuber-h/?v=20261209i"><span>SNS用VTuber 候補Hを開く</span><span>→</span></a>
+      </article>
+
+      <article class="card">
+        <a class="card-main" href="./sns-vtuber-b/?v=20261209i">
+          <div class="card-head">
+            <h2>SNS用VTuber 候補B</h2>
+            <span class="badge sub">サブ保管候補・1枚</span>
+          </div>
+        </a>
+        <div class="chips">
+          <a class="chip" href="./sns-vtuber-b/?v=20261209i#vt_b_person"><span>初期選定原画（黒髪ボブ）</span><b>1</b></a>
+          <a class="chip" href="./sns-vtuber/?v=20261209i#sns_vtuber_all"><span>全8候補の採否記録</span></a>
+        </div>
+        <a class="card-foot" href="./sns-vtuber-b/?v=20261209i"><span>SNS用VTuber 候補Bを開く</span><span>→</span></a>
+      </article>
+
+      <article class="card">
+        <a class="card-main" href="./sns-vtuber-e/?v=20261209i">
+          <div class="card-head">
+            <h2>SNS用VTuber 候補E</h2>
+            <span class="badge sub">サブ保管候補・1枚</span>
+          </div>
+        </a>
+        <div class="chips">
+          <a class="chip" href="./sns-vtuber-e/?v=20261209i#vt_e_person"><span>初期選定原画（サブ保管）</span><b>1</b></a>
+          <a class="chip" href="./sns-vtuber/?v=20261209i#sns_vtuber_all"><span>全8候補の採否記録</span></a>
+        </div>
+        <a class="card-foot" href="./sns-vtuber-e/?v=20261209i"><span>SNS用VTuber 候補Eを開く</span><span>→</span></a>
+      </article>
+    </div>
+
+    <div class="section-title mt">共通素材・候補採否記録</div>
+    <div class="grid">
+      <article class="card">
+        <a class="card-main" href="./common/?v=20261209i">
           <div class="card-head">
             <h2>共通素材</h2>
-            <span class="badge">共通メタ環境</span>
+            <span class="badge">共通正本・47枚</span>
           </div>
         </a>
         <div class="chips">
-          <a class="chip" href="./common/?v=20261209h#img_boost"><span>イメージ強化UI</span><b>14</b></a>
-          <a class="chip" href="./common/?v=20261209h#icon_ref"><span>アイコン</span><b>6</b></a>
-          <a class="chip" href="./common/?v=20261209h#cc_char"><span>Claude Codeキャラ</span><b>2</b></a>
-          <a class="chip" href="./common/?v=20261209h#sticker_claude"><span>Claude Codeステッカー</span><b>5</b></a>
-          <a class="chip" href="./common/?v=20261209h#parkour"><span>背景</span><b>20</b></a>
+          <a class="chip" href="./common/?v=20261209i#img_boost"><span>イメージ強化UI</span><b>14</b></a>
+          <a class="chip" href="./common/?v=20261209i#icon_ref"><span>アイコン</span><b>6</b></a>
+          <a class="chip" href="./common/?v=20261209i#cc_char"><span>Claude Codeキャラ</span><b>2</b></a>
+          <a class="chip" href="./common/?v=20261209i#sticker_claude"><span>Claude Codeステッカー</span><b>5</b></a>
+          <a class="chip" href="./common/?v=20261209i#parkour"><span>背景</span><b>20</b></a>
         </div>
-        <a class="card-foot" href="./common/?v=20261209h"><span>共通素材（メタ環境）を開く</span><span>→</span></a>
+        <a class="card-foot" href="./common/?v=20261209i"><span>共通素材（メタ環境）を開く</span><span>→</span></a>
+      </article>
+
+      <article class="card">
+        <a class="card-main" href="./sns-vtuber/?v=20261209i#sns_vtuber_all">
+          <div class="card-head">
+            <h2>SNS用VTuber 候補採否記録</h2>
+            <span class="badge sub">初期8候補（A〜H）</span>
+          </div>
+        </a>
+        <div class="chips">
+          <a class="chip" href="./sns-vtuber-c/?v=20261209i"><span>候補C（メイン先行）</span><b>17</b></a>
+          <a class="chip" href="./sns-vtuber-h/?v=20261209i"><span>候補H（同列メイン）</span><b>1</b></a>
+          <a class="chip" href="./sns-vtuber-b/?v=20261209i"><span>候補B（サブ保管）</span><b>1</b></a>
+          <a class="chip" href="./sns-vtuber-e/?v=20261209i"><span>候補E（サブ保管）</span><b>1</b></a>
+          <a class="chip" href="./sns-vtuber/?v=20261209i#sns_vtuber_all"><span>参考止まり（F・G）・除外境界</span><b>2</b></a>
+        </div>
+        <a class="card-foot" href="./sns-vtuber/?v=20261209i#sns_vtuber_all"><span>初期8候補の採否記録を開く</span><span>→</span></a>
       </article>
     </div>
   </main>
-  <script src="./meta-top.js?v=20261209h"></script>
+  <script src="./meta-top.js?v=20261209i"></script>
 </body>
 </html>

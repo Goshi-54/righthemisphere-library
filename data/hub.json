@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:48:00+09:00",
+  "generated_at": "2026-12-09T19:25:00+09:00",
   "total_refs": 375,
   "links": {
     "public_top": "../",
@@ -4770,38 +4770,37 @@
       "worklogs": []
     },
     {
-      "id": "sns_vtuber_c",
-      "folder": "sns-vtuber",
-      "group": "メイン採用候補（C・H）",
-      "label": "候補C（先行基準・採否範囲）",
-      "title": "SNS用VTuber｜候補C（先行リファレンス・音声第一候補・内部NG除外基準）",
-      "summary": "Instagram投稿・TikTok Shop商品紹介・短尺読み上げ想定の先行候補『C』です。Codex引き継ぎパッケージ（画像58点＋比較音声2本）のうち、当時の本人検収で採用された基準絵のみを有効とし、途中破綻・見送り試作は除外して取り込みます（Codex出力フォルダ接続後に実体メディアを配置）。",
+      "id": "vt_c_face",
+      "folder": "sns-vtuber-c",
+      "group": "人物・造形基準（メイン先行候補）",
+      "label": "顔基準・基本表情",
+      "title": "SNS用VTuber 候補C｜顔基準・基本表情（メイン先行候補・音声第一候補）",
+      "summary": "初期8候補比較でC・Hのメイン2候補に選ばれ、先行でリファレンス整備と音声検証を進めたキャラクター『候補C』の顔基準です。口パク・表情展開はすべて『01 顔基準 通常の微笑み』を唯一の起点にします。",
       "drive_meta": "https://drive.google.com/drive/folders/1ljAiln6FzNJMV0f6FgKHu9jVSlefKxDA",
-      "shelf_url": "",
-      "shelf_label": "",
-      "chatwork": "候補C・Hメイン候補＋B・Eサブ保管／Codex出力フォルダ接続後に採用実体のみ配置（58点丸ごと取込禁止）",
-      "ref_location": "Codex出力パッケージ『C制作引き継ぎ_音声分岐合流版.zip』（接続後に systems/library/メタ環境/SNS用VTuber/ へ採用分のみ格納）",
-      "script_location": "00_引き継ぎ.md ／ 資料/素材目録.tsv（各ファイルの採否・出所対照）",
+      "shelf_url": "sns-vtuber/#sns_vtuber_all",
+      "shelf_label": "初期8候補（A〜H）の採否記録を見る",
+      "ref_location": "systems/library/メタ環境/SNS用VTuber_候補C/01_確定リファレンス/",
+      "script_location": "00_引き継ぎ.md ／ 資料/素材目録.tsv（Codex採否突合・目視確認済）",
       "steps": [
-        "顔基準は『04_表情/表情別PNG/01_通常の微笑み.png』、衣装・体格・色（マーメイドスカート現行案）は『03_全身/単体/02_正面.png』を唯一の起点にする。",
-        "採用済みの差分のみを使用する：①08あざとい差分＝上目遣い2案＋初期の両肘お腹前合わせ胸元ポーズ2案のみ、②09漫画表情＝眉と上まつ毛間のしわ線を消した『08番（丸目）』『09番（「＞＜」照れ笑い）』のみ、③10全身ポーズ＝『02番（後ろ手で照れ笑い）』『04番（「え、私？」人差し指を少し上向きに鎖骨下へ向けた修正版）』のみ。",
-        "音声第一候補は『11_音声_候補Bの比較/B_甘さ調整_01.mp3』（5.6秒・甘やかし上手なお姉さん方向、「これで良さそうかなと思います」試聴評価、本番正式採用は別途確定）。口パク着手時はまず『01_通常の微笑み.png』1カットで閉口・母音切替・輪郭安定を検証する。"
+        "顔・輪郭・髪色の唯一基準は『01_顔基準_通常の微笑み.png』を使用する（『02_基本表情_照れ笑い.png』も同一個体の髪・輪郭ベース上で差分合成済み）。",
+        "音声第一候補は『B_甘さ調整_01.mp3』（5.6秒・甘やかし上手なお姉さん方向、本人試聴『これで良さそうかなと思います』評価 ※本番正式採用は別途確定）。",
+        "口パク検証時はまず『01_顔基準_通常の微笑み.png』1カットで閉口・母音切替・輪郭安定を確認し、第3文『少し休んでいいよ』のAPI開始時刻（4.32秒）と波形無音終了（約3.87秒）の0.45秒差を補正する。"
       ],
       "rules": [
-        "【NG混入防止①】58点パッケージ内の不採用試作（初期下半身ダサい案・手描き風案・切り抜き前シート・小物混在シート・08途中で手が妖怪のように長く関節破綻した修正試作・09しわ線残り版や記号ベタ乗せ版・10「＞＜」＋頬指添え組み合わせ見送り案）はライブラリへ取り込まない。",
-        "【NG混入防止②】音声は日本語読み崩壊テイクを除外済みの比較2本（B_甘さ調整_01.mp3 ／ B_日本語読み_検証01.mp3）のみを扱い、第3文『少し休んでいいよ』のAPI開始時刻（4.32秒）と波形無音終了（約3.87秒）の約0.45秒差を口パク同期時に必ず補正する。",
-        "ミニキャラ化はVTuber素材が実用段階に整った後に着手する。"
+        "候補段階のステータス（候補Hと同列のメイン有力候補・先行検証枠）を保持し、未承認のまま単独本確定と書き換えない。",
+        "制作途中の不採用試作（手描き風案・切り抜き前シート・小物混在シート）は一切混ぜない。",
+        "ミニキャラ化はVTuber本体の運用が固まった後に着手する。"
       ],
-      "count": 17,
+      "count": 3,
       "groups": [
         {
-          "name": "初期選定原画（C・三つ編み）＆ 顔基準（通常の微笑み・照れ笑い）",
+          "name": "初期選定原画 ＆ 顔基準（通常の微笑み・照れ笑い）",
           "items": [
             {
               "label": "候補C 初期選定原画（通常・照れ比較）",
               "file": "C_メイン先行候補_三つ編み.png",
               "src": "media/sns_vtuber/candidates/C_メイン先行候補_三つ編み.webp",
-              "role": "主基準"
+              "role": "初期選定原画"
             },
             {
               "label": "01 顔基準 通常の微笑み",
@@ -4816,7 +4815,39 @@
               "role": "補助基準"
             }
           ]
-        },
+        }
+      ],
+      "worklogs": [
+        {
+          "date": "2026-12-09",
+          "actor": "Gemini（映像素材ライブラリ統括）",
+          "status": "キャラ別個別棚化・目視検品済",
+          "action": "候補情報を保持したままSNS用VTuber 候補Cの独立キャラクターページへ分離し、採用17枚を3区分（顔基準3／全身・小物6／ポーズ・漫画表情8）へ整理",
+          "used_refs": "Codex制作スレッド（01a25124）・音声スレッド（01a252c4）・本人採否ログ",
+          "detail": "でぷれさん・Instagram女性と同じ1キャラクター＝1専用ページの構造に統一し、全採用画像の目視確認を完了。"
+        }
+      ]
+    },
+    {
+      "id": "vt_c_body",
+      "folder": "sns-vtuber-c",
+      "group": "人物・造形基準（メイン先行候補）",
+      "label": "全身五面図・装着小物",
+      "title": "SNS用VTuber 候補C｜全身五面図（マーメイドスカート基準5方向）＆ 装着小物シート",
+      "summary": "初期のダサい下半身案を破棄して確定した『現行マーメイドスカート全身基準（5方向）』と、人物から分離した『独立装着小物リファレンスシート』の計6枚です。",
+      "drive_meta": "https://drive.google.com/drive/folders/1ljAiln6FzNJMV0f6FgKHu9jVSlefKxDA",
+      "shelf_url": "sns-vtuber/#sns_vtuber_all",
+      "shelf_label": "初期8候補（A〜H）の採否記録を見る",
+      "ref_location": "systems/library/メタ環境/SNS用VTuber_候補C/01_確定リファレンス/",
+      "steps": [
+        "衣装・体格・配色の起点は『03_02_全身正面_マーメイドスカート基準.png』を唯一の正本とし、横・斜め構図の生成時に角度別4枚を補助参照する。",
+        "髪飾り・イヤリング・ベルト・ショートブーツの細部固定には、人物と混ぜない『05_装着小物_独立リファレンスシート.png』を単独参照する。"
+      ],
+      "rules": [
+        "初期のボツ下半身案や、人物と小物が1枚に混在した旧シートは使用禁止。"
+      ],
+      "count": 6,
+      "groups": [
         {
           "name": "現行マーメイドスカート全身基準（正面基準＋角度別 計5枚）",
           "items": [
@@ -4862,9 +4893,33 @@
               "role": "補助基準"
             }
           ]
-        },
+        }
+      ],
+      "worklogs": []
+    },
+    {
+      "id": "vt_c_pose",
+      "folder": "sns-vtuber-c",
+      "group": "表情差分・全身ポーズ（採用確定分）",
+      "label": "採用ポーズ・漫画表情",
+      "title": "SNS用VTuber 候補C｜あざとい採用4ポーズ・しわ線除去済み漫画表情2種・全身ポーズ2種",
+      "summary": "制作途中の手長・関節破綻試作やしわ線残り版をすべて除外し、当時の本人検収で採用確定したポーズ6枚＋漫画表情2枚の計8枚のみを収録しています。",
+      "drive_meta": "https://drive.google.com/drive/folders/1ljAiln6FzNJMV0f6FgKHu9jVSlefKxDA",
+      "shelf_url": "sns-vtuber/#sns_vtuber_all",
+      "shelf_label": "初期8候補（A〜H）の採否記録を見る",
+      "ref_location": "systems/library/メタ環境/SNS用VTuber_候補C/01_確定リファレンス/",
+      "steps": [
+        "08 あざといポーズは『上目遣い2案（初稿・第2稿）』と『初期の両肘お腹前合わせ胸元ポーズ2案』の計4枚のみを使用する。",
+        "09 漫画表情は、眉と上まつ毛の間のしわ線を除去した『09_08 丸目』『09_09 照れ笑い（＞＜）』の2枚のみを使用する。",
+        "10 全身ポーズは『10_02 後ろ手で照れ笑い』および指の向きを鎖骨下へ自然調整した『10_04 え、私？（指角度調整版）』の2枚のみを使用する。"
+      ],
+      "rules": [
+        "【除外済みNG】08の途中で手が長く関節破綻した試作、09のしわ線残り版・記号ベタ乗せ版、10の『＞＜＋頬指添え（10_01）』および指角度修正前（10_03）は使用・再取込禁止。"
+      ],
+      "count": 8,
+      "groups": [
         {
-          "name": "08 あざといポーズ採用確定4案（上目遣い2案＋胸元ポーズ2案 ※手長破綻試作除外済）",
+          "name": "08 あざといポーズ採用確定4案（上目遣い2案＋胸元ポーズ2案）",
           "items": [
             {
               "label": "08 01 採用 上目遣い初稿",
@@ -4893,7 +4948,7 @@
           ]
         },
         {
-          "name": "09・10 漫画表情（しわ線除去版 08・09）＆ 全身ポーズ採用2案（02後ろ手・04指角度調整版）",
+          "name": "09 しわ線除去済み漫画表情（2枚）＆ 10 全身ポーズ採用（2枚）",
           "items": [
             {
               "label": "09 08 漫画表情 丸目 しわ線除去版",
@@ -4922,39 +4977,32 @@
           ]
         }
       ],
-      "worklogs": [
-        {
-          "date": "2026-12-09",
-          "actor": "Gemini（映像素材ライブラリ統括）",
-          "status": "採否基準ロック・実体接続待ち",
-          "action": "SNS用VTuber独立棚を新設し、候補A〜H全体の採否序列と候補C内部のOK/NG境界を先行ロック",
-          "used_refs": "Codex制作スレッド（01a25124）・音声スレッド（01a252c4）引き継ぎ仕様・本人採否判断ログ",
-          "detail": "候補本数の丸ごと取り込みによるNG混入を防ぐため、C内の採用ファイル名・除外条件と候補H・サブB/Eの位置づけを明文化。Codexフォルダ一時接続後に採用実体のみをコピー配置する。"
-        }
-      ]
+      "worklogs": []
     },
     {
-      "id": "sns_vtuber_h",
-      "folder": "sns-vtuber",
-      "group": "メイン採用候補（C・H）",
-      "label": "候補H（同列メイン候補）",
-      "title": "SNS用VTuber｜候補H（Cと並ぶメイン有力候補）",
-      "summary": "初期8候補（A〜H）比較において、本人判断『HとCが候補』としてCと同列のメイン候補に選定されたキャラクターです。複数アカウント・商材展開やCとの比較運用に向け、Codex出力フォルダ接続後に原寸基準シートを保全します。",
+      "id": "vt_h_person",
+      "folder": "sns-vtuber-h",
+      "group": "人物・造形基準（同列メイン候補）",
+      "label": "初期選定原画・造形基準",
+      "title": "SNS用VTuber 候補H｜初期選定原画・造形基準（候補Cと並ぶ同列メイン有力候補）",
+      "summary": "初期8候補（A〜H）比較において、本人判断『HとCが候補』としてCと同列のメイン候補に選定されたキャラクター『候補H』の独立メタ環境ページです。今後リファレンス展開を行う際は、このページ内に顔基準・全身五面図・装着小物・ポーズ区分を追加していきます。",
       "drive_meta": "https://drive.google.com/drive/folders/1ljAiln6FzNJMV0f6FgKHu9jVSlefKxDA",
-      "chatwork": "メイン候補（Cと同列）／Codexフォルダ接続後に初期選定原画を取り込み",
+      "shelf_url": "sns-vtuber/#sns_vtuber_all",
+      "shelf_label": "初期8候補（A〜H）の採否記録を見る",
+      "ref_location": "systems/library/メタ環境/SNS用VTuber_候補H/01_確定リファレンス/",
       "steps": [
-        "Codex出力フォルダから候補Hの承認済み初期デザイン原画を取り込み、Cと同じ単体リファレンス分離手順（顔基準・全身正面・5面/10面・単体小物）で展開する。"
+        "本ページを候補H専用の独立キャラクター棚とし、展開時は候補Cで確立した単体分離手順（01顔基準 → 03全身5方向 → 05独立装着小物シート → 表情・ポーズ差分）をそのまま横展開する。"
       ],
       "rules": [
-        "Cと混ぜず、演者候補ごとの独立区分でリファレンスと音声候補を管理する。"
+        "候補Cやサブ候補B・Eと1つのキャラページに混ぜず、候補ステータス（Cと同列のメイン有力候補）を明示したまま独立管理する。"
       ],
       "count": 1,
       "groups": [
         {
-          "name": "候補H 初期選定原画（Cと同列のメイン候補）",
+          "name": "候補H 初期選定原画（通常・照れ比較／Cと同列のメイン有力候補）",
           "items": [
             {
-              "label": "候補H 初期選定原画（メイン候補）",
+              "label": "候補H 初期選定原画（同列メイン候補）",
               "file": "H_同列メイン候補.png",
               "src": "media/sns_vtuber/candidates/H_同列メイン候補.webp",
               "role": "主基準"
@@ -4965,36 +5013,65 @@
       "worklogs": []
     },
     {
-      "id": "sns_vtuber_sub",
-      "folder": "sns-vtuber",
-      "group": "サブ保管・全候補採否",
-      "label": "サブ保管（候補B・E）",
-      "title": "SNS用VTuber｜サブ保管候補 B・E（複数キャラ展開用ストック）",
-      "summary": "本人判断『BとEがサブ候補ぐらい。今後複数キャラ使う可能性があるのでサブも保管』に基づき、将来の複数キャラ展開用として原画を保管するサブ候補2名です。",
+      "id": "vt_b_person",
+      "folder": "sns-vtuber-b",
+      "group": "人物・造形基準（サブ保管候補）",
+      "label": "初期選定原画（黒髪ボブ）",
+      "title": "SNS用VTuber 候補B｜初期選定原画（サブ保管候補・複数キャラ展開用ストック）",
+      "summary": "初期8候補比較において『顔・デザイン評価良／BとEがサブ候補ぐらい。今後複数キャラ使う可能性があるのでサブも保管』と判定された『候補B（黒髪ボブ）』の独立メタ環境ページです。",
       "drive_meta": "https://drive.google.com/drive/folders/1ljAiln6FzNJMV0f6FgKHu9jVSlefKxDA",
-      "chatwork": "サブ候補保管（今後複数キャラ使用時の展開ストック）",
+      "shelf_url": "sns-vtuber/#sns_vtuber_all",
+      "shelf_label": "初期8候補（A〜H）の採否記録を見る",
+      "ref_location": "systems/library/メタ環境/SNS用VTuber_候補B/01_確定リファレンス/",
       "steps": [
-        "候補B（顔・デザイン評価良）および候補Eの初期原画をサブ保管枠として維持し、新規アカウント追加時にC・Hの制作型を横展開する。"
+        "複数アカウント展開や掛け合い相手として起用が決まった際、本ページ内に顔基準・全身五面図・小物・音声カテゴリを追加して展開する。"
       ],
       "rules": [
-        "現時点では追加差分や課金生成を走らせず、承認済み初期原画の保管のみを行う。"
+        "起用確定までは追加課金生成を走らせず、承認済み初期選定原画を独立キャラクター枠で安全に保管する。"
       ],
-      "count": 2,
+      "count": 1,
       "groups": [
         {
-          "name": "サブ保管候補 B・E（複数キャラ展開用ストック）",
+          "name": "候補B 初期選定原画（黒髪ボブ・サブ保管候補）",
           "items": [
             {
-              "label": "候補B 初期原画（黒髪ボブ・サブ保管）",
+              "label": "候補B 初期選定原画（黒髪ボブ・サブ保管）",
               "file": "B_サブ保管候補_黒髪ボブ.png",
               "src": "media/sns_vtuber/candidates/B_サブ保管候補_黒髪ボブ.webp",
-              "role": "補助基準"
-            },
+              "role": "サブ保管基準"
+            }
+          ]
+        }
+      ],
+      "worklogs": []
+    },
+    {
+      "id": "vt_e_person",
+      "folder": "sns-vtuber-e",
+      "group": "人物・造形基準（サブ保管候補）",
+      "label": "初期選定原画（サブ保管）",
+      "title": "SNS用VTuber 候補E｜初期選定原画（サブ保管候補・複数キャラ展開用ストック）",
+      "summary": "初期8候補比較において『BとEがサブ候補ぐらい。今後複数キャラ使う可能性があるのでサブも保管』と判定された『候補E』の独立メタ環境ページです。",
+      "drive_meta": "https://drive.google.com/drive/folders/1ljAiln6FzNJMV0f6FgKHu9jVSlefKxDA",
+      "shelf_url": "sns-vtuber/#sns_vtuber_all",
+      "shelf_label": "初期8候補（A〜H）の採否記録を見る",
+      "ref_location": "systems/library/メタ環境/SNS用VTuber_候補E/01_確定リファレンス/",
+      "steps": [
+        "複数キャラ展開で起用が決まった際、本ページ内に顔基準・全身五面図・小物・音声カテゴリを追加して展開する。"
+      ],
+      "rules": [
+        "起用確定までは追加課金生成を走らせず、承認済み初期選定原画を独立キャラクター枠で安全に保管する。"
+      ],
+      "count": 1,
+      "groups": [
+        {
+          "name": "候補E 初期選定原画（サブ保管候補）",
+          "items": [
             {
-              "label": "候補E 初期原画（サブ保管）",
+              "label": "候補E 初期選定原画（サブ保管）",
               "file": "E_サブ保管候補.png",
               "src": "media/sns_vtuber/candidates/E_サブ保管候補.webp",
-              "role": "補助基準"
+              "role": "サブ保管基準"
             }
           ]
         }
@@ -5004,36 +5081,38 @@
     {
       "id": "sns_vtuber_all",
       "folder": "sns-vtuber",
-      "group": "サブ保管・全候補採否",
-      "label": "全8候補（A〜H）採否記録",
-      "title": "SNS用VTuber｜初期8候補（A〜H）当時の本人採否判断・除外境界",
-      "summary": "初期デザイン8候補（A〜H）に対する当時の本人判断一覧です。見送り候補（A・D）が現役候補として紛れ込まないよう採否境界を固定しています。",
+      "group": "初期8候補（A〜H）採否境界",
+      "label": "参考止まり（F・G）・全採否記録",
+      "title": "SNS用VTuber｜初期8候補（A〜H）当時の本人採否判断・除外境界記録",
+      "summary": "初期デザイン8候補（A〜H）に対する当時の本人採否判断の全体記録です。採用・保管4名（候補C・候補H・候補B・候補E）はそれぞれ独立したキャラクターページで管理し、本ページでは方向性参考止まり（F・G）の保管と見送り候補（A・D）の除外境界を記録しています。",
       "drive_meta": "https://drive.google.com/drive/folders/1ljAiln6FzNJMV0f6FgKHu9jVSlefKxDA",
-      "chatwork": "採否境界ロック済（メイン：C・H ／ サブ保管：B・E ／ 参考：F・G ／ 見送り除外：A・D）",
+      "shelf_url": "sns-vtuber-c/#vt_c_face",
+      "shelf_label": "先行候補Cの個別ページを開く",
+      "ref_location": "systems/library/メタ環境/SNS用VTuber_候補採否記録/01_確定リファレンス/",
       "steps": [
-        "メイン候補：『C』（先行リファレンス・音声検証済）および『H』（同列メイン候補）。",
-        "サブ保管候補：『B』（顔・デザイン良）および『E』（複数キャラ展開用に保管）。",
-        "方向性参考止まり：『F』『G』（「悪くはないぐらい」評価・積極展開なし）。"
+        "メイン有力候補（2名・個別ページ開設済）：『候補C』（先行リファレンス17枚・音声検証済）および『候補H』（Cと同列のメイン候補）。",
+        "サブ保管候補（2名・個別ページ開設済）：『候補B（黒髪ボブ）』および『候補E』（今後複数キャラ使用時の展開ストック）。",
+        "方向性参考止まり（2名・本ページのみ保管）：『候補F』『候補G』（「悪くはないぐらい」評価・積極展開および個別キャラ棚化なし）。"
       ],
       "rules": [
-        "見送り（現役棚への取り込み禁止）：『A』（普通のアイドル感のため見送り ※ウインク表情の描き方参考のみ）、『D』（元気系トーンのため見送り）。"
+        "見送り除外（2名・現役棚への取り込み禁止）：『候補A（赤リボン）』（普通のアイドル感のため見送り ※ウインク描き方参考のみ）、『候補D（ポニーテール）』（元気系トーンで方向性外のため見送り）。"
       ],
       "count": 2,
       "groups": [
         {
-          "name": "方向性参考止まり（候補F・G ※見送りA・Dは現役棚から除外済）",
+          "name": "方向性参考止まり（候補F・G ※メインC・H／サブB・Eは各キャラ個別ページ、見送りA・Dは除外済）",
           "items": [
             {
-              "label": "候補F（方向性参考止まり）",
+              "label": "候補F（方向性参考止まり・積極展開なし）",
               "file": "F_方向性参考.png",
               "src": "media/sns_vtuber/candidates/F_方向性参考.webp",
-              "role": "補助基準"
+              "role": "方向性参考"
             },
             {
-              "label": "候補G（方向性参考止まり）",
+              "label": "候補G（方向性参考止まり・積極展開なし）",
               "file": "G_方向性参考.png",
               "src": "media/sns_vtuber/candidates/G_方向性参考.webp",
-              "role": "補助基準"
+              "role": "方向性参考"
             }
           ]
         }
@@ -5050,16 +5129,6 @@
       "description": "ミニキャラ（口パク・全身アクション・白ステッカー全身24／上半身23・掛け合い）、Vtuber（口パク・ポーズ）、マイクラキャラ・マイクラ映像・もしもシリーズ、YouTube抽出素材のリファレンス・制作フロー・作業ログです。",
       "editor_url": "../../depure/",
       "editor_label": "でぷれさん素材ライブラリ（編集者用棚）",
-      "drive_url": "https://drive.google.com/drive/folders/1ljAiln6FzNJMV0f6FgKHu9jVSlefKxDA"
-    },
-    {
-      "id": "common",
-      "title": "共通素材",
-      "page_title": "共通素材｜メタ環境（リファレンス・制作フロー）",
-      "badge": "共通メタ環境",
-      "description": "イメージ補完（イメージ強化UI・アイコン・Claude Codeキャラ・Claude Codeステッカー）と、背景動画のリファレンス・制作フロー・作業ログです。",
-      "editor_url": "../../common/",
-      "editor_label": "共通素材ライブラリ（編集者用棚）",
       "drive_url": "https://drive.google.com/drive/folders/1ljAiln6FzNJMV0f6FgKHu9jVSlefKxDA"
     },
     {
@@ -5083,11 +5152,61 @@
       "drive_url": "https://drive.google.com/drive/folders/1ROFQqblIpxJXHxIWoY430BWINAtHdtga"
     },
     {
+      "id": "sns-vtuber-c",
+      "title": "SNS用VTuber 候補C",
+      "page_title": "SNS用VTuber 候補C｜メタ環境（メイン先行候補・リファレンス・制作フロー）",
+      "badge": "メイン先行候補・17枚",
+      "description": "メイン先行候補・音声第一候補（三つ編み・深緑タートル）。顔基準・マーメイドスカート全身5方向・独立装着小物・採用ポーズ・しわ線除去済み漫画表情の確定17枚と制作フローです。",
+      "editor_url": "",
+      "editor_label": "",
+      "drive_url": "https://drive.google.com/drive/folders/1ljAiln6FzNJMV0f6FgKHu9jVSlefKxDA"
+    },
+    {
+      "id": "sns-vtuber-h",
+      "title": "SNS用VTuber 候補H",
+      "page_title": "SNS用VTuber 候補H｜メタ環境（同列メイン候補・造形基準）",
+      "badge": "同列メイン候補・1枚",
+      "description": "初期8候補比較において本人判断『HとCが候補』としてCと同列のメイン有力候補に選定されたキャラクターの独立メタ環境です。",
+      "editor_url": "",
+      "editor_label": "",
+      "drive_url": "https://drive.google.com/drive/folders/1ljAiln6FzNJMV0f6FgKHu9jVSlefKxDA"
+    },
+    {
+      "id": "sns-vtuber-b",
+      "title": "SNS用VTuber 候補B",
+      "page_title": "SNS用VTuber 候補B｜メタ環境（サブ保管候補・造形基準）",
+      "badge": "サブ保管候補・1枚",
+      "description": "本人判断『BとEがサブ候補ぐらい。今後複数キャラ使う可能性があるのでサブも保管』に基づき独立保全している黒髪ボブ候補のメタ環境です。",
+      "editor_url": "",
+      "editor_label": "",
+      "drive_url": "https://drive.google.com/drive/folders/1ljAiln6FzNJMV0f6FgKHu9jVSlefKxDA"
+    },
+    {
+      "id": "sns-vtuber-e",
+      "title": "SNS用VTuber 候補E",
+      "page_title": "SNS用VTuber 候補E｜メタ環境（サブ保管候補・造形基準）",
+      "badge": "サブ保管候補・1枚",
+      "description": "本人判断『BとEがサブ候補ぐらい。今後複数キャラ使う可能性があるのでサブも保管』に基づき独立保全しているサブ候補Eのメタ環境です。",
+      "editor_url": "",
+      "editor_label": "",
+      "drive_url": "https://drive.google.com/drive/folders/1ljAiln6FzNJMV0f6FgKHu9jVSlefKxDA"
+    },
+    {
+      "id": "common",
+      "title": "共通素材",
+      "page_title": "共通素材｜メタ環境（リファレンス・制作フロー）",
+      "badge": "共通メタ環境",
+      "description": "イメージ補完（イメージ強化UI・アイコン・Claude Codeキャラ・Claude Codeステッカー）と、背景動画のリファレンス・制作フロー・作業ログです。",
+      "editor_url": "../../common/",
+      "editor_label": "共通素材ライブラリ（編集者用棚）",
+      "drive_url": "https://drive.google.com/drive/folders/1ljAiln6FzNJMV0f6FgKHu9jVSlefKxDA"
+    },
+    {
       "id": "sns-vtuber",
-      "title": "SNS用VTuber",
-      "page_title": "SNS用VTuber｜メタ環境（候補群・リファレンス・制作フロー）",
-      "badge": "SNS演者候補群（C・H・サブB/E）",
-      "description": "メイン候補C（先行制作・内部NG除外済基準）・同列候補H・サブ保管B/E・全8候補採否記録と音声・口パク検証基準です。",
+      "title": "SNS用VTuber 候補採否記録",
+      "page_title": "SNS用VTuber 初期8候補（A〜H）採否記録｜メタ環境",
+      "badge": "初期8候補（A〜H）採否記録",
+      "description": "初期デザイン8候補（A〜H）に対する当時の本人採否判断（メインC・H／サブ保管B・E／方向性参考止まりF・G／見送り除外A・D）と各キャラ個別ページへの導線です。",
       "editor_url": "",
       "editor_label": "",
       "drive_url": "https://drive.google.com/drive/folders/1ljAiln6FzNJMV0f6FgKHu9jVSlefKxDA"
