@@ -24,40 +24,43 @@
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
-      background: var(--bg); color: var(--ink); line-height: 1.6;
+      background: var(--bg); color: var(--ink); line-height: 1.55;
     }
     .topbar { background: var(--surface); border-bottom: 1px solid var(--line); }
-    .topbar-in { max-width: 1120px; margin: 0 auto; padding: 16px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-    .topbar h1 { margin: 0; font-size: 20px; letter-spacing: -.01em; }
-    .wrap { max-width: 1120px; margin: 0 auto; padding: 24px 20px 64px; }
-    .lead { margin: 0 0 20px; color: var(--muted); font-size: 14px; }
-    .section-title { font-size: 12.5px; font-weight: 700; letter-spacing: .04em; color: var(--muted); margin: 26px 0 12px; }
+    .topbar-in { max-width: 1180px; margin: 0 auto; padding: 16px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .topbar h1 { margin: 0; font-size: 20px; letter-spacing: -.01em; white-space: nowrap; }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 22px 20px 64px; }
+    .section-title { font-size: 12.5px; font-weight: 700; letter-spacing: .04em; color: var(--muted); margin: 26px 0 12px; white-space: nowrap; }
     .section-title:first-of-type { margin-top: 0; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(364px, 1fr)); gap: 16px; }
     .card {
       display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line);
-      border-radius: var(--radius); padding: 20px; transition: border-color .15s;
+      border-radius: var(--radius); padding: 18px; transition: border-color .15s;
     }
     .card:hover { border-color: var(--accent); }
     .card-main { text-decoration: none; color: inherit; display: block; }
-    .card-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
-    .card h2 { margin: 0; font-size: 17.5px; }
-    .badge { font-size: 11px; font-weight: 600; padding: 2px 9px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); white-space: nowrap; }
-    .card p { margin: 0 0 14px; font-size: 13.5px; color: var(--muted); }
+    .card-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 14px; flex-wrap: nowrap; }
+    .card h2 { margin: 0; font-size: 16px; line-height: 1.35; white-space: nowrap; }
+    .badge { font-size: 11px; font-weight: 600; padding: 2px 9px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); white-space: nowrap; flex-shrink: 0; }
     .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 16px; }
     .chip {
-      display: inline-flex; align-items: center; gap: 5px; font-size: 12px; padding: 4px 9px;
+      display: inline-flex; align-items: center; gap: 5px; font-size: 12px; padding: 4px 10px;
       border-radius: 999px; background: var(--chip-bg); border: 1px solid var(--line);
-      color: var(--ink); text-decoration: none;
+      color: var(--ink); text-decoration: none; white-space: nowrap;
     }
     .chip:hover { border-color: var(--accent); color: var(--accent); }
     .chip b { font-weight: 700; color: var(--accent); }
     .card-foot {
       margin-top: auto; padding-top: 12px; border-top: 1px solid var(--line);
-      display: flex; align-items: center; justify-content: space-between;
-      text-decoration: none; font-size: 13px; font-weight: 700; color: var(--accent);
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      text-decoration: none; font-size: 13px; font-weight: 700; color: var(--accent); white-space: nowrap;
     }
     .card-foot:hover { text-decoration: underline; }
+    @media (max-width: 400px) {
+      .grid { grid-template-columns: 1fr; }
+      .card { padding: 15px; }
+      .card h2 { font-size: 15px; }
+    }
   </style>
 </head>
 <body>
@@ -68,99 +71,110 @@
   </header>
 
   <main class="wrap">
-    <p class="lead">使いたい素材の棚、またはリファレンス・制作フロー（メタ環境）を選んで開いてください。</p>
-
     <div class="section-title">素材の棚・メタ環境</div>
     <div class="grid">
       <article class="card">
-        <a class="card-main" href="./depure/">
+        <a class="card-main" href="./depure/?v=20261209e">
           <div class="card-head">
             <h2>でぷれさん素材ライブラリ</h2>
             <span class="badge">キャラクター棚</span>
           </div>
-          <p>ミニキャラ（口パク・全身アクション・掛け合い）、Vtuber（口パク・ポーズ）、マイクラキャラ・マイクラ映像、YouTube抽出素材、台本・収録音声の棚です。</p>
         </a>
         <div class="chips">
-          <a class="chip" href="./depure/#lip"><span>口パク</span><b>22</b></a>
-          <a class="chip" href="./depure/#body"><span>全身アクション</span><b>33</b></a>
-          <a class="chip" href="./depure/#duet"><span>掛け合い</span><b>16</b></a>
-          <a class="chip" href="./depure/#vtlip"><span>Vtuber口パク</span><b>13</b></a>
-          <a class="chip" href="./depure/#vtpose"><span>Vtuberポーズ</span><b>11</b></a>
-          <a class="chip" href="./depure/#mc"><span>マイクラキャラ</span><b>28</b></a>
-          <a class="chip" href="./depure/#mcvideo"><span>マイクラ映像</span><b>3</b></a>
-          <a class="chip" href="./depure/#recordings"><span>YouTube抽出素材</span><b>57</b></a>
-          <a class="chip" href="./depure/#script"><span>台本</span><b>11</b></a>
+          <a class="chip" href="./depure/?v=20261209e#lip"><span>口パク</span><b>22</b></a>
+          <a class="chip" href="./depure/?v=20261209e#body"><span>全身アクション</span><b>33</b></a>
+          <a class="chip" href="./depure/?v=20261209e#sticker_full"><span>白ステッカー（全身）</span><b>24</b></a>
+          <a class="chip" href="./depure/?v=20261209e#sticker_upper"><span>白ステッカー（上半身）</span><b>23</b></a>
+          <a class="chip" href="./depure/?v=20261209e#duet"><span>掛け合い</span><b>16</b></a>
+          <a class="chip" href="./depure/?v=20261209e#vtlip"><span>Vtuber口パク</span><b>13</b></a>
+          <a class="chip" href="./depure/?v=20261209e#vtpose"><span>Vtuberポーズ</span><b>11</b></a>
+          <a class="chip" href="./depure/?v=20261209e#mc"><span>マイクラキャラ</span><b>28</b></a>
+          <a class="chip" href="./depure/?v=20261209e#mcvideo"><span>マイクラ映像</span><b>3</b></a>
+          <a class="chip" href="./depure/?v=20261209e#recordings"><span>YouTube抽出素材</span><b>57</b></a>
+          <a class="chip" href="./depure/?v=20261209e#provided"><span>提供素材</span><b>2</b></a>
+          <a class="chip" href="./depure/?v=20261209e#script"><span>台本</span><b>11</b></a>
         </div>
-        <a class="card-foot" href="./depure/"><span>でぷれさん素材ライブラリを開く</span><span>→</span></a>
+        <a class="card-foot" href="./depure/?v=20261209e"><span>でぷれさん素材ライブラリを開く</span><span>→</span></a>
       </article>
 
       <article class="card">
-        <a class="card-main" href="./common/">
+        <a class="card-main" href="./common/?v=20261209e">
           <div class="card-head">
             <h2>共通素材ライブラリ</h2>
             <span class="badge">共通棚</span>
           </div>
-          <p>イメージ補完素材（イメージ強化・アイコン・Claude Codeキャラ・Claude Codeステッカー）と、背景動画の棚です。</p>
         </a>
         <div class="chips">
-          <a class="chip" href="./common/#img"><span>イメージ強化</span><b>22</b></a>
-          <a class="chip" href="./common/#icon"><span>アイコン</span><b>67</b></a>
-          <a class="chip" href="./common/#cc"><span>Claude Codeキャラ</span><b>49</b></a>
-          <a class="chip" href="./common/#ccsticker"><span>Claude Codeステッカー</span><b>43</b></a>
-          <a class="chip" href="./common/#bg"><span>背景</span><b>1</b></a>
+          <a class="chip" href="./common/?v=20261209e#img"><span>イメージ強化</span><b>22</b></a>
+          <a class="chip" href="./common/?v=20261209e#icon"><span>アイコン</span><b>67</b></a>
+          <a class="chip" href="./common/?v=20261209e#cc"><span>Claude Codeキャラ</span><b>49</b></a>
+          <a class="chip" href="./common/?v=20261209e#ccsticker"><span>Claude Codeステッカー</span><b>43</b></a>
+          <a class="chip" href="./common/?v=20261209e#bg"><span>背景</span><b>3</b></a>
         </div>
-        <a class="card-foot" href="./common/"><span>共通素材ライブラリを開く</span><span>→</span></a>
+        <a class="card-foot" href="./common/?v=20261209e"><span>共通素材ライブラリを開く</span><span>→</span></a>
       </article>
 
       <article class="card">
-        <a class="card-main" href="./meta/">
+        <a class="card-main" href="./meta/?v=20261209e">
           <div class="card-head">
             <h2>メタ環境</h2>
             <span class="badge">リファレンス・制作フロー</span>
           </div>
-          <p>でぷれさん素材・共通素材・AI演者（仮）ごとの確定リファレンス基準絵と、AIが素材制作時に守る正式な制作フロー・稼働スクリプト格納先・作業ログです。</p>
         </a>
         <div class="chips">
-          <a class="chip" href="./meta/depure/"><span>でぷれさん素材</span><b>9</b></a>
-          <a class="chip" href="./meta/common/"><span>共通素材</span><b>5</b></a>
-          <a class="chip" href="./meta/actors/"><span>AI演者（仮）</span><b>2</b></a>
+          <a class="chip" href="./meta/depure/?v=20261209e"><span>でぷれさん素材</span><b>11</b></a>
+          <a class="chip" href="./meta/common/?v=20261209e"><span>共通素材</span><b>5</b></a>
+          <a class="chip" href="./meta/actors/?v=20261209e"><span>AI演者（仮）</span><b>2</b></a>
         </div>
-        <a class="card-foot" href="./meta/"><span>メタ環境フォルダ一覧を開く</span><span>→</span></a>
+        <a class="card-foot" href="./meta/?v=20261209e"><span>メタ環境フォルダ一覧を開く</span><span>→</span></a>
       </article>
     </div>
 
     <div class="section-title">音声カタログ・マニュアル・補助</div>
     <div class="grid">
       <article class="card">
-        <a class="card-main" href="./voice-catalog/">
+        <a class="card-main" href="./voice-catalog/?v=20261209e">
           <div class="card-head"><h2>統合音声カタログ</h2><span class="badge">音声試聴</span></div>
-          <p>ナレーション音声・効果音・BGMを試聴して確認できる一覧ページです。</p>
         </a>
-        <a class="card-foot" href="./voice-catalog/"><span>音声カタログを開く</span><span>→</span></a>
+        <div class="chips">
+          <span class="chip"><span>ナレーション</span></span>
+          <span class="chip"><span>効果音</span></span>
+          <span class="chip"><span>BGM</span></span>
+        </div>
+        <a class="card-foot" href="./voice-catalog/?v=20261209e"><span>音声カタログを開く</span><span>→</span></a>
       </article>
 
       <article class="card">
-        <a class="card-main" href="./manual/">
+        <a class="card-main" href="./manual/?v=20261209e">
           <div class="card-head"><h2>素材の頼み方マニュアル</h2><span class="badge">ガイド</span></div>
-          <p>棚にない新しいポーズや素材をChatworkで依頼するときの伝え方ガイドです。</p>
         </a>
-        <a class="card-foot" href="./manual/"><span>頼み方マニュアルを開く</span><span>→</span></a>
+        <div class="chips">
+          <span class="chip"><span>依頼手順</span></span>
+          <span class="chip"><span>伝え方見本</span></span>
+        </div>
+        <a class="card-foot" href="./manual/?v=20261209e"><span>頼み方マニュアルを開く</span><span>→</span></a>
       </article>
 
       <article class="card">
         <a class="card-main" href="https://claude.ai/artifact/Gq1dGzo4nk8wjXxXChk5jM" target="_blank" rel="noopener">
           <div class="card-head"><h2>編集の名前帳</h2><span class="badge">外部リンク</span></div>
-          <p>テロップ・動き・画面切り替えなどの呼び名を揃えるための名前一覧です。</p>
         </a>
+        <div class="chips">
+          <span class="chip"><span>テロップ</span></span>
+          <span class="chip"><span>動き・切り替え</span></span>
+        </div>
         <a class="card-foot" href="https://claude.ai/artifact/Gq1dGzo4nk8wjXxXChk5jM" target="_blank" rel="noopener"><span>編集の名前帳を開く</span><span>↗</span></a>
       </article>
 
       <article class="card">
-        <a class="card-main" href="./adjust/">
+        <a class="card-main" href="./adjust/?v=20261209e">
           <div class="card-head"><h2>生成素材の調整ツール</h2><span class="badge">仕上げ用</span></div>
-          <p>画像や動画の明るさ・色味・質感を調整して保存できる仕上げ用ページです。</p>
         </a>
-        <a class="card-foot" href="./adjust/"><span>調整ツールを開く</span><span>→</span></a>
+        <div class="chips">
+          <span class="chip"><span>明るさ・色味</span></span>
+          <span class="chip"><span>質感調整</span></span>
+        </div>
+        <a class="card-foot" href="./adjust/?v=20261209e"><span>調整ツールを開く</span><span>→</span></a>
       </article>
     </div>
   </main>

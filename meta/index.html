@@ -24,44 +24,47 @@
     body {
       margin: 0;
       font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
-      background: var(--bg); color: var(--ink); line-height: 1.6;
+      background: var(--bg); color: var(--ink); line-height: 1.55;
     }
     .topbar { background: var(--surface); border-bottom: 1px solid var(--line); }
-    .topbar-in { max-width: 1120px; margin: 0 auto; padding: 16px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-    .topbar h1 { margin: 0; font-size: 20px; letter-spacing: -.01em; }
+    .topbar-in { max-width: 1180px; margin: 0 auto; padding: 16px 20px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+    .topbar h1 { margin: 0; font-size: 20px; letter-spacing: -.01em; white-space: nowrap; }
     .top-links { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
-    .ghost-btn { display: inline-flex; align-items: center; padding: 5px 11px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font-size: 12.5px; font-weight: 600; text-decoration: none; }
+    .ghost-btn { display: inline-flex; align-items: center; padding: 5px 11px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font-size: 12.5px; font-weight: 600; text-decoration: none; white-space: nowrap; }
     .ghost-btn:hover { border-color: var(--accent); color: var(--accent); }
-    .link-btn { display: inline-flex; align-items: center; padding: 5px 11px; border-radius: 8px; background: var(--accent); color: #fff; font-size: 12.5px; font-weight: 700; text-decoration: none; }
+    .link-btn { display: inline-flex; align-items: center; padding: 5px 11px; border-radius: 8px; background: var(--accent); color: #fff; font-size: 12.5px; font-weight: 700; text-decoration: none; white-space: nowrap; }
     @media (prefers-color-scheme: dark) { .link-btn { color: #14171c; } }
-    .wrap { max-width: 1120px; margin: 0 auto; padding: 24px 20px 64px; }
-    .lead { margin: 0 0 20px; color: var(--muted); font-size: 14px; }
-    .section-title { font-size: 12.5px; font-weight: 700; letter-spacing: .04em; color: var(--muted); margin: 0 0 12px; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 22px 20px 64px; }
+    .section-title { font-size: 12.5px; font-weight: 700; letter-spacing: .04em; color: var(--muted); margin: 0 0 12px; white-space: nowrap; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(364px, 1fr)); gap: 16px; }
     .card {
       display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line);
-      border-radius: var(--radius); padding: 20px; transition: border-color .15s;
+      border-radius: var(--radius); padding: 18px; transition: border-color .15s;
     }
     .card:hover { border-color: var(--accent); }
     .card-main { text-decoration: none; color: inherit; display: block; }
-    .card-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
-    .card h2 { margin: 0; font-size: 17.5px; }
-    .badge { font-size: 11px; font-weight: 600; padding: 2px 9px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); white-space: nowrap; }
-    .card p { margin: 0 0 14px; font-size: 13.5px; color: var(--muted); }
+    .card-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 14px; flex-wrap: nowrap; }
+    .card h2 { margin: 0; font-size: 16px; line-height: 1.35; white-space: nowrap; }
+    .badge { font-size: 11px; font-weight: 600; padding: 2px 9px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); white-space: nowrap; flex-shrink: 0; }
     .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 16px; }
     .chip {
-      display: inline-flex; align-items: center; gap: 5px; font-size: 12px; padding: 4px 9px;
+      display: inline-flex; align-items: center; gap: 5px; font-size: 12px; padding: 4px 10px;
       border-radius: 999px; background: var(--chip-bg); border: 1px solid var(--line);
-      color: var(--ink); text-decoration: none;
+      color: var(--ink); text-decoration: none; white-space: nowrap;
     }
     .chip:hover { border-color: var(--accent); color: var(--accent); }
     .chip b { font-weight: 700; color: var(--accent); }
     .card-foot {
       margin-top: auto; padding-top: 12px; border-top: 1px solid var(--line);
-      display: flex; align-items: center; justify-content: space-between;
-      text-decoration: none; font-size: 13px; font-weight: 700; color: var(--accent);
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      text-decoration: none; font-size: 13px; font-weight: 700; color: var(--accent); white-space: nowrap;
     }
     .card-foot:hover { text-decoration: underline; }
+    @media (max-width: 400px) {
+      .grid { grid-template-columns: 1fr; }
+      .card { padding: 15px; }
+      .card h2 { font-size: 15px; }
+    }
   </style>
 </head>
 <body>
@@ -69,73 +72,70 @@
     <div class="topbar-in">
       <h1>メタ環境｜リファレンス・制作フロー</h1>
       <div class="top-links">
-        <a class="ghost-btn" href="../">← 素材ライブラリ TOP</a>
+        <a class="ghost-btn" href="../?v=20261209e">← 素材ライブラリ TOP</a>
         <a class="link-btn" id="drive-meta-top" href="#" target="_blank" rel="noopener">2・AI ドライブを開く</a>
       </div>
     </div>
   </header>
 
   <main class="wrap">
-    <p class="lead">確認したいリファレンス・制作フロー・作業ログのフォルダを選んで開いてください。</p>
-
     <div class="section-title">メタ環境フォルダ一覧</div>
     <div class="grid">
       <article class="card">
-        <a class="card-main" href="./depure/">
+        <a class="card-main" href="./depure/?v=20261209e">
           <div class="card-head">
             <h2>でぷれさん素材</h2>
             <span class="badge">キャラクター別メタ環境</span>
           </div>
-          <p>ミニキャラ（口パク・全身アクション・掛け合い）、Vtuber（口パク・ポーズ）、マイクラキャラ・マイクラ映像・もしもシリーズ、YouTube抽出素材のリファレンス・制作フロー・作業ログです。</p>
         </a>
         <div class="chips">
-          <a class="chip" href="./depure/#minichara_lip"><span>ミニキャラ口パク</span><b>36</b></a>
-          <a class="chip" href="./depure/#minichara_body"><span>全身アクション</span><b>27</b></a>
-          <a class="chip" href="./depure/#minichara_duet"><span>掛け合い</span><b>6</b></a>
-          <a class="chip" href="./depure/#vtuber_lip"><span>Vtuber口パク</span><b>10</b></a>
-          <a class="chip" href="./depure/#vtuber_pose"><span>Vtuberポーズ</span><b>23</b></a>
-          <a class="chip" href="./depure/#mc_char"><span>マイクラキャラ</span><b>66</b></a>
-          <a class="chip" href="./depure/#mc_video"><span>マイクラ映像</span><b>7</b></a>
-          <a class="chip" href="./depure/#moshimo"><span>もしもシリーズ</span><b>12</b></a>
-          <a class="chip" href="./depure/#yt_rec"><span>YouTube抽出素材</span></a>
+          <a class="chip" href="./depure/?v=20261209e#minichara_lip"><span>ミニキャラ口パク</span><b>36</b></a>
+          <a class="chip" href="./depure/?v=20261209e#minichara_body"><span>全身アクション</span><b>27</b></a>
+          <a class="chip" href="./depure/?v=20261209e#minichara_sticker_full"><span>白ステッカー（全身）</span><b>24</b></a>
+          <a class="chip" href="./depure/?v=20261209e#minichara_sticker_upper"><span>白ステッカー（上半身）</span><b>23</b></a>
+          <a class="chip" href="./depure/?v=20261209e#minichara_duet"><span>掛け合い</span><b>6</b></a>
+          <a class="chip" href="./depure/?v=20261209e#vtuber_lip"><span>Vtuber口パク</span><b>10</b></a>
+          <a class="chip" href="./depure/?v=20261209e#vtuber_pose"><span>Vtuberポーズ</span><b>23</b></a>
+          <a class="chip" href="./depure/?v=20261209e#mc_char"><span>マイクラキャラ</span><b>66</b></a>
+          <a class="chip" href="./depure/?v=20261209e#mc_video"><span>マイクラ映像</span><b>7</b></a>
+          <a class="chip" href="./depure/?v=20261209e#moshimo"><span>もしもシリーズ</span><b>12</b></a>
+          <a class="chip" href="./depure/?v=20261209e#yt_rec"><span>YouTube抽出素材</span><b>3</b></a>
         </div>
-        <a class="card-foot" href="./depure/"><span>でぷれさん素材（メタ環境）を開く</span><span>→</span></a>
+        <a class="card-foot" href="./depure/?v=20261209e"><span>でぷれさん素材（メタ環境）を開く</span><span>→</span></a>
       </article>
 
       <article class="card">
-        <a class="card-main" href="./common/">
+        <a class="card-main" href="./common/?v=20261209e">
           <div class="card-head">
             <h2>共通素材</h2>
             <span class="badge">共通メタ環境</span>
           </div>
-          <p>イメージ補完（イメージ強化UI・アイコン・Claude Codeキャラ・Claude Codeステッカー）と、背景動画のリファレンス・制作フロー・作業ログです。</p>
         </a>
         <div class="chips">
-          <a class="chip" href="./common/#img_boost"><span>イメージ強化UI</span><b>24</b></a>
-          <a class="chip" href="./common/#icon_ref"><span>アイコン</span><b>6</b></a>
-          <a class="chip" href="./common/#cc_char"><span>Claude Codeキャラ</span><b>2</b></a>
-          <a class="chip" href="./common/#sticker_claude"><span>Claude Codeステッカー</span><b>5</b></a>
-          <a class="chip" href="./common/#parkour"><span>背景</span><b>20</b></a>
+          <a class="chip" href="./common/?v=20261209e#img_boost"><span>イメージ強化UI</span><b>14</b></a>
+          <a class="chip" href="./common/?v=20261209e#icon_ref"><span>アイコン</span><b>6</b></a>
+          <a class="chip" href="./common/?v=20261209e#cc_char"><span>Claude Codeキャラ</span><b>2</b></a>
+          <a class="chip" href="./common/?v=20261209e#sticker_claude"><span>Claude Codeステッカー</span><b>5</b></a>
+          <a class="chip" href="./common/?v=20261209e#parkour"><span>背景</span><b>20</b></a>
         </div>
-        <a class="card-foot" href="./common/"><span>共通素材（メタ環境）を開く</span><span>→</span></a>
+        <a class="card-foot" href="./common/?v=20261209e"><span>共通素材（メタ環境）を開く</span><span>→</span></a>
       </article>
 
       <article class="card">
-        <a class="card-main" href="./actors/">
+        <a class="card-main" href="./actors/?v=20261209e">
           <div class="card-head">
             <h2>AI演者（仮）</h2>
             <span class="badge">実写系演者・外部提示用</span>
           </div>
-          <p>実写系AI演者（Instagram女性 1人目・2人目）の人物五面図・表情・衣装・小物リファレンスと制作フロー・作業ログです（外部打ち合わせ・セミナー提示実例対応）。</p>
         </a>
         <div class="chips">
-          <a class="chip" href="./actors/#ig_female"><span>Instagram女性 1人目</span><b>32</b></a>
-          <a class="chip" href="./actors/#ig_female_2"><span>Instagram女性 2人目</span><b>24</b></a>
+          <a class="chip" href="./actors/?v=20261209e#ig_female"><span>Instagram女性 1人目</span><b>32</b></a>
+          <a class="chip" href="./actors/?v=20261209e#ig_female_2"><span>Instagram女性 2人目</span><b>24</b></a>
         </div>
-        <a class="card-foot" href="./actors/"><span>AI演者（仮）（メタ環境）を開く</span><span>→</span></a>
+        <a class="card-foot" href="./actors/?v=20261209e"><span>AI演者（仮）（メタ環境）を開く</span><span>→</span></a>
       </article>
     </div>
   </main>
-  <script src="./meta-top.js?v=20261208e"></script>
+  <script src="./meta-top.js?v=20261209e"></script>
 </body>
 </html>

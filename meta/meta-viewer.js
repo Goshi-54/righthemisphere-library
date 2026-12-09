@@ -1,6 +1,13 @@
 (async () => {
   const $ = (t, c, x) => { const n = document.createElement(t); if (c) n.className = c; if (x != null) n.textContent = x; return n; };
   const FOLDER_ID = document.body.dataset.folder || "depure";
+  const VER = "20261209e";
+  const withVer = u => {
+    if (!u) return "";
+    const [basePart, hashPart] = u.split("#");
+    const sep = basePart.includes("?") ? "&" : "?";
+    return basePart + sep + "v=" + VER + (hashPart != null ? "#" + hashPart : "");
+  };
   const resolveSrc = s => {
     if (!s) return "";
     if (/^(https?:|\/|data:)/i.test(s)) return s;
@@ -8,14 +15,14 @@
   };
   const resolveShelf = s => {
     if (!s) return "";
-    if (/^(https?:|\/)/i.test(s)) return s;
-    return "../" + s;
+    if (/^(https?:|\/)/i.test(s)) return withVer(s);
+    return withVer("../" + s);
   };
   const isVid = s => /\.(mp4|mov|webm)(\?|$)/i.test(s || "");
 
   let HUB;
   try {
-    const res = await fetch("../../data/hub.json?v=20261208f");
+    const res = await fetch("../../data/hub.json?v=" + VER, { cache: "no-store" });
     HUB = await res.json();
   } catch (e) {
     document.getElementById("panel").textContent = "データを読み込めませんでした。";
@@ -30,7 +37,7 @@
   const edBtn = document.getElementById("editor-shelf");
   if (edBtn) {
     if (FMETA.editor_url) {
-      edBtn.href = FMETA.editor_url;
+      edBtn.href = withVer(FMETA.editor_url);
       edBtn.textContent = (FMETA.editor_label || "編集者用棚を見る") + " →";
     } else {
       edBtn.remove();
@@ -101,12 +108,13 @@
   const side = document.getElementById("side"), root = document.documentElement, panel = document.getElementById("panel");
   const narrow = matchMedia("(max-width:820px)");
   const fromHash = () => {
-    const raw = decodeURIComponent((window.location.hash || "").slice(1));
+    const qTab = new URLSearchParams(window.location.search).get("tab") || "";
+    const raw = decodeURIComponent((window.location.hash || "").slice(1)) || qTab;
     const norm = raw === "minichara" ? "minichara_lip" : (raw === "vtuber" ? "vtuber_lip" : raw);
     if (TABS.some(t => t.id === norm)) return norm;
     const other = ALL_CATS.find(c => c.id === norm);
     if (other && other.folder && other.folder !== FOLDER_ID) {
-      window.location.href = "../" + other.folder + "/#" + norm;
+      window.location.href = "../" + other.folder + "/?v=" + VER + "#" + norm;
     }
     return "home";
   };
@@ -133,7 +141,9 @@
     state.q = ""; state.docIdx = 0;
     if (id === current) { window.scrollTo(0, 0); return; }
     if (id === "home") {
-      window.history.pushState(null, "", window.location.pathname + window.location.search);
+      const sp = new URLSearchParams(window.location.search); sp.delete("tab");
+      const qs = sp.toString();
+      window.history.pushState(null, "", window.location.pathname + (qs ? "?" + qs : ""));
       current = "home"; draw();
     } else {
       window.location.hash = id;
@@ -180,7 +190,6 @@
   }
 
   function renderHome() {
-    panel.append($("p", "lead", FMETA.description || "カテゴリごとの確定リファレンス基準絵と、AIが素材制作で守る正式な制作フロー・稼働スクリプト格納先・作業ログです。"));
     let grp = null, tiles = null;
     TABS.filter(t => t.group).forEach(t => {
       if (t.group !== grp) { grp = t.group; panel.append($("h3", "home-group", grp)); tiles = $("div", "tiles"); panel.append(tiles); }
@@ -286,7 +295,12 @@
               const im = $("img", it.pixel ? "pixel" : ""); im.loading = "lazy"; im.decoding = "async"; im.alt = it.label || it.file || ""; im.src = url;
               mb.append(im);
             }
-            card.append(mb, $("strong", "", it.label || it.file || ""));
+            if (it.role) {
+              const rb = $("span", it.role === "主基準" ? "role-pill primary" : "role-pill sub", it.role);
+              card.append(mb, rb, $("strong", "", it.label || it.file || ""));
+            } else {
+              card.append(mb, $("strong", "", it.label || it.file || ""));
+            }
             card.addEventListener("click", () => openDetail(it, g.name, c));
             grid.append(card);
           });
