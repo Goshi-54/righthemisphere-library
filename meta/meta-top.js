@@ -1,5 +1,5 @@
 (async () => {
-  const VER = "20261209i";
+  const VER = "20261211a";
   const raw = decodeURIComponent((window.location.hash || "").slice(1));
   const map = {
     minichara: ["depure", "minichara_lip"],
@@ -29,6 +29,7 @@
     ig2_person: ["ig-female-2", "ig2_person"],
     ig2_outfits: ["ig-female-2", "ig2_outfits"],
     ig2_devices: ["ig-female-2", "ig2_devices"],
+    ig_common_outfits: ["ig-common-outfits", "ig_common_outfits"],
     sns_vtuber_c: ["sns-vtuber-c", "vt_c_face"],
     vt_c_face: ["sns-vtuber-c", "vt_c_face"],
     vt_c_body: ["sns-vtuber-c", "vt_c_body"],
