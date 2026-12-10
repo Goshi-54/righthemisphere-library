@@ -272,7 +272,7 @@ dialog::backdrop{background:#000a}
     let idx = 0;
     img.addEventListener("error", () => { if (idx < fbs.length) img.src = fbs[idx++]; });
   }
-  const VER = "20261210a";
+  const VER = "20261210c";
   const jget = async u => {
     const res = await fetch(u + (u.includes("?") ? "&" : "?") + "v=" + VER, { cache: "no-store" });
     if (!res.ok) throw new Error(String(res.status));
@@ -899,8 +899,9 @@ const hasKoma = id => TAB_ITEMS[id]().some(x => (x.dl || []).some(f => f[2] === 
     const isFull = kind === "full";
     const items = (isFull ? D["白ステッカー全身"] : D["白ステッカー上半身"]) || [];
     const bar = $("div", "row"); bar.style.margin = "0 0 14px"; bar.style.gap = "10px"; bar.style.flexWrap = "wrap";
-    if (isFull && D["白ステッカー全身のドライブ"]) {
-      bar.append(driveLink(D["白ステッカー全身のドライブ"], "編集用透過動画（MOV）のドライブフォルダを開く"));
+    const drvUrl = isFull ? D["白ステッカー全身のドライブ"] : D["白ステッカー上半身のドライブ"];
+    if (drvUrl) {
+      bar.append(driveLink(drvUrl, "編集用透過動画（MOV）のドライブフォルダを開く"));
     }
     const inp = $("input", "");
     inp.type = "search";
@@ -925,7 +926,7 @@ const hasKoma = id => TAB_ITEMS[id]().some(x => (x.dl || []).some(f => f[2] === 
         c.append(im, $("strong", "", x["名前"]));
         if (!sel.on) {
           const r = $("div", "row"); r.style.justifyContent = "center"; r.style.marginTop = "8px";
-          const a1 = $("a", "dl-link", isFull ? "透過APNG" : "透過アニメ"); a1.href = x.src; a1.download = x["ファイル"]; a1.addEventListener("click", e => e.stopPropagation());
+          const a1 = $("a", "dl-link", "透過APNG"); a1.href = x.src; a1.download = x["ファイル"]; a1.addEventListener("click", e => e.stopPropagation());
           const a2 = $("a", "dl-link", "静止画PNG"); a2.href = x["静止画"]; a2.download = x["静止画ファイル"]; a2.addEventListener("click", e => e.stopPropagation());
           const a3 = $("a", "dl-link", "透過GIF"); a3.href = x.gif; a3.download = x["gifファイル"]; a3.addEventListener("click", e => e.stopPropagation());
           r.append(a1, a2, a3);
@@ -1196,8 +1197,13 @@ const hasKoma = id => TAB_ITEMS[id]().some(x => (x.dl || []).some(f => f[2] === 
   }
 
   function renderMoshimo3d() {
+    if (D["もしも3D映像のドライブ"]) {
+      const bar = $("div", "row"); bar.style.margin = "0 0 12px";
+      bar.append(driveLink(D["もしも3D映像のドライブ"], "もしも3D映像のドライブフォルダを開く"));
+      panel.append(bar);
+    }
     const items = D["もしも3D映像"] || [];
-    const note = $("p", "hold-meta", "汎用パック（机以外・10本）はカメラ完全固定の10秒シームレスループのため、編集時に自由なカメラワーク・尺調整を付与できます。台本専用演出カット（4本）はカメラワークと3Dの動きを同期した2.5秒カットです。");
+    const note = $("p", "hold-meta", "汎用パック（机以外・10本）はカメラ完全固定の10秒シームレスループのため、編集時に自由なカメラワーク・尺調整を付与できます。台本専用演出カット（4本）はカメラワークと3Dの動きを同期した2.5秒カットです。すべて1080×1920・24fps・無音MP4です。");
     panel.append(note);
     for (const grp of new Set(items.map(x => x["組"]))) {
       const sub = items.filter(x => x["組"] === grp);
@@ -1208,9 +1214,14 @@ const hasKoma = id => TAB_ITEMS[id]().some(x => (x.dl || []).some(f => f[2] === 
         v.src = x.src; if (x.poster) v.poster = x.poster;
         v.controls = true; v.muted = true; v.loop = true; v.playsInline = true; v.preload = "metadata";
         const n = $("div", "fname"), row = $("div", "row"); row.style.marginTop = "6px";
-        const a = $("a", "dl-link", "動画(無音)を保存");
-        a.href = x.src; a.download = x["ファイル"]; a.addEventListener("click", e => e.stopPropagation());
-        row.append(a, copyBtn(base(x["ファイル"])));
+        if (x.dl && x.dl[0]) {
+          row.append(dlLink(x.dl[0], "Driveから保存"));
+        } else {
+          const a = $("a", "dl-link", "動画(無音)を保存");
+          a.href = x.src; a.download = x["ファイル"]; a.addEventListener("click", e => e.stopPropagation());
+          row.append(a);
+        }
+        row.append(copyBtn(base(x["ファイル"])));
         n.append($("strong", "", x["名前"]), row);
         pickable(c, x); c.addEventListener("click", () => togglePick(c, x));
         c.append(v, n); g.append(c);
