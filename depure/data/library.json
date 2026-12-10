@@ -14196,5 +14196,119 @@
       "url": "https://gyazo.com/fcc4d1537a9ae85c63d4a1a9fda88858",
       "dl": []
     }
+  ],
+  "もしも3D映像": [
+    {
+      "名前": "汎用01｜ベッドで目覚め・伸び（カメラ固定・10秒）",
+      "組": "汎用パック｜机以外・カメラ固定（10秒シームレスループ）",
+      "ファイル": "g01_bed_wakeup.mp4",
+      "src": "media/moshimo_3d/g01_bed_wakeup.mp4",
+      "poster": "media/moshimo_3d/g01_bed_wakeup_poster.jpg",
+      "dl": []
+    },
+    {
+      "名前": "汎用02｜本棚で本を選ぶ・読む（カメラ固定・10秒）",
+      "組": "汎用パック｜机以外・カメラ固定（10秒シームレスループ）",
+      "ファイル": "g02_bookshelf_pick.mp4",
+      "src": "media/moshimo_3d/g02_bookshelf_pick.mp4",
+      "poster": "media/moshimo_3d/g02_bookshelf_pick_poster.jpg",
+      "dl": []
+    },
+    {
+      "名前": "汎用03｜ラグに座ってPC操作（カメラ固定・10秒）",
+      "組": "汎用パック｜机以外・カメラ固定（10秒シームレスループ）",
+      "ファイル": "g03_rug_laptop.mp4",
+      "src": "media/moshimo_3d/g03_rug_laptop.mp4",
+      "poster": "media/moshimo_3d/g03_rug_laptop_poster.jpg",
+      "dl": []
+    },
+    {
+      "名前": "汎用04｜窓辺の朝コーヒー・湯気（カメラ固定・10秒）",
+      "組": "汎用パック｜机以外・カメラ固定（10秒シームレスループ）",
+      "ファイル": "g04_window_morning_coffee.mp4",
+      "src": "media/moshimo_3d/g04_window_morning_coffee.mp4",
+      "poster": "media/moshimo_3d/g04_window_morning_coffee_poster.jpg",
+      "dl": []
+    },
+    {
+      "名前": "汎用05｜ベッドの端でスマホ確認（カメラ固定・10秒）",
+      "組": "汎用パック｜机以外・カメラ固定（10秒シームレスループ）",
+      "ファイル": "g05_bed_edge_phone.mp4",
+      "src": "media/moshimo_3d/g05_bed_edge_phone.mp4",
+      "poster": "media/moshimo_3d/g05_bed_edge_phone_poster.jpg",
+      "dl": []
+    },
+    {
+      "名前": "汎用06｜相棒猫の主役クローズアップ（カメラ固定・10秒）",
+      "組": "汎用パック｜机以外・カメラ固定（10秒シームレスループ）",
+      "ファイル": "g06_cat_hero_closeup.mp4",
+      "src": "media/moshimo_3d/g06_cat_hero_closeup.mp4",
+      "poster": "media/moshimo_3d/g06_cat_hero_closeup_poster.jpg",
+      "dl": []
+    },
+    {
+      "名前": "汎用07｜室内を歩いて振り向く（カメラ固定・10秒）",
+      "組": "汎用パック｜机以外・カメラ固定（10秒シームレスループ）",
+      "ファイル": "g07_room_walk_turn.mp4",
+      "src": "media/moshimo_3d/g07_room_walk_turn.mp4",
+      "poster": "media/moshimo_3d/g07_room_walk_turn_poster.jpg",
+      "dl": []
+    },
+    {
+      "名前": "汎用08｜ひらめき・3D電球点灯（カメラ固定・10秒）",
+      "組": "汎用パック｜机以外・カメラ固定（10秒シームレスループ）",
+      "ファイル": "g08_emotion_eureka.mp4",
+      "src": "media/moshimo_3d/g08_emotion_eureka.mp4",
+      "poster": "media/moshimo_3d/g08_emotion_eureka_poster.jpg",
+      "dl": []
+    },
+    {
+      "名前": "汎用09｜ため息・疲労リセット（カメラ固定・10秒）",
+      "組": "汎用パック｜机以外・カメラ固定（10秒シームレスループ）",
+      "ファイル": "g09_emotion_sigh_tired.mp4",
+      "src": "media/moshimo_3d/g09_emotion_sigh_tired.mp4",
+      "poster": "media/moshimo_3d/g09_emotion_sigh_tired_poster.jpg",
+      "dl": []
+    },
+    {
+      "名前": "汎用10｜観葉植物の水やり・くつろぎ（カメラ固定・10秒）",
+      "組": "汎用パック｜机以外・カメラ固定（10秒シームレスループ）",
+      "ファイル": "g10_plant_water_chill.mp4",
+      "src": "media/moshimo_3d/g10_plant_water_chill.mp4",
+      "poster": "media/moshimo_3d/g10_plant_water_chill_poster.jpg",
+      "dl": []
+    },
+    {
+      "名前": "01専用01｜積み上がる書類の山（カメラ連動・2.5秒）",
+      "組": "01台本専用｜演出カット（カメラ連動・2.5秒）",
+      "ファイル": "s01_sp01_paper_stack.mp4",
+      "src": "media/moshimo_3d/s01_sp01_paper_stack.mp4",
+      "poster": "media/moshimo_3d/s01_sp01_paper_stack_poster.jpg",
+      "dl": []
+    },
+    {
+      "名前": "01専用02｜5つのAI稼働ライト点灯（カメラ連動・2.5秒）",
+      "組": "01台本専用｜演出カット（カメラ連動・2.5秒）",
+      "ファイル": "s01_sp02_five_lights.mp4",
+      "src": "media/moshimo_3d/s01_sp02_five_lights.mp4",
+      "poster": "media/moshimo_3d/s01_sp02_five_lights_poster.jpg",
+      "dl": []
+    },
+    {
+      "名前": "01専用03｜上司アラート「!」警告（カメラ連動・2.5秒）",
+      "組": "01台本専用｜演出カット（カメラ連動・2.5秒）",
+      "ファイル": "s01_sp03_boss_alert.mp4",
+      "src": "media/moshimo_3d/s01_sp03_boss_alert.mp4",
+      "poster": "media/moshimo_3d/s01_sp03_boss_alert_poster.jpg",
+      "dl": []
+    },
+    {
+      "名前": "01専用04｜3D売上グラフ急上昇（カメラ連動・2.5秒）",
+      "組": "01台本専用｜演出カット（カメラ連動・2.5秒）",
+      "ファイル": "s01_sp04_sales_graph_mon.mp4",
+      "src": "media/moshimo_3d/s01_sp04_sales_graph_mon.mp4",
+      "poster": "media/moshimo_3d/s01_sp04_sales_graph_mon_poster.jpg",
+      "dl": []
+    }
   ]
 }

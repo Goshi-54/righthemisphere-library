@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T19:25:00+09:00",
-  "total_refs": 375,
+  "generated_at": "2026-12-10",
+  "total_refs": 391,
   "links": {
     "public_top": "../",
     "public_depure": "../depure/",
@@ -2780,21 +2780,23 @@
       "group": "3D・マイクラ系",
       "label": "もしもシリーズ",
       "title": "もしもシリーズ（3Dボクセル部屋＋キャラ＋UI）",
-      "summary": "【素材検証OK・新規作成一旦停止・本人AI専用保全】Blenderヘッドレス一括描画（暖色無地マット部屋v2朝夜4ムード＋自動ボクセル抽出キャラ・相棒猫）と上下テキスト・吹き出し・音声ローカル合成の0円2段制作フロー正本です（編集者公開棚への掲載なし）。",
+      "summary": "【汎用10本＋01専用4本 承認＆公開棚反映済】Blenderローカル一括描画（外部クレジット0円）による3D室内ボクセル動画正本です。汎用パック（机以外・カメラ固定・10秒シームレス順ループ10本）と01台本専用演出カット（カメラ連動・片道2.5秒4本）を編集者用棚へ公開し、今後の台本別3D生成手順も確立しました。",
       "drive_meta": "https://drive.google.com/drive/folders/17QhZMYo0-qI2jggZvnxBjb6Y-6MK-OZX",
-      "shelf_url": "",
-      "shelf_label": "",
-      "chatwork": "本人・AI専用（編集者公開棚への掲載0件・2・AIドライブへ約366MBフルバックアップ完了／一旦新規制作区切り）",
-      "ref_location": "systems/library/メタ環境/でぷれさん_もしもシリーズ/01_確定リファレンス（および 02_Gate4v2素材検証OK確定正本_20261207）",
-      "script_location": "systems/library/メタ環境/でぷれさん_もしもシリーズ/02_Gate4v2素材検証OK確定正本_20261207/01_3Dシーンと稼働スクリプト/build_and_render_gate4_fixed.py（3D表情テクスチャ・抽出部品同梱済）",
+      "shelf_url": "../../depure/#moshimo3d",
+      "shelf_label": "でぷれさん素材ライブラリ（もしも3D映像棚）",
+      "chatwork": "公開棚へ14本掲載済（汎用10本＋01専用4本）／追加の台本専用カットはローカルBlenderヘッドレス生成（外部課金0円・4点目視検品必須）",
+      "ref_location": "systems/library/メタ環境/でぷれさん_もしもシリーズ/04_汎用10カット＋01専用4カット_3D動画パック正本_20261210",
+      "script_location": "systems/library/メタ環境/でぷれさん_もしもシリーズ/04_汎用10カット＋01専用4カット_3D動画パック正本_20261210/03_scripts/render_batch{1,2,3}_*_20261210.py",
       "steps": [
-        "第1段（3Dクリーン連番描画）：Blenderヘッドレス一括実行で暖色無地マット3D部屋・ボクセル3Dキャラ・相棒猫の連番PNGを外部クレジット0円・承認ポップアップ0回で書き出す。",
-        "第2段（UIモック・テロップ合成）：クリーン3D連番の上に Python（MoshimoComposer）でスマホ通知・ランキング・AI社員カード等のUIモックとテロップを重ねてMP4化する。"
+        "第1段（台本分析・カット仕様化）：汎用パック（机以外10本）で賄えるシーンと、台本固有の演出が必要な専用パンチカット（カメラ連動・片道2.5秒）を切り分ける。",
+        "第2段（4点目視検品→Blender本描画）：96f周期シームレス順ループ（汎用10秒・カメラ固定）または60f片道カメラ連動（専用2.5秒）で4点静止画を先行目視検品し、崩れ・めり込み0件を確認してからローカルBlenderで一括連番描画する（外部クレジット0円）。",
+        "第3段（MP4エンコード＆棚同期）：1080×1920・24fps無音MP4を書き出し、素材ライブラリ本番棚・上流公開用・編集ライブラリへ同期する。"
       ],
       "rules": [
-        "『マイクラ映像』や『背景』に合算せず、独立した『もしもシリーズ』カテゴリとして管理する。",
-        "仕切り直し再開時に反映する3改善：①1ビート・感情別の寄り引きカット細分化、②同じ動きの繰り返し解消（専用ポーズ・小芝居追加）、③テロップ・UIモックの位置調整。",
-        "今後の拡張2軸：軸A＝室内での多彩な感情・生活表現（落胆・驚き・寝転びアニメ視聴・猫触れ合い等）、軸B＝屋外ボクセル背景の新規構築（街歩き・外出先通知・カフェ等）。"
+        "ピンポン再生（順再生→逆再生）と全カット一律の機械的カメラワークは全面禁止。",
+        "汎用素材パックは『カメラ完全固定・10.0秒シームレス順ループ』で編集時の自由なカメラワーク付与と余白を確保する。",
+        "台本専用の演出カットは『カメラワークと3Dの動きが同期した片道2.50秒（停止フレームなし）』でキレよく設計する。",
+        "室内に3DのAI社員キャラは置かない。リグ接地高さ（椅子・ベッド・ラグ）と4点目視検品を毎バッチ必須化する。"
       ],
       "groups": [
         {
@@ -2920,6 +2922,144 @@
               "abs_path": "fix_audit_04_c4_morning_wave.png",
               "related": [],
               "role": "補助基準"
+            }
+          ]
+        },
+        {
+          "id": "m4",
+          "name": "汎用3D動画パック（机以外・カメラ固定・10秒ループ・10本）",
+          "items": [
+            {
+              "label": "汎用01｜ベッドで目覚め・伸び（カメラ固定・10秒）",
+              "file": "g01_bed_wakeup.mp4",
+              "src": "media/moshimo/g01_bed_wakeup_poster.jpg",
+              "kind": "",
+              "abs_path": "g01_bed_wakeup.mp4",
+              "related": [],
+              "role": "汎用パック（10秒・カメラ固定）"
+            },
+            {
+              "label": "汎用02｜本棚で本を選ぶ・読む（カメラ固定・10秒）",
+              "file": "g02_bookshelf_pick.mp4",
+              "src": "media/moshimo/g02_bookshelf_pick_poster.jpg",
+              "kind": "",
+              "abs_path": "g02_bookshelf_pick.mp4",
+              "related": [],
+              "role": "汎用パック（10秒・カメラ固定）"
+            },
+            {
+              "label": "汎用03｜ラグに座ってPC操作（カメラ固定・10秒）",
+              "file": "g03_rug_laptop.mp4",
+              "src": "media/moshimo/g03_rug_laptop_poster.jpg",
+              "kind": "",
+              "abs_path": "g03_rug_laptop.mp4",
+              "related": [],
+              "role": "汎用パック（10秒・カメラ固定）"
+            },
+            {
+              "label": "汎用04｜窓辺の朝コーヒー・湯気（カメラ固定・10秒）",
+              "file": "g04_window_morning_coffee.mp4",
+              "src": "media/moshimo/g04_window_morning_coffee_poster.jpg",
+              "kind": "",
+              "abs_path": "g04_window_morning_coffee.mp4",
+              "related": [],
+              "role": "汎用パック（10秒・カメラ固定）"
+            },
+            {
+              "label": "汎用05｜ベッドの端でスマホ確認（カメラ固定・10秒）",
+              "file": "g05_bed_edge_phone.mp4",
+              "src": "media/moshimo/g05_bed_edge_phone_poster.jpg",
+              "kind": "",
+              "abs_path": "g05_bed_edge_phone.mp4",
+              "related": [],
+              "role": "汎用パック（10秒・カメラ固定）"
+            },
+            {
+              "label": "汎用06｜相棒猫の主役クローズアップ（カメラ固定・10秒）",
+              "file": "g06_cat_hero_closeup.mp4",
+              "src": "media/moshimo/g06_cat_hero_closeup_poster.jpg",
+              "kind": "",
+              "abs_path": "g06_cat_hero_closeup.mp4",
+              "related": [],
+              "role": "汎用パック（10秒・カメラ固定）"
+            },
+            {
+              "label": "汎用07｜室内を歩いて振り向く（カメラ固定・10秒）",
+              "file": "g07_room_walk_turn.mp4",
+              "src": "media/moshimo/g07_room_walk_turn_poster.jpg",
+              "kind": "",
+              "abs_path": "g07_room_walk_turn.mp4",
+              "related": [],
+              "role": "汎用パック（10秒・カメラ固定）"
+            },
+            {
+              "label": "汎用08｜ひらめき・3D電球点灯（カメラ固定・10秒）",
+              "file": "g08_emotion_eureka.mp4",
+              "src": "media/moshimo/g08_emotion_eureka_poster.jpg",
+              "kind": "",
+              "abs_path": "g08_emotion_eureka.mp4",
+              "related": [],
+              "role": "汎用パック（10秒・カメラ固定）"
+            },
+            {
+              "label": "汎用09｜ため息・疲労リセット（カメラ固定・10秒）",
+              "file": "g09_emotion_sigh_tired.mp4",
+              "src": "media/moshimo/g09_emotion_sigh_tired_poster.jpg",
+              "kind": "",
+              "abs_path": "g09_emotion_sigh_tired.mp4",
+              "related": [],
+              "role": "汎用パック（10秒・カメラ固定）"
+            },
+            {
+              "label": "汎用10｜観葉植物の水やり・くつろぎ（カメラ固定・10秒）",
+              "file": "g10_plant_water_chill.mp4",
+              "src": "media/moshimo/g10_plant_water_chill_poster.jpg",
+              "kind": "",
+              "abs_path": "g10_plant_water_chill.mp4",
+              "related": [],
+              "role": "汎用パック（10秒・カメラ固定）"
+            }
+          ]
+        },
+        {
+          "id": "m5",
+          "name": "01台本専用 演出カット（カメラ連動・片道2.5秒・4本）",
+          "items": [
+            {
+              "label": "01専用01｜積み上がる書類の山（カメラ連動・2.5秒）",
+              "file": "s01_sp01_paper_stack.mp4",
+              "src": "media/moshimo/s01_sp01_paper_stack_poster.jpg",
+              "kind": "",
+              "abs_path": "s01_sp01_paper_stack.mp4",
+              "related": [],
+              "role": "01台本専用（2.5秒・カメラ連動）"
+            },
+            {
+              "label": "01専用02｜5つのAI稼働ライト点灯（カメラ連動・2.5秒）",
+              "file": "s01_sp02_five_lights.mp4",
+              "src": "media/moshimo/s01_sp02_five_lights_poster.jpg",
+              "kind": "",
+              "abs_path": "s01_sp02_five_lights.mp4",
+              "related": [],
+              "role": "01台本専用（2.5秒・カメラ連動）"
+            },
+            {
+              "label": "01専用03｜上司アラート「!」警告（カメラ連動・2.5秒）",
+              "file": "s01_sp03_boss_alert.mp4",
+              "src": "media/moshimo/s01_sp03_boss_alert_poster.jpg",
+              "kind": "",
+              "abs_path": "s01_sp03_boss_alert.mp4",
+              "related": [],
+              "role": "01台本専用（2.5秒・カメラ連動）"
+            },
+            {
+              "label": "01専用04｜3D売上グラフ急上昇（カメラ連動・2.5秒）",
+              "file": "s01_sp04_sales_graph_mon.mp4",
+              "src": "media/moshimo/s01_sp04_sales_graph_mon_poster.jpg",
+              "kind": "",
+              "abs_path": "s01_sp04_sales_graph_mon.mp4",
+              "related": [],
+              "role": "01台本専用（2.5秒・カメラ連動）"
             }
           ]
         }

@@ -272,7 +272,7 @@ dialog::backdrop{background:#000a}
     let idx = 0;
     img.addEventListener("error", () => { if (idx < fbs.length) img.src = fbs[idx++]; });
   }
-  const VER = "20261209e";
+  const VER = "20261210a";
   const jget = async u => {
     const res = await fetch(u + (u.includes("?") ? "&" : "?") + "v=" + VER, { cache: "no-store" });
     if (!res.ok) throw new Error(String(res.status));
@@ -351,6 +351,7 @@ dialog::backdrop{background:#000a}
     has("Vtuberポーズ") && { id: "vtpose", group: "Vtuber", label: "ポーズ・立ち絵", n: D["Vtuberポーズ"].length, thumb: D["Vtuberポーズ"][0].src, render: renderVtuberPose },
     has("マイクラ") && { id: "mc", group: "3D・マイクラ系", label: "マイクラキャラ", n: D["マイクラ"]["動作"].length, frames: D["マイクラ"]["動作"][0]["コマ"], render: () => renderProv("マイクラ") },
     has("マイクラ映像") && { id: "mcvideo", group: "3D・マイクラ系", label: "マイクラ映像", n: D["マイクラ映像"].filter(x => /\.mp4$/i.test(x.src)).length, thumb: (D["マイクラ映像"][0].poster || D["マイクラ映像"][0].src), cover: true, render: renderMcVideo },
+    has("もしも3D映像") && { id: "moshimo3d", group: "3D・マイクラ系", label: "もしも3D映像", n: D["もしも3D映像"].filter(x => /\.mp4$/i.test(x.src)).length, thumb: (D["もしも3D映像"][0].poster || D["もしも3D映像"][0].src), cover: true, render: renderMoshimo3d },
     has("イメージ強化") && { id: "img", group: SG_SUP, label: "イメージ強化", n: D["イメージ強化"].length, icons: D["イメージ強化"].filter(x => !/\.mp4$/i.test(x.src)).length ? D["イメージ強化"].filter(x => !/\.mp4$/i.test(x.src)).slice(0, 4).map(x => x.src) : null, render: renderImage },
     has("アイコン") && { id: "icon", group: SG_SUP, label: "アイコン", n: D["アイコン"].length, icons: D["アイコン"].slice(0, 4).map(x => x.src), render: renderIcons },
     has("Claude Codeキャラ") && { id: "cc", group: SG_SUP, label: "Claude Codeキャラ", n: D["Claude Codeキャラ"].length, icons: D["Claude Codeキャラ"].slice(0, 4).map(x => x.src), render: renderCC },
@@ -442,7 +443,7 @@ dialog::backdrop{background:#000a}
   // ファイルはドライブから直接受け取る（ドライブの共有の設定に従う）
   const DL = id => `https://drive.usercontent.google.com/download?id=${id}&export=download`;
   const sel = { on: false, koma: false, items: new Map(), busy: false, msg: "" };  // items: item → タブのid
-  const TAB_ITEMS = { recordings: () => D["収録素材"] || [], provided: () => D["提供素材"] || [], script: () => D["台本"] || [], lip: () => D["口パク"] || [], body: () => D["全身"] || [], sticker_full: () => D["白ステッカー全身"] || [], sticker_upper: () => D["白ステッカー上半身"] || [], duet: () => D["掛け合い"] || [], vtlip: () => D["Vtuber口パク"] || [], vtpose: () => D["Vtuberポーズ"] || [], mc: () => (D["マイクラ"] && D["マイクラ"]["動作"]) || [], mcvideo: () => D["マイクラ映像"] || [], bg: () => D["背景"] || [], icon: () => D["アイコン"] || [], img: () => D["イメージ強化"] || [], cc: () => D["Claude Codeキャラ"] || [], ccsticker: () => D["Claude Code_ステッカー"] || [], hold: () => (D["保留"] || []).flatMap(g => g["素材"]), req: () => (D["要望素材"] || []).flatMap(g => g["素材"]), ccreq: () => (D["Claude Codeキャラの要望素材"] || []).flatMap(g => g["素材"]), life: () => (D["Vtuber旧枠"] && D["Vtuber旧枠"]["動作"]) || [] };
+  const TAB_ITEMS = { recordings: () => D["収録素材"] || [], provided: () => D["提供素材"] || [], script: () => D["台本"] || [], lip: () => D["口パク"] || [], body: () => D["全身"] || [], sticker_full: () => D["白ステッカー全身"] || [], sticker_upper: () => D["白ステッカー上半身"] || [], duet: () => D["掛け合い"] || [], vtlip: () => D["Vtuber口パク"] || [], vtpose: () => D["Vtuberポーズ"] || [], mc: () => (D["マイクラ"] && D["マイクラ"]["動作"]) || [], mcvideo: () => D["マイクラ映像"] || [], moshimo3d: () => D["もしも3D映像"] || [], bg: () => D["背景"] || [], icon: () => D["アイコン"] || [], img: () => D["イメージ強化"] || [], cc: () => D["Claude Codeキャラ"] || [], ccsticker: () => D["Claude Code_ステッカー"] || [], hold: () => (D["保留"] || []).flatMap(g => g["素材"]), req: () => (D["要望素材"] || []).flatMap(g => g["素材"]), ccreq: () => (D["Claude Codeキャラの要望素材"] || []).flatMap(g => g["素材"]), life: () => (D["Vtuber旧枠"] && D["Vtuber旧枠"]["動作"]) || [] };
 const hasKoma = id => TAB_ITEMS[id]().some(x => (x.dl || []).some(f => f[2] === "コマ"));
   const filesOf = it => (it.dl || []).filter(f => f[2] !== "コマ" || sel.koma);
   function dlFab(f) {
@@ -456,7 +457,7 @@ const hasKoma = id => TAB_ITEMS[id]().some(x => (x.dl || []).some(f => f[2] === 
     const pick = $("button", "", sel.on ? "選ぶのをやめる" : "選んでダウンロード"); pick.setAttribute("aria-pressed", String(sel.on));
     pick.addEventListener("click", () => { sel.on = !sel.on; if (!sel.on) sel.items.clear(); draw(); });
     const items = TAB_ITEMS[current](), n = items.reduce((a, x) => a + filesOf(x).length, 0);
-    if ((current === "ccsticker" || current === "script" || current === "mcvideo" || current === "vtlip" || current === "provided" || current === "sticker_full" || current === "sticker_upper") && !n) return;
+    if ((current === "ccsticker" || current === "script" || current === "mcvideo" || current === "moshimo3d" || current === "vtlip" || current === "provided" || current === "sticker_full" || current === "sticker_upper") && !n) return;
     const all = $("button", "", `まとめてダウンロード（${n}）`); all.title = `このタブの${n}ファイルをまとめてダウンロード`;
     all.addEventListener("click", () => bulkDownload(items.map(x => [x, current]), TABS.find(t => t.id === current).label));
     if (current !== "script") w.append(pick); w.append(all);
@@ -1189,6 +1190,30 @@ const hasKoma = id => TAB_ITEMS[id]().some(x => (x.dl || []).some(f => f[2] === 
         }
         pickable(c, x); c.addEventListener("click", () => togglePick(c, x));
         g.append(c);
+      });
+      panel.append(g);
+    }
+  }
+
+  function renderMoshimo3d() {
+    const items = D["もしも3D映像"] || [];
+    const note = $("p", "hold-meta", "汎用パック（机以外・10本）はカメラ完全固定の10秒シームレスループのため、編集時に自由なカメラワーク・尺調整を付与できます。台本専用演出カット（4本）はカメラワークと3Dの動きを同期した2.5秒カットです。");
+    panel.append(note);
+    for (const grp of new Set(items.map(x => x["組"]))) {
+      const sub = items.filter(x => x["組"] === grp);
+      panel.append($("h2", "group-title", `${grp}（${sub.length}）`));
+      const g = $("div", "bg-grid");
+      sub.forEach(x => {
+        const c = $("article", "card"), v = $("video");
+        v.src = x.src; if (x.poster) v.poster = x.poster;
+        v.controls = true; v.muted = true; v.loop = true; v.playsInline = true; v.preload = "metadata";
+        const n = $("div", "fname"), row = $("div", "row"); row.style.marginTop = "6px";
+        const a = $("a", "dl-link", "動画(無音)を保存");
+        a.href = x.src; a.download = x["ファイル"]; a.addEventListener("click", e => e.stopPropagation());
+        row.append(a, copyBtn(base(x["ファイル"])));
+        n.append($("strong", "", x["名前"]), row);
+        pickable(c, x); c.addEventListener("click", () => togglePick(c, x));
+        c.append(v, n); g.append(c);
       });
       panel.append(g);
     }
