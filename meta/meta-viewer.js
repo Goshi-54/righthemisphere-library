@@ -1,7 +1,7 @@
 (async () => {
   const $ = (t, c, x) => { const n = document.createElement(t); if (c) n.className = c; if (x != null) n.textContent = x; return n; };
   const FOLDER_ID = document.body.dataset.folder || "depure";
-  const VER = "20261211a";
+  const VER = "20261211b";
   const withVer = u => {
     if (!u) return "";
     const [basePart, hashPart] = u.split("#");

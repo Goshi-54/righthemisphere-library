@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 04:55 JST",
+  "generated_at": "2026-12-11 05:38 JST",
   "total_refs": 419,
   "links": {
     "public_top": "../",
@@ -755,13 +755,13 @@
           "file": "ミニキャラ全身_04_関連資料リンク一覧.md",
           "title": "04_関連資料リンク一覧",
           "path": "04_関連資料リンク一覧.md",
-          "content": "# 04_関連資料リンク一覧 — でぷれさん_ミニキャラ\n\n- **編集者共有Googleドライブ**: `1・クリエイティブ／2・素材ライブラリ／でぷれさん／01_ミニキャラ`（ID: `1U78OxQfpOzBszHPl3_CXxnv9AM1PSFML`）\n- **オーナー専用メタ環境ドライブ**: `2・AI／4.素材ライブラリ_メタ環境／でぷれさん_ミニキャラ`（ID: `19klI0cUA3EIHWHtPmGTLO4amMd9M4Uoe`）\n- **ローカル一次正本**: `01_ミニキャラ正本`\n- **確定v5確認ボード**: `depure-trackA-final-v5-complete-20261125.html`\n- **最新比較ボード**: `depure-trackA-c101-proto-compare-20261127.html`\n"
+          "content": "# 04_関連資料リンク一覧 — でぷれさん_ミニキャラ\n\n- **最終更新**: 2026-12-11\n- **編集者共有Googleドライブ**: `1・クリエイティブ／2・素材ライブラリ／でぷれさん／01_ミニキャラ`（ID: `1U78OxQfpOzBszHPl3_CXxnv9AM1PSFML`）\n- **白ステッカー上半身（透過ProRes 4444 MOV 23本）Googleドライブ**: `08_白ステッカー_上半身`（ID: `1DC7Gh_mpVahcNUXIvqwTBCPStYniqgG0`）\n- **オーナー専用メタ環境ドライブ**: `2・AI／4.素材ライブラリ_メタ環境／でぷれさん_ミニキャラ`（ID: `19klI0cUA3EIHWHtPmGTLO4amMd9M4Uoe`）\n- **ローカル一次正本（基準v5・全61枚）**: `systems/library/メタ環境/でぷれさん_ミニキャラ/01_確定リファレンス/`\n- **ローカル稼働スクリプト正本（口パク統合CLI）**: `systems/library/メタ環境/でぷれさん_ミニキャラ/03_口パク稼働スクリプト正本/render_lipsync_unified.py`\n- **全身アクション採用確定11本正本（FB-02足元Y=991px整合済）**: `systems/library/メタ環境/でぷれさん_ミニキャラ/02_全身の動き_確定正本11企画_20261207/`\n- **白ステッカー全身24点正本**: `systems/library/メタ環境/でぷれさん_ミニキャラ/05_白ステッカー_全身24点_正本/`\n- **白ステッカー上半身23点正本（原寸PNG・APNG・透過ProRes 4444 MOV）**: `systems/library/メタ環境/でぷれさん_ミニキャラ/06_白ステッカー_上半身23点_正本/`\n- **カテゴリ別作業ログ**:\n  - 口パク：`00_作業ログ_ミニキャラ口パク.md`\n  - 全身アクション：`00_作業ログ_ミニキャラ全身アクション.md`\n  - 掛け合い：`00_作業ログ_ミニキャラ掛け合い.md`\n- **事実監査＆一次実物ギャラリー（2026-12-10最新）**: `ai-company/docs/depure-minichara-truth-audit-20261210.html`\n- **確定v5確認ボード**: `ai-company/docs/depure-trackA-final-v5-complete-20261125.html`\n- **口パク整理確認ボード**: `ai-company/docs/depure-minichara-lipsync-consolidation-20261201.html`\n- **旧正本フォルダ（参照保管）**: `systems/library/案件/でぷれさん素材（制作）/正本_20261123/01_ミニキャラ正本/`\n"
         },
         {
           "file": "ミニキャラ全身_05_制作レシピと成功実物ログ.md",
           "title": "05_制作レシピと成功実物ログ",
           "path": "05_制作レシピと成功実物ログ.md",
-          "content": "# 05_制作レシピと成功実物ログ — でぷれさん_ミニキャラ\n\n- **対象系統**: `でぷれさん_ミニキャラ`（確定v5・全61枚）\n- **Chatwork自動生成対応状況**: `対応済`（口パク・全身の動き・掛け合いの既存ライン接続済。v5確定リファレンスへの切替は順次同期）\n- **編集者共有Googleドライブ**: `1・クリエイティブ／2・素材ライブラリ／でぷれさん／01_ミニキャラ`（ID: `1U78OxQfpOzBszHPl3_CXxnv9AM1PSFML`）\n- **オーナー専用メタ環境ドライブ**: `2・AI／4.素材ライブラリ_メタ環境／でぷれさん_ミニキャラ`（ID: `19klI0cUA3EIHWHtPmGTLO4amMd9M4Uoe`）\n\n## 1. 制作レシピ・システム要件（2026-11-28 本人承認 LOCKED v1.0）\n\n- **最上位の判断軸**: **「動画素材として見たときに自然で可愛く気持ちよく見られること」**（過剰なピクセル数値ロックより関節の自然なつながりと可愛さを最優先）。\n- **確定4原則（`P05 v2`・`C1-02`・`C1-04` で再現実証済）**:\n  1. **土台固定＋動く部位だけ描く構造**：`01_通常立ち.png`（`YT-B01`準拠）の立ち位置・下半身（332バルーンパンツ＆白ソックス黒靴）・頭サイズを土台として固定し、動かす腕・手・表情の変化だけを描く（後処理リサイズなしでサイズ感・場所ブレをゼロにする）。\n  2. **PNG 6枚そのままの素直な6コマGIF（220〜430ms）**：中割り補間・モーフィング（20〜36コマ・40ms等）は全面禁止。\n  3. **関節の自然なつながりと5本指正常**：肩・袖・肘・手首が一体で自然につながり、v5統一SD手元（5本指正常）で描く（雑な切り抜き貼り付け禁止）。\n  4. **1回の発注は「2企画（12コマ）小ロット」**：5〜10企画の一気発注による品質劣化・貼り付け逃げ・頭身ブレを防ぐ。\n- **口パク系**: **`06_口パク整理6点セット_実物統括引き継ぎ正本_20261201.md`（旧 `c20261120-19` は不採用退避済） 方式（固定ベース＋口・表情差分）** を基準とし、YouTube版＋デフォルト版の2版セットで運用。\n- **出力透過仕様**:\n  - 個別コマPNG（`1024×1024`・8bit RGBA実透過 `hasAlpha=yes`）＋ 透過GIF 2本（`512×512`・通常1回再生／無限ループ・白フチ＆口端黒点ゼロ）。\n- **確定基準書（単体正本）**: `01_確定制作基準書_TrackA_ミニキャラ動画素材_v1.0_LOCKED_20261128.md`\n\n## 2. 過去成功実物ログ（Gold RAG 参照元）\n\n- **v5 確定リファレンス61枚**: `depure-trackA-final-v5-complete-20261125.html`\n- **パイロット `P01〜P05 v2`**: `出力_ライブラリ改修_パイロット5企画_20261125` および `出力_ライブラリ改修_パイロットP05修正_20261125/`\n- **再現テスト合格 `C1-02・C1-04`（該当作業）**: `出力_ライブラリ改修_P05v2構造テスト_2企画_20261128`（比較ボード：`depure-trackA-p05v2-test-20261128.html`）\n- **口パク固定ベース実績**: `06_口パク整理6点セット_実物統括引き継ぎ正本_20261201.md`（旧 `c20261120-19` は不採用退避済）\n\n## 3. 過去失敗・厳禁パターン（必読）\n\n- **36フレーム自動補間モーフィング NG**: 中間フレームを自動補間モーフィングで水増しすると、腕が胴体に吸い込まれて縮む気持ち悪い動きになるため厳禁。必ずPNG 5〜6枚そのままの素直なコマアニメで作る。\n- **`0px` 完全固定の暴走 NG**: 数値基準を自己目的化せず、過去OK実物（`P05 v2`・`C1-02`・`C1-04`）と並べたときの自然な動きを優先する。\n- **10企画一気発注による貼り付け合成逃げ NG（Batch 2差し戻し）**: 1回の発注は2企画小ロットに絞り、雑なパーツ貼り付けコラージュを禁止する。\n"
+          "content": "# 05_制作レシピと成功実物ログ — でぷれさん_ミニキャラ\n\n- **最終更新**: 2026-12-11（全身11本純化＆FB-02足元Y=991px整合・白ステッカー全身24/上半身23正本格納＆上半身透過MOV23本Drive納品を反映）\n- **対象系統**: `でぷれさん_ミニキャラ`（確定v5・全61枚：`01_確定リファレンス/`）\n- **Chatwork自動生成対応状況**: `対応済`（口パク・全身の動き・掛け合いの既存ライン接続済）\n- **編集者共有Googleドライブ**: `1・クリエイティブ／2・素材ライブラリ／でぷれさん／01_ミニキャラ`（ID: `1U78OxQfpOzBszHPl3_CXxnv9AM1PSFML`）\n- **オーナー専用メタ環境ドライブ**: `2・AI／4.素材ライブラリ_メタ環境／でぷれさん_ミニキャラ`（ID: `19klI0cUA3EIHWHtPmGTLO4amMd9M4Uoe`）\n\n## 0. 現在の稼働・凍結ステータス（2026-12-11 一次実測ベース）\n\n- **口パク（声連動エンジン）**：メタ環境正本 `03_口パク稼働スクリプト正本/render_lipsync_unified.py` へ斜め向き（`--variant youtube`）＋正面v6（`--variant default`・眼鏡全周0px固定・まばたき線ゼロ）を統合済み（2026-12-10更新・横揺れ標準OFF・うなずき標準ON・単独手元パーツ標準OFF）。追加予定5表情（照れ笑顔・片眉疑問・焦り汗1滴・ぷくっと拗ね・しょんぼり伏し目）は未着手。\n- **口パク（公開GIF 22種）**：斜め22本は現行眼鏡で稼働中。正面22本は旧フルリム眼鏡が残存しており、2本ずつ段階差し替え予定（凍結・順次対応）。\n- **全身アクション（公開11本：v5正本のみ）**：採用確定11企画（`P03`〜`C1-10`眉修正版）を `02_全身の動き_確定正本11企画_20261207/` へ集約済み。2026-12-11に旧世代320px 22本（FB-12〜33）を公開棚から撤去し、FB-02（両手ピース）をFB-03〜11の足元Y=991px基準へ整合のうえ正本GIF・Drive実体7件まで差し替え完了（FB-01ジャンプは上余白維持）。新規制作は2026-12-07の本人指示により**一時停止・見直し中**。\n- **白ステッカー**：全身24点（`05_白ステッカー_全身24点_正本/`）・上半身23点（`06_白ステッカー_上半身23点_正本/`）ともにメタ環境正本へ格納済み。2026-12-11に上半身23点の公開棚を高解像度PNG/APNG/GIFへ差し替え、透過ProRes 4444 MOV全23本をGoogleドライブ（`08_白ステッカー_上半身`）へ納品完了。\n- **掛け合い（公開16本）**：`D03〜D20` の現行16本を確定（旧手足アイコン除外済）。\n\n## 1. 制作レシピ・システム要件（2026-11-28 本人承認 LOCKED v1.0 ＋ 2026-12-10 統合追記）\n\n- **最上位の判断軸**: **「動画素材として見たときに自然で可愛く気持ちよく見られること」**（過剰なピクセル数値ロックより関節の自然なつながりと可愛さを最優先）。\n- **全身アクション確定4原則（`P05 v2`・`C1-02`・`C1-04` で再現実証済／再開前4原因の解消が前提）**:\n  1. **土台固定＋動く部位だけ描く構造**：`01_通常立ち.png`（`YT-B01`準拠）の立ち位置・下半身（バルーンパンツ＆白ソックス黒靴）・頭サイズを土台として固定し、動かす腕・手・表情の変化だけを描く。\n  2. **PNG 6枚そのままの素直な6コマGIF（220〜430ms）**：中割り補間・モーフィング（20〜36コマ・40ms等）は全面禁止。\n  3. **関節の自然なつながりと5本指正常**：肩・袖・肘・手首が一体で自然につながり、v5統一SD手元（5本指正常）で描く（雑な切り抜き貼り付け禁止）。\n  4. **1回の発注は「2企画（12コマ）小ロット」**：5〜10企画の一気発注による品質劣化・貼り付け逃げ・頭身ブレを防ぐ。\n  5. **再開前に解消する4原因（2026-12-07記録・詳細 `09_...md`）**：①中間工程（プロンプト・参照選定）の不可視化、②単一正面型・数珠つなぎフェード・6コマ1枚シート縮小の過剰制約、③`P04`/`HB-01`横並びの手サイズ比較とGIF実再生検品漏れ、④Codex内蔵ビューアのGIF非再生制約。\n- **口パク声連動エンジン（現行正本）**: `03_口パク稼働スクリプト正本/render_lipsync_unified.py`（実音声RMS連動・透過 ProRes 4444 MOV 通し＋行別分割・確認用MP4を一括出力）。作業フォルダ側の旧スクリプト（`work/rnd_depure_gen_methods_20261126/03_minichara/lipsync_studio/`）は編集禁止の参照保管扱い。\n- **出力透過仕様**:\n  - 全身・短尺GIF：個別コマPNG（`1024×1024`・8bit RGBA実透過 `hasAlpha=yes`）＋ 透過GIF 2本（`512×512`・通常1回再生／無限ループ・白フチ＆口端黒点ゼロ）。\n  - 長尺口パク本編：透過 ProRes 4444 MOV（`--no-gif` 標準）。\n- **確定基準書（単体正本）**: `systems/library/案件/でぷれさん素材（制作）/正本_20261123/01_ミニキャラ正本/01_確定制作基準書_TrackA_ミニキャラ動画素材_v1.0_LOCKED_20261128.md`\n\n## 2. 過去成功実物ログ（Gold RAG 参照元）\n\n- **v5 確定リファレンス61枚**: `01_確定リファレンス/`（ボード：`ai-company/docs/depure-trackA-final-v5-complete-20261125.html`）\n- **全身採用確定11企画（`P03`〜`C1-10`眉修正版）**: `02_全身の動き_確定正本11企画_20261207/`\n- **口パク統合正本＆正面v6検品実物**: `03_口パク稼働スクリプト正本/`（6パネル検品：`ai-company/docs/library-design-preview-20261208/qc_minichara_lipsync_4states.png`）\n- **白ステッカー全身24点（検品合格・公開済）**: 公開棚 `library.json` 内 `白ステッカー全身`（`depure_fb_sticker_01〜24`）\n- **事実監査＆一次実物ギャラリー（2026-12-10）**: `ai-company/docs/depure-minichara-truth-audit-20261210.html`\n\n## 3. 過去失敗・厳禁パターン（必読）\n\n- **36フレーム自動補間モーフィング NG**: 中間フレームを自動補間モーフィングで水増しすると、腕が胴体に吸い込まれて縮む気持ち悪い動きになるため厳禁。必ずPNG 5〜6枚そのままの素直なコマアニメで作る。\n- **`0px` 完全固定の暴走 NG（全身）**: 全身アクションでは数値基準を自己目的化せず、過去OK実物と並べたときの自然な動きを優先する（※正面口パクv6の眼鏡全周0px保護とは用途を区別する）。\n- **10企画一気発注による貼り付け合成逃げ NG（Batch 2差し戻し）**: 1回の発注は2企画小ロットに絞り、雑なパーツ貼り付けコラージュを禁止する。\n- **単独手元PNGの後乗せ合成 NG（口パク）**: `HT-01〜05` はバストアップの腕とつながらないため、口パク動画では標準OFFを厳守する。\n"
         },
         {
           "file": "ミニキャラ全身_06_全身担当_実物整理6点セット_映像素材統括引き渡し正本_20261201.md",
@@ -1070,20 +1070,20 @@
           "items": [
             {
               "label": "【主基準：白フチ幅の実物基準】えっ……？（初回の表情試作）",
-              "file": "ub_22_loop.webp",
-              "src": "media/sticker_depure_upper/ub_22_loop.webp",
+              "file": "ub_22_loop.gif",
+              "src": "media/sticker_depure_upper/ub_22_loop.gif",
               "role": "主基準"
             },
             {
               "label": "【主基準：顎・短い首・黒い立ち襟接続の修正基準】一息つく（台本03・41行 · 首と襟の修正版）",
-              "file": "ub_11_loop.webp",
-              "src": "media/sticker_depure_upper/ub_11_loop.webp",
+              "file": "ub_11_loop.gif",
+              "src": "media/sticker_depure_upper/ub_11_loop.gif",
               "role": "主基準"
             },
             {
               "label": "【主基準：肩〜袖〜指先の一体描画基準】保存してね（台本01・19行）",
-              "file": "ub_01_loop.webp",
-              "src": "media/sticker_depure_upper/ub_01_loop.webp",
+              "file": "ub_01_loop.gif",
+              "src": "media/sticker_depure_upper/ub_01_loop.gif",
               "role": "主基準"
             }
           ]
@@ -1093,122 +1093,122 @@
           "items": [
             {
               "label": "寝ている間に（台本04・49行）",
-              "file": "ub_02_loop.webp",
-              "src": "media/sticker_depure_upper/ub_02_loop.webp",
+              "file": "ub_02_loop.gif",
+              "src": "media/sticker_depure_upper/ub_02_loop.gif",
               "role": "確定場面"
             },
             {
               "label": "これで完了（台本06・53行）",
-              "file": "ub_03_loop.webp",
-              "src": "media/sticker_depure_upper/ub_03_loop.webp",
+              "file": "ub_03_loop.gif",
+              "src": "media/sticker_depure_upper/ub_03_loop.gif",
               "role": "確定場面"
             },
             {
               "label": "見直し中（台本03・33行）",
-              "file": "ub_04_loop.webp",
-              "src": "media/sticker_depure_upper/ub_04_loop.webp",
+              "file": "ub_04_loop.gif",
+              "src": "media/sticker_depure_upper/ub_04_loop.gif",
               "role": "確定場面"
             },
             {
               "label": "おまかせ（台本04・47行）",
-              "file": "ub_05_loop.webp",
-              "src": "media/sticker_depure_upper/ub_05_loop.webp",
+              "file": "ub_05_loop.gif",
+              "src": "media/sticker_depure_upper/ub_05_loop.gif",
               "role": "確定場面"
             },
             {
               "label": "答えを聞かせて（台本08・59行）",
-              "file": "ub_06_loop.webp",
-              "src": "media/sticker_depure_upper/ub_06_loop.webp",
+              "file": "ub_06_loop.gif",
+              "src": "media/sticker_depure_upper/ub_06_loop.gif",
               "role": "確定場面"
             },
             {
               "label": "3ステップ（台本01・15行）",
-              "file": "ub_07_loop.webp",
-              "src": "media/sticker_depure_upper/ub_07_loop.webp",
+              "file": "ub_07_loop.gif",
+              "src": "media/sticker_depure_upper/ub_07_loop.gif",
               "role": "確定場面"
             },
             {
               "label": "コツコツ投稿（台本07・81行）",
-              "file": "ub_08_loop.webp",
-              "src": "media/sticker_depure_upper/ub_08_loop.webp",
+              "file": "ub_08_loop.gif",
+              "src": "media/sticker_depure_upper/ub_08_loop.gif",
               "role": "確定場面"
             },
             {
               "label": "お届けします（台本08・61行）",
-              "file": "ub_09_loop.webp",
-              "src": "media/sticker_depure_upper/ub_09_loop.webp",
+              "file": "ub_09_loop.gif",
+              "src": "media/sticker_depure_upper/ub_09_loop.gif",
               "role": "確定場面"
             },
             {
               "label": "ちょっと待って（台本07・177行）",
-              "file": "ub_10_loop.webp",
-              "src": "media/sticker_depure_upper/ub_10_loop.webp",
+              "file": "ub_10_loop.gif",
+              "src": "media/sticker_depure_upper/ub_10_loop.gif",
               "role": "確定場面"
             },
             {
               "label": "気まずい笑い（台本02・2行）",
-              "file": "ub_12_loop.webp",
-              "src": "media/sticker_depure_upper/ub_12_loop.webp",
+              "file": "ub_12_loop.gif",
+              "src": "media/sticker_depure_upper/ub_12_loop.gif",
               "role": "確定場面"
             },
             {
               "label": "どれにしよう（台本08・23行）",
-              "file": "ub_13_loop.webp",
-              "src": "media/sticker_depure_upper/ub_13_loop.webp",
+              "file": "ub_13_loop.gif",
+              "src": "media/sticker_depure_upper/ub_13_loop.gif",
               "role": "確定場面"
             },
             {
               "label": "サボるな（台本02・25行）",
-              "file": "ub_14_loop.webp",
-              "src": "media/sticker_depure_upper/ub_14_loop.webp",
+              "file": "ub_14_loop.gif",
+              "src": "media/sticker_depure_upper/ub_14_loop.gif",
               "role": "確定場面"
             },
             {
               "label": "試してみて（台本01・19行）",
-              "file": "ub_15_loop.webp",
-              "src": "media/sticker_depure_upper/ub_15_loop.webp",
+              "file": "ub_15_loop.gif",
+              "src": "media/sticker_depure_upper/ub_15_loop.gif",
               "role": "確定場面"
             },
             {
               "label": "ここが大事（台本07・83行）",
-              "file": "ub_16_loop.webp",
-              "src": "media/sticker_depure_upper/ub_16_loop.webp",
+              "file": "ub_16_loop.gif",
+              "src": "media/sticker_depure_upper/ub_16_loop.gif",
               "role": "確定場面"
             },
             {
               "label": "きれいにできた（台本08・47行）",
-              "file": "ub_17_loop.webp",
-              "src": "media/sticker_depure_upper/ub_17_loop.webp",
+              "file": "ub_17_loop.gif",
+              "src": "media/sticker_depure_upper/ub_17_loop.gif",
               "role": "確定場面"
             },
             {
               "label": "しまった（台本10・65行）",
-              "file": "ub_18_loop.webp",
-              "src": "media/sticker_depure_upper/ub_18_loop.webp",
+              "file": "ub_18_loop.gif",
+              "src": "media/sticker_depure_upper/ub_18_loop.gif",
               "role": "確定場面"
             },
             {
               "label": "もうやめたい（台本05・41行）",
-              "file": "ub_19_loop.webp",
-              "src": "media/sticker_depure_upper/ub_19_loop.webp",
+              "file": "ub_19_loop.gif",
+              "src": "media/sticker_depure_upper/ub_19_loop.gif",
               "role": "確定場面"
             },
             {
               "label": "売れなくてもOK（台本08・51行）",
-              "file": "ub_20_loop.webp",
-              "src": "media/sticker_depure_upper/ub_20_loop.webp",
+              "file": "ub_20_loop.gif",
+              "src": "media/sticker_depure_upper/ub_20_loop.gif",
               "role": "確定場面"
             },
             {
               "label": "圧倒的1位（台本04・43行）",
-              "file": "ub_21_loop.webp",
-              "src": "media/sticker_depure_upper/ub_21_loop.webp",
+              "file": "ub_21_loop.gif",
+              "src": "media/sticker_depure_upper/ub_21_loop.gif",
               "role": "確定場面"
             },
             {
               "label": "ここだけの話（初回の表情試作）",
-              "file": "ub_23_loop.webp",
-              "src": "media/sticker_depure_upper/ub_23_loop.webp",
+              "file": "ub_23_loop.gif",
+              "src": "media/sticker_depure_upper/ub_23_loop.gif",
               "role": "確定場面"
             }
           ]
