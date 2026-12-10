@@ -272,7 +272,7 @@ dialog::backdrop{background:#000a}
     let idx = 0;
     img.addEventListener("error", () => { if (idx < fbs.length) img.src = fbs[idx++]; });
   }
-  const VER = "20261211a";
+  const VER = "20261211b";
   const jget = async u => {
     const res = await fetch(u + (u.includes("?") ? "&" : "?") + "v=" + VER, { cache: "no-store" });
     if (!res.ok) throw new Error(String(res.status));

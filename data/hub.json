@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11",
+  "generated_at": "2026-12-11 04:55 JST",
   "total_refs": 419,
   "links": {
     "public_top": "../",
@@ -465,8 +465,8 @@
       "summary": "【新規制作は全面停止中・採用確定11本を正本保全】ミニキャラ全身基準（YT-B01〜B08・DF-B01〜B08）と、確定正本v5で採用確定した全身アニメーション11本（ジャンプ〜両手バンザイ・口元内緒話の眉修正版）の保管枠です。",
       "drive_meta": "https://drive.google.com/drive/folders/19klI0cUA3EIHWHtPmGTLO4amMd9M4Uoe",
       "shelf_url": "../depure/#body",
-      "shelf_label": "でぷれさん棚（全身アクション 33本）を見る",
-      "chatwork": "でぷれさん棚 #01〜#11 にv5正本11本＋下段 #12〜#33 に初期世代22本を併存公開中／新規制作は一時停止中（再開前に4課題を解消）",
+      "shelf_label": "でぷれさん棚（全身アクション 11本）を見る",
+      "chatwork": "でぷれさん棚はv5正本11本のみ公開中（旧世代320px 22本は2026-12-11撤去・FB-02足元Y=991px整合済）／新規制作は一時停止中（再開前に4課題を解消）",
       "ref_location": "systems/library/メタ環境/でぷれさん_ミニキャラ/01_確定リファレンス",
       "script_location": "systems/library/メタ環境/でぷれさん_ミニキャラ/02_全身の動き_確定正本11企画_20261207（および 09_制作停止と現状棚卸し正本MD）",
       "steps": [
@@ -476,7 +476,7 @@
       ],
       "rules": [
         "現在、全身アクション（連続6コマ系）の新規制作は全面停止済み。台詞に合わせた新規リアクション追加は『白ステッカー（全身・上半身）』枠のフローで制作する。",
-        "公開棚は採用確定済みの現行正本11本を先頭に配置し、初期世代22本を下段に併存させた計33本で運用する（不採用試作や眉修正前の重複フォルダは絶対に混ぜない）。"
+        "公開棚は採用確定済みのv5正本11本のみで運用する（旧世代320px 22本は撤去済み。FB-01ジャンプは上余白維持・FB-02〜11は足元Y=991px基準。不採用試作や眉修正前の重複フォルダは絶対に混ぜない）。"
       ],
       "groups": [
         {
@@ -787,6 +787,13 @@
       "worklog_file": "systems/library/メタ環境/でぷれさん_ミニキャラ/00_作業ログ_ミニキャラ全身アクション.md",
       "worklogs": [
         {
+          "date": "2026-12-11",
+          "actor": "Gemini（ミニキャラ担当）",
+          "status": "本番反映済",
+          "action": "旧世代320px 22本を公開棚から撤去しv5正本11本へ純化。FB-02（両手ピース）を足元Y=991px基準へ整合し、正本GIF・Drive実体7件・公開棚DL IDまで一括更新",
+          "used_refs": "v5確定正本11企画（FB-01〜FB-11）"
+        },
+        {
           "date": "2026-12-08",
           "action": "編集者棚と重複していた完成ループGIF 11本の掲載を外し、原寸基準リファレンス27枚へ純化",
           "actor": "Gemini（映像素材ライブラリ統括）",
@@ -836,7 +843,7 @@
       "shelf_url": "depure/#sticker_full",
       "shelf_label": "でぷれ棚「白ステッカー（全身）」を見る",
       "chatwork": "ミニキャラ全身白ステッカー",
-      "ref_location": "systems/library/メタ環境/でぷれさん_ミニキャラ/01_確定リファレンス（YT-B01正面主軸＋24場面チェックポイント正本）",
+      "ref_location": "systems/library/メタ環境/でぷれさん_ミニキャラ/05_白ステッカー_全身24点_正本（および 01_確定リファレンス YT-B01正面主軸）",
       "script_location": "ai-company/docs/depure-full-body-sticker-workflow-20261208.html（3コマ各320ms・透過動画書き出し仕様）",
       "command": "",
       "worklog_file": "systems/library/メタ環境/でぷれさん_ミニキャラ/00_作業ログ_ミニキャラ白ステッカー全身.md",
@@ -1008,6 +1015,13 @@
       ],
       "worklogs": [
         {
+          "date": "2026-12-11",
+          "actor": "Gemini（ミニキャラ担当）",
+          "status": "正本格納済",
+          "action": "白ステッカー全身24点の原寸メディア72点・素材台帳JSONをメタ環境 05_白ステッカー_全身24点_正本 へ正式格納",
+          "used_refs": "YT-B01全身正面主軸 ＋ 全24場面確定正本"
+        },
+        {
           "date": "2026-12-09",
           "actor": "Gemini（映像素材ライブラリ統括）",
           "status": "合流完了",
@@ -1031,12 +1045,12 @@
       "group": "ミニキャラ",
       "label": "白ステッカー（上半身）",
       "title": "ミニキャラ｜白ステッカー（上半身・8組23点）",
-      "summary": "正式採用の全8組・23点。台詞に合わせて差し込める表情と仕草の白フチ上半身ステッカー正本です。初回『えっ……？』の白フチ幅と『一息つく（修正版）』の顎・短い首・黒い立ち襟の接続を実物基準にロックしています。",
+      "summary": "正式採用の全8組・23点。台詞に合わせて差し込める表情と仕草の白フチ上半身ステッカー正本です。高解像度PNG・透過APNG・透過GIF（公開棚）および透過ProRes 4444 MOV全23本（編集者共有Googleドライブ）を整備済みです。",
       "drive_meta": "https://drive.google.com/drive/folders/19klI0cUA3EIHWHtPmGTLO4amMd9M4Uoe",
       "shelf_url": "depure/#sticker_upper",
       "shelf_label": "でぷれ棚「白ステッカー（上半身）」を見る",
       "chatwork": "ミニキャラ上半身白ステッカー",
-      "ref_location": "systems/library/メタ環境/でぷれさん_ミニキャラ/01_確定リファレンス（および上半身白ステッカー確定23点）",
+      "ref_location": "systems/library/メタ環境/でぷれさん_ミニキャラ/06_白ステッカー_上半身23点_正本（および 01_確定リファレンス）",
       "script_location": "ai-company/docs/depure-upper-white-sticker-handoff-20261208.html（上半身白ステッカー制作条件・確認履歴）",
       "command": "",
       "worklog_file": "systems/library/メタ環境/でぷれさん_ミニキャラ/00_作業ログ_ミニキャラ白ステッカー上半身.md",
@@ -1201,6 +1215,13 @@
         }
       ],
       "worklogs": [
+        {
+          "date": "2026-12-11",
+          "actor": "Gemini（ミニキャラ担当）",
+          "status": "本番反映済",
+          "action": "原寸ZIPから23点正本をメタ環境 06_白ステッカー_上半身23点_正本 へ格納。公開棚の軽量175px見本を高解像度PNG/APNG/GIFへ全面差し替え、透過ProRes 4444 MOV全23本をGoogleドライブへ納品完了",
+          "used_refs": "原寸ZIP23点（静止画PNG・透過APNG・透過ProRes 4444 MOV）"
+        },
         {
           "date": "2026-12-09",
           "actor": "Codex × Gemini（映像素材ライブラリ統括）",
