@@ -12439,5 +12439,49 @@
     }
   ],
   "白ステッカー上半身のドライブ": "https://drive.google.com/drive/folders/1DC7Gh_mpVahcNUXIvqwTBCPStYniqgG0",
-  "もしも3D映像のドライブ": "https://drive.google.com/drive/folders/1rqe1ksttAo_yVV4XKWofYaOymeWV6ckK"
+  "もしも3D映像のドライブ": "https://drive.google.com/drive/folders/1rqe1ksttAo_yVV4XKWofYaOymeWV6ckK",
+  "ショート実収録": [
+    {
+      "名前": "ファイルを添付する",
+      "組": "Claude",
+      "src": "media/short_rec/file.mp4",
+      "poster": "media/short_rec/file.jpg",
+      "dl": [
+        [
+          "01_Claude_ファイルを添付する_3.70秒_画面_透過.mov",
+          "1MEBFrAkkvEeNCX4j9lb-BN_hv38QtAUV",
+          "画面"
+        ],
+        [
+          "01_Claude_ファイルを添付する_3.70秒_操作_透過.mov",
+          "1gAOdx3Pnm8d3Wr-yS9nHYjCkUEAilH6c",
+          "操作"
+        ]
+      ]
+    },
+    {
+      "名前": "記事と価格を調べて原稿に移る",
+      "組": "note",
+      "src": "media/short_rec/web.mp4",
+      "poster": "media/short_rec/web.jpg",
+      "dl": [
+        [
+          "02_note_記事と価格を調べて原稿に移る_4.10秒_画面_透過.mov",
+          "1GUCPO3nR3PpgvJO2mJLJXG30djpA-VYl",
+          "画面"
+        ],
+        [
+          "02_note_記事と価格を調べて原稿に移る_4.10秒_操作_透過.mov",
+          "165elKX22ey75l746utGuz3qV5e10MEpK",
+          "操作"
+        ]
+      ]
+    }
+  ],
+  "ショート実収録のドライブ": "https://drive.google.com/drive/folders/1OHetCUOoWJ4R6zT98YwKFbYuYcmAU3Hd",
+  "ショート実収録の一括パック": [
+    "05_ショート実収録_台本01_一括パック.zip",
+    "1yKM-p2zfZTrQf_1ktZx6wjVDBV-xmyKZ",
+    "ZIP"
+  ]
 }

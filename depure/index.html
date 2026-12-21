@@ -272,7 +272,7 @@ dialog::backdrop{background:#000a}
     let idx = 0;
     img.addEventListener("error", () => { if (idx < fbs.length) img.src = fbs[idx++]; });
   }
-  const VER = "20261211b";
+  const VER = "20261221sr1";
   const jget = async u => {
     const res = await fetch(u + (u.includes("?") ? "&" : "?") + "v=" + VER, { cache: "no-store" });
     if (!res.ok) throw new Error(String(res.status));
@@ -358,6 +358,7 @@ dialog::backdrop{background:#000a}
     has("Claude Code_ステッカー") && { id: "ccsticker", group: SG_SUP, label: "Claude Codeステッカー", n: D["Claude Code_ステッカー"].length, icons: D["Claude Code_ステッカー"].slice(0, 4).map(x => x.src), render: renderCCSticker },
     has("背景") && { id: "bg", group: SG_BG, label: "背景", n: D["背景"].length, thumb: D["背景"][0] && D["背景"][0].poster, cover: true, render: renderBg },
     has("収録素材") && { id: "recordings", group: "抽出・提供素材・台本", label: "YouTube抽出素材", n: D["収録素材"].length, thumb: D["収録素材"][0].src, render: renderRecordings },
+    has("ショート実収録") && { id: "short_rec", group: "抽出・提供素材・台本", label: "ショート実収録素材", n: D["ショート実収録"].length, thumb: D["ショート実収録"][0].poster, render: renderShortRecordings },
     has("提供素材") && { id: "provided", group: "抽出・提供素材・台本", label: "提供素材", n: D["提供素材"].length, thumb: D["提供素材"][0].src, thumbFallbacks: D["提供素材"][0].fallbacks, render: renderProvided },
     has("台本") && { id: "script", group: "抽出・提供素材・台本", label: "台本", n: D["台本"].length, render: renderScripts },
   ].filter(Boolean);
@@ -443,7 +444,7 @@ dialog::backdrop{background:#000a}
   // ファイルはドライブから直接受け取る（ドライブの共有の設定に従う）
   const DL = id => `https://drive.usercontent.google.com/download?id=${id}&export=download`;
   const sel = { on: false, koma: false, items: new Map(), busy: false, msg: "" };  // items: item → タブのid
-  const TAB_ITEMS = { recordings: () => D["収録素材"] || [], provided: () => D["提供素材"] || [], script: () => D["台本"] || [], lip: () => D["口パク"] || [], body: () => D["全身"] || [], sticker_full: () => D["白ステッカー全身"] || [], sticker_upper: () => D["白ステッカー上半身"] || [], duet: () => D["掛け合い"] || [], vtlip: () => D["Vtuber口パク"] || [], vtpose: () => D["Vtuberポーズ"] || [], mc: () => (D["マイクラ"] && D["マイクラ"]["動作"]) || [], mcvideo: () => D["マイクラ映像"] || [], moshimo3d: () => D["もしも3D映像"] || [], bg: () => D["背景"] || [], icon: () => D["アイコン"] || [], img: () => D["イメージ強化"] || [], cc: () => D["Claude Codeキャラ"] || [], ccsticker: () => D["Claude Code_ステッカー"] || [], hold: () => (D["保留"] || []).flatMap(g => g["素材"]), req: () => (D["要望素材"] || []).flatMap(g => g["素材"]), ccreq: () => (D["Claude Codeキャラの要望素材"] || []).flatMap(g => g["素材"]), life: () => (D["Vtuber旧枠"] && D["Vtuber旧枠"]["動作"]) || [] };
+  const TAB_ITEMS = { short_rec: () => D["ショート実収録"] || [], recordings: () => D["収録素材"] || [], provided: () => D["提供素材"] || [], script: () => D["台本"] || [], lip: () => D["口パク"] || [], body: () => D["全身"] || [], sticker_full: () => D["白ステッカー全身"] || [], sticker_upper: () => D["白ステッカー上半身"] || [], duet: () => D["掛け合い"] || [], vtlip: () => D["Vtuber口パク"] || [], vtpose: () => D["Vtuberポーズ"] || [], mc: () => (D["マイクラ"] && D["マイクラ"]["動作"]) || [], mcvideo: () => D["マイクラ映像"] || [], moshimo3d: () => D["もしも3D映像"] || [], bg: () => D["背景"] || [], icon: () => D["アイコン"] || [], img: () => D["イメージ強化"] || [], cc: () => D["Claude Codeキャラ"] || [], ccsticker: () => D["Claude Code_ステッカー"] || [], hold: () => (D["保留"] || []).flatMap(g => g["素材"]), req: () => (D["要望素材"] || []).flatMap(g => g["素材"]), ccreq: () => (D["Claude Codeキャラの要望素材"] || []).flatMap(g => g["素材"]), life: () => (D["Vtuber旧枠"] && D["Vtuber旧枠"]["動作"]) || [] };
 const hasKoma = id => TAB_ITEMS[id]().some(x => (x.dl || []).some(f => f[2] === "コマ"));
   const filesOf = it => (it.dl || []).filter(f => f[2] !== "コマ" || sel.koma);
   function dlFab(f) {
@@ -697,6 +698,34 @@ const hasKoma = id => TAB_ITEMS[id]().some(x => (x.dl || []).some(f => f[2] === 
 
     const groupName = g => g["依頼"].replace(/^Vtuber_?/, "");
 
+  function renderShortRecordings() {
+    if(!sel.on){
+      const bar=$("div","dl-tools");
+      bar.append(driveLink(D["ショート実収録のドライブ"],"フォルダを開く ↗"),dlLink(D["ショート実収録の一括パック"],"一括ZIPを保存"));
+      panel.append(bar);
+    }
+    const items=D["ショート実収録"];
+    for (const group of new Set(items.map(x=>x["組"]))) {
+      panel.append($("h3","home-group",group));
+      const grid=$("div","icon-grid hold-grid-wide");
+      for(const item of items.filter(i=>i["組"]===group)){
+        const card=$("article","icon-card"),v=$("video");
+        v.src=item.src;v.poster=item.poster;v.controls=true;v.muted=true;v.playsInline=true;v.preload="metadata";v.style.width="100%";v.setAttribute("aria-label",item["名前"]);
+        card.append(v,$("strong","",item["名前"]));
+        if(!sel.on && item.dl.length){
+          const row=$("div","row");
+          row.style.justifyContent="center";row.style.marginTop="8px";
+          for(const f of item.dl) {
+            const link=dlLink(f,f[2]+"を保存");
+            row.append(link);
+          }
+          card.append(row);
+        }
+        pickable(card,item);card.addEventListener("click",()=>togglePick(card,item));grid.append(card)
+      }
+      panel.append(grid);
+    }
+  }
   function renderRecordings() {
     const items = D["収録素材"];
     for (const group of new Set(items.map(item => item["組"]))) {
